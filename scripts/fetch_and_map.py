@@ -5,6 +5,7 @@ sitemap catalog, download source SVGs politely, and flatten them into svg/.
 """
 import argparse
 import difflib
+import html as html_lib
 import json
 import re
 import sys
@@ -223,34 +224,27 @@ def match_espn_to_catalog(
     return mapping, unmatched
 
 
-def extract_svg_url(page_html: str, page_url: str) -> str | None:
-    """Find the SVG download link on a football-logos.cc club page."""
-    # Prefer explicit .svg hrefs or download links
-    patterns = [
-        r"""href=["']([^"']+\.svg(?:\?[^"']*)?)["']""",
-        r"""href=["']([^"']*(?:download|svg)[^"']*)["'][^>]*>[^<]*SVG""",
-        r"""src=["']([^"']+\.svg(?:\?[^"']*)?)["']""",
-    ]
-    for pat in patterns:
-        for m in re.finditer(pat, page_html, re.I):
-            href = m.group(1)
-            if "favicon" in href.lower() or "logo-site" in href.lower():
-                continue
-            return urllib.parse.urljoin(page_url, href)
+def extract_svg_url(page_html: str, key: str) -> str | None:
+    country, slug = key.split("/", 1)
+    unescaped = html_lib.unescape(page_html).replace('\\"', '"')
+    found = {}
+    import re
+    for m in re.finditer(r'"id"\s*:\s*"([^"]+)"[^{}]*?"h"\s*:\s*"([0-9a-f]{72})"', unescaped):
+        found.setdefault(m.group(1), m.group(2))
+    for preferred in (f"{slug}--black-monochrome", slug):
+        if preferred in found:
+            return f"https://images.football-logos.cc/{country}/{preferred}.{found[preferred][64:72]}.svg"
     return None
 
 
 def download_svg(key: str) -> bytes | None:
     page_url = f"https://football-logos.cc/{key}/"
-    html = http_get(page_url).decode("utf-8", errors="replace")
-    svg_url = extract_svg_url(html, page_url)
+    page_html = http_get(page_url).decode("utf-8", errors="replace")
+    svg_url = extract_svg_url(page_html, key)
     if not svg_url:
         return None
     data = http_get(svg_url, referer=page_url)
-    if b"<svg" not in data[:1024].lower():
-        return None
-    return data
-
+    return data if b"<svg" in data[:1024].lower() else None
 
 def main() -> None:
     ap = argparse.ArgumentParser()
