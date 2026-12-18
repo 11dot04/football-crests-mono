@@ -92,7 +92,7 @@ def strip_stops(text: str) -> str:
     return " ".join(tokens) if tokens else norm(text)
 
 
-def load_sitemap_catalog(sitemap_url: str = "https://football-logos.cc/sitemap.xml") -> list[str]:
+def load_sitemap_catalog(sitemap_url: str = "https://football-logos.cc/sitemap-index.xml") -> list[str]:
     """Return sorted list of 'country/slug' keys from football-logos.cc sitemap."""
     urls: list[str] = []
 
