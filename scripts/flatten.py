@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import json
+import math
 import os
 import re
 import subprocess
@@ -13,7 +14,7 @@ from PIL import Image
 SVG_NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG_NS)
 
-WHITE_RE = re.compile(r"^(#fff(fff)?|white|rgba?\(\s*255\s*,\s*255\s*,\s*255\b)", re.I)
+RGB_RE = re.compile(r"rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)", re.I)
 
 
 def parse_css_fills(root: ET.Element) -> dict[str, str]:
@@ -38,6 +39,32 @@ def get_fill(el: ET.Element, css: dict[str, str]) -> str:
     return css.get(el.get("class", "").strip(), "#000")
 
 
+def parse_rgb(color: str) -> tuple[int, int, int]:
+    c = color.strip().lower()
+    if c == "white":
+        return (255, 255, 255)
+    if c == "black":
+        return (0, 0, 0)
+    if c.startswith("#"):
+        h = c[1:]
+        if len(h) == 3:
+            return tuple(int(ch * 2, 16) for ch in h)  # type: ignore[return-value]
+        if len(h) >= 6:
+            return (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16))
+    m = RGB_RE.match(c)
+    if m:
+        return (int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    return (0, 0, 0)
+
+
+def is_white(rgb: tuple[int, int, int]) -> bool:
+    return rgb[0] > 245 and rgb[1] > 245 and rgb[2] > 245
+
+
+def color_dist(a: tuple[int, int, int], b: tuple[int, int, int]) -> float:
+    return math.sqrt((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2)
+
+
 def strip_clutter(root: ET.Element) -> None:
     for tag in ("metadata", "defs", "style"):
         for parent in root.iter():
@@ -46,19 +73,94 @@ def strip_clutter(root: ET.Element) -> None:
                     parent.remove(child)
 
 
+def auto_mask(root: ET.Element, paths: list[ET.Element], css: dict[str, str], probe_size: int = 96) -> list[int]:
+    """Infer keep (1) vs cutout (0) per path by tracking canvas ink state and color contrast."""
+    vb = root.get("viewBox")
+    w_attr = root.get("width")
+    h_attr = root.get("height")
+
+    ink: bytearray | None = None
+    top_rgb: list[tuple[int, int, int] | None] = []
+    bits: list[int] = []
+
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_dir = Path(tmp)
+        svg_p = tmp_dir / "p.svg"
+        png_p = tmp_dir / "p.png"
+
+        for p in paths:
+            orig_rgb = parse_rgb(get_fill(p, css))
+
+            # Build a minimal single-path SVG to measure its exact pixel footprint
+            wrapper = ET.Element(f"{{{SVG_NS}}}svg")
+            if vb:
+                wrapper.set("viewBox", vb)
+            elif w_attr and h_attr:
+                wrapper.set("width", w_attr)
+                wrapper.set("height", h_attr)
+
+            clone = ET.SubElement(wrapper, f"{{{SVG_NS}}}path", {"d": p.get("d", ""), "fill": "#000000"})
+            if p.get("fill-rule"):
+                clone.set("fill-rule", p.get("fill-rule"))  # type: ignore[arg-type]
+            if p.get("stroke") and p.get("stroke") != "none":
+                clone.set("stroke", "#000000")
+                if p.get("stroke-width"):
+                    clone.set("stroke-width", p.get("stroke-width"))  # type: ignore[arg-type]
+
+            svg_p.write_text(ET.tostring(wrapper, encoding="unicode"), encoding="utf-8")
+            subprocess.run(
+                ["rsvg-convert", "-w", str(probe_size), "-b", "white", str(svg_p), "-o", str(png_p)],
+                check=True,
+                capture_output=True,
+            )
+
+            img = Image.open(png_p).convert("L")
+            data = img.tobytes()
+            if ink is None:
+                ink = bytearray(len(data))
+                top_rgb = [None] * len(data)
+
+            pixels = [idx for idx, val in enumerate(data) if val < 128]
+            if not pixels:
+                bits.append(0 if is_white(orig_rgb) else 1)
+                continue
+
+            ink_hits = sum(1 for idx in pixels if ink[idx] == 1)
+            frac_ink = ink_hits / len(pixels)
+
+            if is_white(orig_rgb):
+                keep = False
+            elif frac_ink < 0.45:
+                # Sits mostly on empty space -> draw as ink
+                keep = True
+            else:
+                # Sits on top of existing ink -> merge if same-hue shading, else flip to cutout
+                same_hits = sum(
+                    1 for idx in pixels
+                    if top_rgb[idx] is not None and color_dist(orig_rgb, top_rgb[idx]) < 35.0
+                )
+                keep = (same_hits / len(pixels)) >= 0.35
+
+            bits.append(1 if keep else 0)
+            val_bit = 1 if keep else 0
+            for idx in pixels:
+                ink[idx] = val_bit
+                top_rgb[idx] = orig_rgb
+
+    return bits
+
+
 def prepare_bw_svg(src: Path, mask_bits: list[int] | None) -> str:
     tree = ET.parse(src)
     root = tree.getroot()
     css = parse_css_fills(root)
     strip_clutter(root)
 
-    for i, p in enumerate(root.findall(f".//{{{SVG_NS}}}path")):
-        orig_fill = get_fill(p, css)
-        if mask_bits is not None:
-            keep = bool(mask_bits[i]) if i < len(mask_bits) else True
-        else:
-            keep = not bool(WHITE_RE.match(orig_fill))
+    paths = root.findall(f".//{{{SVG_NS}}}path")
+    bits = mask_bits if mask_bits is not None else auto_mask(root, paths, css)
 
+    for i, p in enumerate(paths):
+        keep = bool(bits[i]) if i < len(bits) else True
         color = "#000000" if keep else "#ffffff"
         p.set("fill", color)
         if p.get("stroke") and p.get("stroke") != "none":
