@@ -1,0 +1,458 @@
+{
+  "1010": {
+    "best_guess": "england/united-of-manchester",
+    "country_hint": null,
+    "name": "OFI Crete",
+    "score": 0.636
+  },
+  "11678": {
+    "best_guess": "brazil/crac",
+    "country_hint": null,
+    "name": "Cura\u00e7ao",
+    "score": 0.727
+  },
+  "11972": {
+    "best_guess": "argentina/gimnasia-lp",
+    "country_hint": "argentina",
+    "name": "Gimnasia (Mendoza)",
+    "score": 0.857
+  },
+  "11989": {
+    "best_guess": "argentina/central-cordoba",
+    "country_hint": "argentina",
+    "name": "Central C\u00f3rdoba (Santiago del Estero)",
+    "score": 0.8
+  },
+  "122": {
+    "best_guess": "uruguay/colon-fc",
+    "country_hint": "germany",
+    "name": "FC Cologne",
+    "score": 0.833
+  },
+  "132335": {
+    "best_guess": "turkey/amed",
+    "country_hint": "turkey",
+    "name": "Amed SFK",
+    "score": 0.727
+  },
+  "132415": {
+    "best_guess": "germany/fc-dresden",
+    "country_hint": "england",
+    "name": "AFC Rushden & Diamonds",
+    "score": 0.762
+  },
+  "164": {
+    "best_guess": "england/spalding-united",
+    "country_hint": null,
+    "name": "Spain",
+    "score": 0.769
+  },
+  "18": {
+    "best_guess": "argentina/san-lorenzo-de-almagro",
+    "country_hint": "argentina",
+    "name": "San Lorenzo",
+    "score": 0.733
+  },
+  "18966": {
+    "best_guess": "albania/lac",
+    "country_hint": "usa",
+    "name": "LAFC",
+    "score": 0.857
+  },
+  "19267": {
+    "best_guess": "turkey/erzurumspor",
+    "country_hint": "turkey",
+    "name": "Erzurum BB",
+    "score": 0.778
+  },
+  "20": {
+    "best_guess": "chile/union-san-felipe",
+    "country_hint": "argentina",
+    "name": "Uni\u00f3n (Santa Fe)",
+    "score": 0.8
+  },
+  "20025": {
+    "best_guess": "georgia/fc-spartaki-tbilisi",
+    "country_hint": null,
+    "name": "Iberia 1999",
+    "score": 0.788
+  },
+  "202": {
+    "best_guess": "france/fc-argentan",
+    "country_hint": null,
+    "name": "Argentina",
+    "score": 0.824
+  },
+  "203": {
+    "best_guess": "usa/new-mexico-united",
+    "country_hint": null,
+    "name": "Mexico",
+    "score": 0.75
+  },
+  "206": {
+    "best_guess": "uruguay/canadian-sc",
+    "country_hint": null,
+    "name": "Canada",
+    "score": 0.857
+  },
+  "208": {
+    "best_guess": "uruguay/colon-fc",
+    "country_hint": null,
+    "name": "Colombia",
+    "score": 0.75
+  },
+  "209": {
+    "best_guess": "portugal/pescadores",
+    "country_hint": null,
+    "name": "Ecuador",
+    "score": 0.706
+  },
+  "210": {
+    "best_guess": "argentina/real-pilar",
+    "country_hint": null,
+    "name": "Paraguay",
+    "score": 0.75
+  },
+  "212": {
+    "best_guess": "finland/inter-turku",
+    "country_hint": null,
+    "name": "Uruguay",
+    "score": 0.75
+  },
+  "21610": {
+    "best_guess": "italy/mestre",
+    "country_hint": "portugal",
+    "name": "Estrela",
+    "score": 0.769
+  },
+  "233": {
+    "best_guess": "bulgaria/dunav",
+    "country_hint": "mexico",
+    "name": "Pumas UNAM",
+    "score": 0.667
+  },
+  "2528": {
+    "best_guess": "kazakhstan/kairat",
+    "country_hint": null,
+    "name": "Kairat Almaty",
+    "score": 0.632
+  },
+  "2566": {
+    "best_guess": "denmark/fc-helsingor",
+    "country_hint": "netherlands",
+    "name": "Excelsior",
+    "score": 0.667
+  },
+  "2567": {
+    "best_guess": "australia/preston-lions",
+    "country_hint": "england",
+    "name": "Burton Albion",
+    "score": 0.692
+  },
+  "2570": {
+    "best_guess": "uruguay/la-luz",
+    "country_hint": null,
+    "name": "Uzbekistan",
+    "score": 0.667
+  },
+  "2572": {
+    "best_guess": "san-marino/cosmos",
+    "country_hint": "italy",
+    "name": "Como",
+    "score": 0.8
+  },
+  "2597": {
+    "best_guess": "portugal/sporting-cp",
+    "country_hint": null,
+    "name": "Cape Verde",
+    "score": 0.8
+  },
+  "2620": {
+    "best_guess": "hungary/eger",
+    "country_hint": null,
+    "name": "Egypt",
+    "score": 0.571
+  },
+  "2654": {
+    "best_guess": "brazil/humaita-ac",
+    "country_hint": null,
+    "name": "Haiti",
+    "score": 0.667
+  },
+  "2659": {
+    "best_guess": "brazil/ipanema-ac",
+    "country_hint": null,
+    "name": "Panama",
+    "score": 0.769
+  },
+  "2666": {
+    "best_guess": "new-zealand/new-zealand-national-team",
+    "country_hint": null,
+    "name": "New Zealand",
+    "score": 0.611
+  },
+  "2850": {
+    "best_guess": "usa/dc-united",
+    "country_hint": null,
+    "name": "Congo DR",
+    "score": 0.8
+  },
+  "2869": {
+    "best_guess": "bulgaria/marek",
+    "country_hint": null,
+    "name": "Morocco",
+    "score": 0.75
+  },
+  "2917": {
+    "best_guess": "serbia/javor",
+    "country_hint": null,
+    "name": "Jordan",
+    "score": 0.75
+  },
+  "2950": {
+    "best_guess": "germany/mainz-05",
+    "country_hint": "germany",
+    "name": "Mainz",
+    "score": 0.769
+  },
+  "3611": {
+    "best_guess": "austria/klagenfurt",
+    "country_hint": null,
+    "name": "KAA Gent",
+    "score": 0.667
+  },
+  "433": {
+    "best_guess": "scotland/spartans",
+    "country_hint": null,
+    "name": "Sparta Prague",
+    "score": 0.857
+  },
+  "4375": {
+    "best_guess": "iceland/ia",
+    "country_hint": null,
+    "name": "Iraq",
+    "score": 0.667
+  },
+  "4411": {
+    "best_guess": "uruguay/la-luz",
+    "country_hint": null,
+    "name": "LASK Linz",
+    "score": 0.667
+  },
+  "4469": {
+    "best_guess": "greece/chania",
+    "country_hint": null,
+    "name": "Ghana",
+    "score": 0.727
+  },
+  "448": {
+    "best_guess": "malta/senglea",
+    "country_hint": null,
+    "name": "England",
+    "score": 0.714
+  },
+  "449": {
+    "best_guess": "egypt/zed-fc",
+    "country_hint": null,
+    "name": "Netherlands",
+    "score": 0.667
+  },
+  "450": {
+    "best_guess": "poland/lechia",
+    "country_hint": null,
+    "name": "Czechia",
+    "score": 0.769
+  },
+  "451": {
+    "best_guess": "england/southport",
+    "country_hint": null,
+    "name": "South Korea",
+    "score": 0.7
+  },
+  "452": {
+    "best_guess": "bosnia-and-herzegovina/bosnia-and-herzegovina-national-team",
+    "country_hint": null,
+    "name": "Bosnia-Herzegovina",
+    "score": 0.667
+  },
+  "459": {
+    "best_guess": "switzerland/basel",
+    "country_hint": null,
+    "name": "Belgium",
+    "score": 0.75
+  },
+  "464": {
+    "best_guess": "colombia/atletico-junior",
+    "country_hint": null,
+    "name": "Norway",
+    "score": 0.667
+  },
+  "465": {
+    "best_guess": "azerbaijan/turan",
+    "country_hint": null,
+    "name": "T\u00fcrkiye",
+    "score": 0.75
+  },
+  "466": {
+    "best_guess": "brazil/cse",
+    "country_hint": null,
+    "name": "Sweden",
+    "score": 0.667
+  },
+  "467": {
+    "best_guess": "malta/marsa",
+    "country_hint": null,
+    "name": "South Africa",
+    "score": 0.75
+  },
+  "469": {
+    "best_guess": "albania/tirana",
+    "country_hint": null,
+    "name": "Iran",
+    "score": 0.8
+  },
+  "474": {
+    "best_guess": "france/bastia",
+    "country_hint": null,
+    "name": "Austria",
+    "score": 0.769
+  },
+  "475": {
+    "best_guess": "armenia/fc-syunik",
+    "country_hint": null,
+    "name": "Switzerland",
+    "score": 0.667
+  },
+  "477": {
+    "best_guess": "uruguay/cerro",
+    "country_hint": null,
+    "name": "Croatia",
+    "score": 0.75
+  },
+  "478": {
+    "best_guess": "iceland/fram",
+    "country_hint": null,
+    "name": "France",
+    "score": 0.857
+  },
+  "4789": {
+    "best_guess": "australia/gold-coast-united",
+    "country_hint": null,
+    "name": "Ivory Coast",
+    "score": 0.667
+  },
+  "481": {
+    "best_guess": "hungary/eger",
+    "country_hint": null,
+    "name": "Germany",
+    "score": 0.857
+  },
+  "490": {
+    "best_guess": "bulgaria/slavia-sofia",
+    "country_hint": null,
+    "name": "Levski Sofia",
+    "score": 0.75
+  },
+  "494": {
+    "best_guess": "czech-republic/slavia-praha",
+    "country_hint": null,
+    "name": "Slavia Prague",
+    "score": 0.8
+  },
+  "580": {
+    "best_guess": "england/ascot-united-fc",
+    "country_hint": null,
+    "name": "Scotland",
+    "score": 0.75
+  },
+  "624": {
+    "best_guess": "spain/almeria",
+    "country_hint": null,
+    "name": "Algeria",
+    "score": 0.857
+  },
+  "627": {
+    "best_guess": "finland/japs",
+    "country_hint": null,
+    "name": "Japan",
+    "score": 0.667
+  },
+  "628": {
+    "best_guess": "argentina/lanus",
+    "country_hint": null,
+    "name": "Australia",
+    "score": 0.75
+  },
+  "654": {
+    "best_guess": "france/fc-sens",
+    "country_hint": null,
+    "name": "Senegal",
+    "score": 0.857
+  },
+  "655": {
+    "best_guess": "iceland/ka",
+    "country_hint": null,
+    "name": "Saudi Arabia",
+    "score": 0.8
+  },
+  "659": {
+    "best_guess": "switzerland/thun",
+    "country_hint": null,
+    "name": "Tunisia",
+    "score": 0.857
+  },
+  "660": {
+    "best_guess": "ukraine/ucsa",
+    "country_hint": null,
+    "name": "United States",
+    "score": 0.857
+  },
+  "7632": {
+    "best_guess": "peru/atletico-grau",
+    "country_hint": "brazil",
+    "name": "Atl\u00e9tico-MG",
+    "score": 0.833
+  },
+  "7656": {
+    "best_guess": "turkey/rizespor",
+    "country_hint": "turkey",
+    "name": "Caykur Rizespor",
+    "score": 0.696
+  },
+  "789": {
+    "best_guess": "turkey/goztepe-izmir",
+    "country_hint": "turkey",
+    "name": "Goztepe",
+    "score": 0.7
+  },
+  "7914": {
+    "best_guess": "turkey/istanbulspor",
+    "country_hint": "turkey",
+    "name": "Istanbul Basaksehir",
+    "score": 0.696
+  },
+  "8169": {
+    "best_guess": "greece/pao-kosmio",
+    "country_hint": null,
+    "name": "KuPS Kuopio",
+    "score": 0.571
+  },
+  "85": {
+    "best_guess": "spain/celta",
+    "country_hint": "spain",
+    "name": "Celta Vigo",
+    "score": 0.667
+  },
+  "8896": {
+    "best_guess": "england/alvechurch",
+    "country_hint": "india",
+    "name": "Churchill Brothers",
+    "score": 0.632
+  },
+  "96": {
+    "best_guess": "portugal/cd-aves",
+    "country_hint": "spain",
+    "name": "Alav\u00e9s",
+    "score": 0.8
+  }
+}
