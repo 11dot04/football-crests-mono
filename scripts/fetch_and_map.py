@@ -227,9 +227,9 @@ def extract_svg_url(page_html: str, page_url: str) -> str | None:
     """Find the SVG download link on a football-logos.cc club page."""
     # Prefer explicit .svg hrefs or download links
     patterns = [
-        r'href=["']([^"']+\.svg(?:\?[^"']*)?)["']',
-        r'href=["']([^"']*(?:download|svg)[^"']*)["'][^>]*>[^<]*SVG',
-        r'src=["']([^"']+\.svg(?:\?[^"']*)?)["']',
+        r"""href=["']([^"']+\.svg(?:\?[^"']*)?)["']""",
+        r"""href=["']([^"']*(?:download|svg)[^"']*)["'][^>]*>[^<]*SVG""",
+        r"""src=["']([^"']+\.svg(?:\?[^"']*)?)["']""",
     ]
     for pat in patterns:
         for m in re.finditer(pat, page_html, re.I):
