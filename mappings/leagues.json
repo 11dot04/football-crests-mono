@@ -1,0 +1,69 @@
+{
+  "arg.1": {
+    "teams": 30
+  },
+  "bra.1": {
+    "teams": 20
+  },
+  "eng.1": {
+    "teams": 20
+  },
+  "eng.2": {
+    "teams": 24
+  },
+  "eng.fa": {
+    "teams": 124
+  },
+  "eng.league_cup": {
+    "teams": 92
+  },
+  "esp.1": {
+    "teams": 20
+  },
+  "fifa.world": {
+    "teams": 48
+  },
+  "fra.1": {
+    "teams": 18
+  },
+  "ger.1": {
+    "teams": 18
+  },
+  "ind.1": {
+    "teams": 13
+  },
+  "ita.1": {
+    "teams": 20
+  },
+  "mex.1": {
+    "teams": 18
+  },
+  "ned.1": {
+    "teams": 18
+  },
+  "por.1": {
+    "teams": 18
+  },
+  "sau.1": {
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "teams": 0
+  },
+  "sco.1": {
+    "teams": 12
+  },
+  "tur.1": {
+    "teams": 18
+  },
+  "uefa.champions": {
+    "teams": 36
+  },
+  "uefa.europa": {
+    "teams": 36
+  },
+  "uefa.europa.conf": {
+    "teams": 36
+  },
+  "usa.1": {
+    "teams": 30
+  }
+}

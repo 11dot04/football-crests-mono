@@ -1,0 +1,6898 @@
+{
+  "10": {
+    "country_hint": "argentina",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Huracán",
+    "national": false,
+    "reason": "alias target not in the catalogue: argentina/huracan",
+    "score": 0.0,
+    "short": "Huracán ",
+    "slug": "arg.huracan"
+  },
+  "10060": {
+    "country_hint": "argentina",
+    "crest": "argentina/barracas-central",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Barracas Central",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Barracas",
+    "slug": "arg.barracas_central"
+  },
+  "101": {
+    "country_hint": "spain",
+    "crest": "spain/rayo-vallecano",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Rayo Vallecano",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Rayo",
+    "slug": "esp.rayo_vallecano"
+  },
+  "1010": {
+    "country_hint": null,
+    "crest": "greece/ofi",
+    "how": "subset",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "OFI Crete",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "OFI Crete",
+    "slug": "gre.ofi_crete"
+  },
+  "10125": {
+    "country_hint": "mexico",
+    "crest": "mexico/club-tijuana",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Tijuana",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Tijuana",
+    "slug": "mex.tijuana"
+  },
+  "10158": {
+    "country_hint": "argentina",
+    "crest": "argentina/sarmiento",
+    "how": "subset",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Sarmiento (Junín)",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Sarmiento (J)",
+    "slug": "arg.sarmiento_de_junn"
+  },
+  "10167": {
+    "country_hint": "england",
+    "crest": "england/hornchurch",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "AFC Hornchurch",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Hornchurh",
+    "slug": "eng.afc_hornchurch"
+  },
+  "102": {
+    "country_hint": "spain",
+    "crest": "spain/villarreal",
+    "how": "exact",
+    "leagues": [
+      "esp.1",
+      "uefa.champions"
+    ],
+    "name": "Villarreal",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Villarreal",
+    "slug": "esp.villarreal"
+  },
+  "103": {
+    "country_hint": "italy",
+    "crest": "italy/milan",
+    "how": "exact",
+    "leagues": [
+      "ita.1",
+      "uefa.europa"
+    ],
+    "name": "AC Milan",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Milan",
+    "slug": "ita.ac_milan"
+  },
+  "10388": {
+    "country_hint": "germany",
+    "crest": "germany/sv-elversberg",
+    "how": "exact",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "SV Elversberg",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Elversberg",
+    "slug": "ger.sv_07_elversberg"
+  },
+  "104": {
+    "country_hint": "italy",
+    "crest": "italy/roma",
+    "how": "exact",
+    "leagues": [
+      "ita.1",
+      "uefa.champions"
+    ],
+    "name": "AS Roma",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "AS Roma",
+    "slug": "ita.as_roma"
+  },
+  "105": {
+    "country_hint": "italy",
+    "crest": "italy/atalanta",
+    "how": "exact",
+    "leagues": [
+      "ita.1",
+      "uefa.europa.conf"
+    ],
+    "name": "Atalanta",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Atalanta",
+    "slug": "ita.atalanta"
+  },
+  "1068": {
+    "country_hint": "spain",
+    "crest": "spain/atletico-madrid",
+    "how": "exact",
+    "leagues": [
+      "esp.1",
+      "uefa.champions"
+    ],
+    "name": "Atlético Madrid",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Atlético",
+    "slug": "esp.atletico_madrid"
+  },
+  "107": {
+    "country_hint": "italy",
+    "crest": "italy/bologna",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Bologna",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bologna",
+    "slug": "ita.bologna"
+  },
+  "10739": {
+    "country_hint": "usa",
+    "crest": "usa/philadelphia-union",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Philadelphia Union",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Philadelphia",
+    "slug": "usa.philadelphia"
+  },
+  "10834": {
+    "country_hint": null,
+    "crest": "bulgaria/cska-sofia",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "CSKA Sofia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "CSKA Sofia",
+    "slug": "uefa.cska_sofia"
+  },
+  "109": {
+    "country_hint": "italy",
+    "crest": "italy/fiorentina",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Fiorentina",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Fiorentina",
+    "slug": "ita.fiorentina"
+  },
+  "11": {
+    "country_hint": "argentina",
+    "crest": "argentina/independiente",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Independiente",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Independiente",
+    "slug": "arg.independiente"
+  },
+  "110": {
+    "country_hint": "italy",
+    "crest": "italy/inter",
+    "how": "alias",
+    "leagues": [
+      "ita.1",
+      "uefa.champions"
+    ],
+    "name": "Internazionale",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Inter Milan",
+    "slug": "ita.inter_milan"
+  },
+  "111": {
+    "country_hint": "italy",
+    "crest": "italy/juventus",
+    "how": "exact",
+    "leagues": [
+      "ita.1",
+      "uefa.europa"
+    ],
+    "name": "Juventus",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Juventus",
+    "slug": "ita.juventus"
+  },
+  "112": {
+    "country_hint": "italy",
+    "crest": "italy/lazio",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Lazio",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lazio",
+    "slug": "ita.lazio_rome"
+  },
+  "113": {
+    "country_hint": "italy",
+    "crest": "italy/lecce",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Lecce",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lecce",
+    "slug": "ita.lecce"
+  },
+  "114": {
+    "country_hint": "italy",
+    "crest": "italy/napoli",
+    "how": "exact",
+    "leagues": [
+      "ita.1",
+      "uefa.champions"
+    ],
+    "name": "Napoli",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Napoli",
+    "slug": "ita.napoli"
+  },
+  "11420": {
+    "country_hint": "germany",
+    "crest": "germany/rb-leipzig",
+    "how": "exact",
+    "leagues": [
+      "ger.1",
+      "uefa.champions"
+    ],
+    "name": "RB Leipzig",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "RB Leipzig",
+    "slug": "ger.rb_leipzig"
+  },
+  "11429": {
+    "country_hint": "turkey",
+    "crest": "turkey/samsunspor",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Samsunspor",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Samsunspor",
+    "slug": "tur.samsunspor"
+  },
+  "115": {
+    "country_hint": "italy",
+    "crest": "italy/parma",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Parma",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Parma",
+    "slug": "ita.parma"
+  },
+  "11505": {
+    "country_hint": null,
+    "crest": "poland/jagiellonia",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Jagiellonia Bialystok",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Jagiellonia ",
+    "slug": "uefa.jagiellonia_bialystok"
+  },
+  "11678": {
+    "country_hint": null,
+    "crest": "curacao/curacao-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Curaçao",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Curaçao",
+    "slug": "fifa.curacao"
+  },
+  "11706": {
+    "country_hint": null,
+    "crest": "czech-republic/viktoria-plzen",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Viktoria Plzen",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Viktoria Plzen",
+    "slug": "cze.viktoria_plzen"
+  },
+  "118": {
+    "country_hint": "italy",
+    "crest": "italy/udinese",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Udinese",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Udinese",
+    "slug": "ita.udinese"
+  },
+  "11972": {
+    "country_hint": "argentina",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Gimnasia (Mendoza)",
+    "national": false,
+    "reason": "no candidate in argentina",
+    "score": 0.0,
+    "short": "Gimnasia (M)",
+    "slug": "arg.gimnasia_m"
+  },
+  "11989": {
+    "country_hint": "argentina",
+    "crest": "argentina/central-cordoba",
+    "how": "alias",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Central Córdoba (Santiago del Estero)",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "C. Córdoba (SE)",
+    "slug": "arg.ctral._crdoba_se"
+  },
+  "12": {
+    "country_hint": "argentina",
+    "crest": "argentina/lanus",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Lanús",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lanús ",
+    "slug": "arg.lanus"
+  },
+  "12011": {
+    "country_hint": "usa",
+    "crest": "usa/orlando-city",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Orlando City SC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Orlando",
+    "slug": "usa.orlando_city_sc"
+  },
+  "122": {
+    "country_hint": "germany",
+    "crest": "germany/koln",
+    "how": "exact",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "FC Cologne",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cologne",
+    "slug": "ger.1_fc_kln"
+  },
+  "12215": {
+    "country_hint": "portugal",
+    "crest": "portugal/santa-clara",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Santa Clara",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Santa Clara",
+    "slug": "fifa.santa_clara"
+  },
+  "12216": {
+    "country_hint": "portugal",
+    "crest": "portugal/estoril",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Estoril",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Estoril",
+    "slug": "por.estoril"
+  },
+  "124": {
+    "country_hint": "germany",
+    "crest": "germany/borussia-dortmund",
+    "how": "exact",
+    "leagues": [
+      "ger.1",
+      "uefa.champions"
+    ],
+    "name": "Borussia Dortmund",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Dortmund",
+    "slug": "ger.dortmund"
+  },
+  "125": {
+    "country_hint": "germany",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "Eintracht Frankfurt",
+    "national": false,
+    "reason": "ambiguous: germany/eintracht-frankfurt, germany/fsv-frankfurt",
+    "score": 1.0,
+    "short": "Frankfurt",
+    "slug": "ger.frankfurt"
+  },
+  "126": {
+    "country_hint": "germany",
+    "crest": "germany/freiburg",
+    "how": "exact",
+    "leagues": [
+      "ger.1",
+      "uefa.europa.conf"
+    ],
+    "name": "SC Freiburg",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Freiburg",
+    "slug": "ger.freiburg"
+  },
+  "12698": {
+    "country_hint": "portugal",
+    "crest": "portugal/famalicao",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "FC Famalicao",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "FC Famalicao",
+    "slug": "eng.fc_famalicao"
+  },
+  "127": {
+    "country_hint": "germany",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "Hamburg SV",
+    "national": false,
+    "reason": "ambiguous: germany/sc-condor-hamburg, germany/sc-victoria-hamburg",
+    "score": 0.92,
+    "short": "Hamburg",
+    "slug": "ger.hamburg"
+  },
+  "13083": {
+    "country_hint": null,
+    "crest": "israel/hapoel-beer-sheva",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Hapoel Be'er",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Hapoel Be'er",
+    "slug": "esp.hapoel_beer_sheva"
+  },
+  "131": {
+    "country_hint": "germany",
+    "crest": "germany/bayer-leverkusen",
+    "how": "exact",
+    "leagues": [
+      "ger.1",
+      "uefa.europa"
+    ],
+    "name": "Bayer Leverkusen",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Leverkusen",
+    "slug": "ger.leverkusen"
+  },
+  "131494": {
+    "country_hint": "england",
+    "crest": "england/macclesfield",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Macclesfield FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Macclesfield",
+    "slug": "mfc"
+  },
+  "131703": {
+    "country_hint": "india",
+    "crest": "india/delhi-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Sporting Club Delhi",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "SC Delhi",
+    "slug": "sc-delhi"
+  },
+  "132": {
+    "country_hint": "germany",
+    "crest": "germany/bayern-munchen",
+    "how": "exact",
+    "leagues": [
+      "ger.1",
+      "uefa.champions"
+    ],
+    "name": "Bayern Munich",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bayern",
+    "slug": "ger.bayern_munich"
+  },
+  "132144": {
+    "country_hint": "england",
+    "crest": "england/salisbury",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Salisbury FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Salisbury",
+    "slug": "salisbury"
+  },
+  "132334": {
+    "country_hint": "turkey",
+    "crest": "turkey/corum",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Çorum FK",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Çorum FK",
+    "slug": "corumfk"
+  },
+  "132335": {
+    "country_hint": "turkey",
+    "crest": "turkey/amed",
+    "how": "alias",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Amed SFK",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Amed SFK",
+    "slug": "amedsfk"
+  },
+  "132350": {
+    "country_hint": "england",
+    "crest": "england/berkhamsted",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Berkhamsted",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Berkhamsted",
+    "slug": "berkhamstd"
+  },
+  "132415": {
+    "country_hint": "england",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "AFC Rushden & Diamonds",
+    "national": false,
+    "reason": "no candidate in england",
+    "score": 0.0,
+    "short": "AFC Rushden",
+    "slug": "afc_rushden__diamonds"
+  },
+  "132948": {
+    "country_hint": "england",
+    "crest": "england/plymouth-parkway",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Plymouth Parkway",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Plymouth",
+    "slug": "plymouth"
+  },
+  "133": {
+    "country_hint": "germany",
+    "crest": "germany/schalke-04",
+    "how": "exact",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "Schalke 04",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Schalke",
+    "slug": "ger.schalke_04"
+  },
+  "133366": {
+    "country_hint": "england",
+    "crest": "england/sholing-fc",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Sholing",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sholing",
+    "slug": "shol"
+  },
+  "133370": {
+    "country_hint": "england",
+    "crest": "england/wimborne-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Wimborne Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Wimborne",
+    "slug": "wimborne"
+  },
+  "134": {
+    "country_hint": "germany",
+    "crest": "germany/vfb-stuttgart",
+    "how": "exact",
+    "leagues": [
+      "ger.1",
+      "uefa.champions"
+    ],
+    "name": "VfB Stuttgart",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Stuttgart",
+    "slug": "ger.stuttgart"
+  },
+  "137": {
+    "country_hint": "germany",
+    "crest": "germany/werder-bremen",
+    "how": "exact",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "Werder Bremen",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bremen",
+    "slug": "ger.werder_bremen"
+  },
+  "13884": {
+    "country_hint": "england",
+    "crest": "england/afc-fylde",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "AFC Fylde",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "AFC Fylde",
+    "slug": "eng.afc_fylde"
+  },
+  "139": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/ajax",
+    "how": "exact",
+    "leagues": [
+      "ned.1",
+      "uefa.europa.conf"
+    ],
+    "name": "Ajax Amsterdam",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Ajax",
+    "slug": "ned.ajax"
+  },
+  "14": {
+    "country_hint": "argentina",
+    "crest": "argentina/newells-old-boys",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Newell's Old Boys",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Newell's",
+    "slug": "arg.newells_old_boys"
+  },
+  "140": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/az-alkmaar",
+    "how": "exact",
+    "leagues": [
+      "ned.1",
+      "uefa.europa"
+    ],
+    "name": "AZ Alkmaar",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "AZ Alkmaar",
+    "slug": "ned.az"
+  },
+  "142": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/feyenoord",
+    "how": "exact",
+    "leagues": [
+      "ned.1",
+      "uefa.champions"
+    ],
+    "name": "Feyenoord Rotterdam",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Feyenoord",
+    "slug": "ned.feyenoord"
+  },
+  "143": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/fortuna-sittard",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "Fortuna Sittard",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Fortuna",
+    "slug": "ned.fortuna_sittard"
+  },
+  "145": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/fc-groningen",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "FC Groningen",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "FC Groningen",
+    "slug": "ned.groningen"
+  },
+  "146": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/sc-heerenveen",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "Heerenveen",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Heerenveen",
+    "slug": "ned.heerenveen"
+  },
+  "147": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/nec-nijmegen",
+    "how": "exact",
+    "leagues": [
+      "ned.1",
+      "uefa.europa"
+    ],
+    "name": "NEC Nijmegen",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "NEC",
+    "slug": "ned.nec"
+  },
+  "148": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/psv",
+    "how": "exact",
+    "leagues": [
+      "ned.1",
+      "uefa.champions"
+    ],
+    "name": "PSV Eindhoven",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "PSV",
+    "slug": "ned.psv"
+  },
+  "15": {
+    "country_hint": "argentina",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Racing Club",
+    "national": false,
+    "reason": "ambiguous: argentina/racing, argentina/racing-club",
+    "score": 1.0,
+    "short": "Racing ",
+    "slug": "arg.racing_club"
+  },
+  "151": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/sparta-rotterdam",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "Sparta Rotterdam",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sparta",
+    "slug": "ned.sparta"
+  },
+  "152": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/twente",
+    "how": "exact",
+    "leagues": [
+      "ned.1",
+      "uefa.europa.conf"
+    ],
+    "name": "FC Twente",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "FC Twente",
+    "slug": "ned.fc_twente"
+  },
+  "153": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/fc-utrecht",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "FC Utrecht",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "FC Utrecht",
+    "slug": "ned.fc_utrecht"
+  },
+  "1538": {
+    "country_hint": "spain",
+    "crest": "spain/levante",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Levante",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Levante",
+    "slug": "esp.levante"
+  },
+  "156": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/willem-ii",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "Willem II",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Willem II",
+    "slug": "ned.willem_ii"
+  },
+  "15720": {
+    "country_hint": "mexico",
+    "crest": "mexico/atletico-de-san-luis",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Atlético de San Luis",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Atl. San Luis",
+    "slug": "mex.at._san_luis"
+  },
+  "15784": {
+    "country_hint": "portugal",
+    "crest": "portugal/arouca",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Arouca",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Arouca",
+    "slug": "por.arouca"
+  },
+  "16": {
+    "country_hint": "argentina",
+    "crest": "argentina/river-plate",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "River Plate",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "River Plate",
+    "slug": "arg.river_plate"
+  },
+  "160": {
+    "country_hint": "france",
+    "crest": "france/paris-saint-germain",
+    "how": "exact",
+    "leagues": [
+      "fra.1",
+      "uefa.champions"
+    ],
+    "name": "Paris Saint-Germain",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "PSG",
+    "slug": "fra.psg"
+  },
+  "164": {
+    "country_hint": null,
+    "crest": "spain/spain-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Spain",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Spain",
+    "slug": "esp"
+  },
+  "166": {
+    "country_hint": "france",
+    "crest": "france/lille",
+    "how": "exact",
+    "leagues": [
+      "fra.1",
+      "uefa.champions"
+    ],
+    "name": "Lille",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lille",
+    "slug": "fra.lille"
+  },
+  "167": {
+    "country_hint": "france",
+    "crest": "france/lyon",
+    "how": "exact",
+    "leagues": [
+      "fra.1",
+      "uefa.europa"
+    ],
+    "name": "Lyon",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lyon",
+    "slug": "fra.lyon"
+  },
+  "169": {
+    "country_hint": "france",
+    "crest": "france/rennes",
+    "how": "exact",
+    "leagues": [
+      "fra.1",
+      "uefa.europa"
+    ],
+    "name": "Stade Rennais",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Rennes",
+    "slug": "fra.rennes"
+  },
+  "17": {
+    "country_hint": "argentina",
+    "crest": "argentina/rosario-central",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Rosario Central",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Rosario Central",
+    "slug": "arg.rosario_central"
+  },
+  "170": {
+    "country_hint": "france",
+    "crest": "france/troyes",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Troyes",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Troyes",
+    "slug": "fra.troyes"
+  },
+  "172": {
+    "country_hint": "france",
+    "crest": "france/auxerre",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "AJ Auxerre",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Auxerre",
+    "slug": "fra.auxerre"
+  },
+  "17362": {
+    "country_hint": "usa",
+    "crest": "usa/minnesota-united-fc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Minnesota United FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Minnesota",
+    "slug": "usa.minnesota_united_fc"
+  },
+  "174": {
+    "country_hint": "france",
+    "crest": "france/as-monaco",
+    "how": "exact",
+    "leagues": [
+      "fra.1",
+      "uefa.europa.conf"
+    ],
+    "name": "AS Monaco",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Monaco",
+    "slug": "fra.monaco"
+  },
+  "175": {
+    "country_hint": "france",
+    "crest": "france/rc-lens",
+    "how": "exact",
+    "leagues": [
+      "fra.1",
+      "uefa.champions"
+    ],
+    "name": "Lens",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lens",
+    "slug": "fra.lens"
+  },
+  "17530": {
+    "country_hint": "italy",
+    "crest": "italy/venezia",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Venezia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Venezia",
+    "slug": "f.b.c_unione_venezia"
+  },
+  "176": {
+    "country_hint": "france",
+    "crest": "france/marseille",
+    "how": "exact",
+    "leagues": [
+      "fra.1",
+      "uefa.europa"
+    ],
+    "name": "Marseille",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Marseille",
+    "slug": "fra.marseille"
+  },
+  "17606": {
+    "country_hint": "usa",
+    "crest": "usa/new-york-city-fc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "New York City FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "NYCFC",
+    "slug": "usa.nyc_fc"
+  },
+  "17702": {
+    "country_hint": "argentina",
+    "crest": "argentina/deportivo-riestra",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Deportivo Riestra",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Riestra",
+    "slug": "deportivo_riestra"
+  },
+  "17851": {
+    "country_hint": "mexico",
+    "crest": "mexico/fc-juarez",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "FC Juárez",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Juárez",
+    "slug": "mex.fc_juarez"
+  },
+  "17856": {
+    "country_hint": null,
+    "crest": "gibraltar/lincoln-red-imps",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Lincoln Red Imps",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Red Imps",
+    "slug": "lincoln_red_imps"
+  },
+  "179": {
+    "country_hint": "france",
+    "crest": "france/toulouse",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Toulouse",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Toulouse",
+    "slug": "fra.toulouse"
+  },
+  "17997": {
+    "country_hint": "india",
+    "crest": "india/kerala-blasters-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Kerala Blasters FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Kerala",
+    "slug": "kerala_blasters_fc"
+  },
+  "17998": {
+    "country_hint": "india",
+    "crest": "india/odisha-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Odisha FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Odisha",
+    "slug": "delhi_dynamos_fc"
+  },
+  "18": {
+    "country_hint": "argentina",
+    "crest": "argentina/san-lorenzo-de-almagro",
+    "how": "alias",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "San Lorenzo",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "San Lorenzo ",
+    "slug": "arg.san_lorenzo"
+  },
+  "180": {
+    "country_hint": "france",
+    "crest": "france/as-strasbourg",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Strasbourg",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Strasbourg",
+    "slug": "fra.strasbourg"
+  },
+  "18000": {
+    "country_hint": "india",
+    "crest": "india/chennaiyin-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Chennaiyin FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Chennaiyin",
+    "slug": "chennaiyin_fc"
+  },
+  "18002": {
+    "country_hint": "india",
+    "crest": "india/mumbai-city-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Mumbai City FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Mumbai City ",
+    "slug": "mumbai_city_fc"
+  },
+  "18003": {
+    "country_hint": "india",
+    "crest": "india/fc-goa",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "FC GOA",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "GOA",
+    "slug": "fc_goa"
+  },
+  "18004": {
+    "country_hint": "india",
+    "crest": "india/northeast-united-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "NorthEast United FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "NorthEast",
+    "slug": "northeast_united_fc"
+  },
+  "182": {
+    "country_hint": "usa",
+    "crest": "usa/chicago-fire-fc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Chicago Fire FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Chicago",
+    "slug": "usa.chicago"
+  },
+  "18267": {
+    "country_hint": "usa",
+    "crest": "usa/fc-cincinnati",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "FC Cincinnati",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cincinnati",
+    "slug": "fc_cincinnati"
+  },
+  "183": {
+    "country_hint": "usa",
+    "crest": "usa/columbus-crew",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Columbus Crew",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Columbus",
+    "slug": "usa.columbus"
+  },
+  "184": {
+    "country_hint": "usa",
+    "crest": "usa/colorado-rapids",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Colorado Rapids",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Colorado",
+    "slug": "usa.colorado"
+  },
+  "18418": {
+    "country_hint": "usa",
+    "crest": "usa/atlanta-united",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Atlanta United FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Atlanta",
+    "slug": "usa.atlanta_united_fc"
+  },
+  "185": {
+    "country_hint": "usa",
+    "crest": "usa/fc-dallas",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "FC Dallas",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Dallas",
+    "slug": "usa.dallas"
+  },
+  "186": {
+    "country_hint": "usa",
+    "crest": "usa/sporting-kansas-city",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Sporting Kansas City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Kansas City",
+    "slug": "usa.kansas_city"
+  },
+  "187": {
+    "country_hint": "usa",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "LA Galaxy",
+    "national": false,
+    "reason": "ambiguous: usa/la-galaxy, usa/los-angeles-fc",
+    "score": 1.0,
+    "short": "LA Galaxy",
+    "slug": "usa.los_angeles"
+  },
+  "18851": {
+    "country_hint": "india",
+    "crest": "india/bengaluru-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Bengaluru FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bengaluru",
+    "slug": "bengaluru"
+  },
+  "18894": {
+    "country_hint": "india",
+    "crest": "india/punjab-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Punjab FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Punjab FC",
+    "slug": "minerva_punjab"
+  },
+  "189": {
+    "country_hint": "usa",
+    "crest": "usa/new-england-revolution",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "New England Revolution",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "New England",
+    "slug": "usa.new_england"
+  },
+  "1895": {
+    "country_hint": "turkey",
+    "crest": "turkey/besiktas",
+    "how": "exact",
+    "leagues": [
+      "tur.1",
+      "uefa.europa"
+    ],
+    "name": "Besiktas",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Besiktas",
+    "slug": "tur.besiktas"
+  },
+  "18966": {
+    "country_hint": "usa",
+    "crest": "usa/lafc-2",
+    "how": "subset",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "LAFC",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "LAFC",
+    "slug": "usa.lafc"
+  },
+  "18986": {
+    "country_hint": "usa",
+    "crest": "usa/nashville-sc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Nashville SC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Nashville",
+    "slug": "nashville_sc"
+  },
+  "19": {
+    "country_hint": "argentina",
+    "crest": "argentina/talleres",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Talleres (Córdoba)",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Talleres ",
+    "slug": "arg.talleres_de_cordoba"
+  },
+  "190": {
+    "country_hint": "usa",
+    "crest": "usa/new-york-red-bulls",
+    "how": "alias",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Red Bull New York",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Red Bull NY",
+    "slug": "usa.new_york"
+  },
+  "191": {
+    "country_hint": "usa",
+    "crest": "usa/san-jose-earthquakes",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "San Jose Earthquakes",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "San Jose",
+    "slug": "usa.san_jose"
+  },
+  "19246": {
+    "country_hint": null,
+    "crest": "latvia/riga",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Riga FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Riga FC",
+    "slug": "riga_fc"
+  },
+  "19262": {
+    "country_hint": "england",
+    "crest": "england/harrogate-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Harrogate Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Harrogate",
+    "slug": "harrogate_town"
+  },
+  "19267": {
+    "country_hint": "turkey",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Erzurum BB",
+    "national": false,
+    "reason": "no candidate in turkey",
+    "score": 0.0,
+    "short": "Erzurum",
+    "slug": "erzurum_bb"
+  },
+  "1929": {
+    "country_hint": "portugal",
+    "crest": "portugal/benfica",
+    "how": "exact",
+    "leagues": [
+      "por.1",
+      "uefa.europa"
+    ],
+    "name": "Benfica",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Benfica",
+    "slug": "por.benfica"
+  },
+  "193": {
+    "country_hint": "usa",
+    "crest": "usa/dc-united",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "D.C. United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "D.C. United",
+    "slug": "usa.dc_united"
+  },
+  "1936": {
+    "country_hint": "brazil",
+    "crest": "brazil/internacional",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Internacional",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Internacional",
+    "slug": "bra.internacional"
+  },
+  "19685": {
+    "country_hint": "argentina",
+    "crest": "argentina/estudiantes-de-rio-cuarto",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Estudiantes de Río Cuarto",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Estudiantes RC",
+    "slug": "estudiantes_de_ro_cuarto"
+  },
+  "20": {
+    "country_hint": "argentina",
+    "crest": "argentina/union",
+    "how": "subset",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Unión (Santa Fe)",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Unión (SF)",
+    "slug": "arg.union_de_santa_fe"
+  },
+  "20024": {
+    "country_hint": null,
+    "crest": "armenia/ararat-armenia",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Ararat-Armenia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Ararat-Armenia",
+    "slug": "ararat-armenia"
+  },
+  "20025": {
+    "country_hint": null,
+    "crest": "georgia/iberia",
+    "how": "subset",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Iberia 1999",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Iberia 1999",
+    "slug": "saburtalo_tbilisi"
+  },
+  "20028": {
+    "country_hint": null,
+    "crest": "lithuania/kauno-zalgiris",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Kauno Zalgiris",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Kauno Zalgiris",
+    "slug": "kauno_zalgiris"
+  },
+  "20070": {
+    "country_hint": "turkey",
+    "crest": "turkey/gaziantep",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Gaziantep FK",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Gaziantep",
+    "slug": "gazisehir_gaziantep"
+  },
+  "202": {
+    "country_hint": null,
+    "crest": "argentina/argentina-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Argentina",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Argentina",
+    "slug": "arg"
+  },
+  "2022": {
+    "country_hint": "brazil",
+    "crest": "brazil/cruzeiro",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Cruzeiro",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cruzeiro",
+    "slug": "bra.cruzeiro"
+  },
+  "20232": {
+    "country_hint": "usa",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Inter Miami CF",
+    "national": false,
+    "reason": "ambiguous: usa/inter-miami-cf, usa/miami-fc",
+    "score": 1.0,
+    "short": "Miami",
+    "slug": "usa.inter_miami"
+  },
+  "2026": {
+    "country_hint": "brazil",
+    "crest": "brazil/sao-paulo",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "São Paulo",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "São Paulo",
+    "slug": "bra.sao_paulo"
+  },
+  "2029": {
+    "country_hint": "brazil",
+    "crest": "brazil/palmeiras",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Palmeiras",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Palmeiras",
+    "slug": "bra.palmeiras"
+  },
+  "203": {
+    "country_hint": null,
+    "crest": "mexico/mexico-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Mexico",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Mexico",
+    "slug": "mex"
+  },
+  "20301": {
+    "country_hint": null,
+    "crest": "sweden/mjallby",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Mjällby AIF",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Mjällby",
+    "slug": "mjallby"
+  },
+  "205": {
+    "country_hint": null,
+    "crest": "brazil/brazil-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Brazil",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Brazil",
+    "slug": "bra"
+  },
+  "206": {
+    "country_hint": null,
+    "crest": "canada/canada-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Canada",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Canada",
+    "slug": "can"
+  },
+  "20703": {
+    "country_hint": null,
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Inter D'Escaldes",
+    "national": false,
+    "reason": "ambiguous: andorra/inter-escaldes, italy/inter",
+    "score": 0.92,
+    "short": "Inter D'Escaldes",
+    "slug": "inter_descaldes"
+  },
+  "20710": {
+    "country_hint": null,
+    "crest": "bosnia-and-herzegovina/borac",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Borac Banja Luka",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Borac",
+    "slug": "borac_banja_luka"
+  },
+  "20729": {
+    "country_hint": "turkey",
+    "crest": "turkey/eyupspor",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Eyupspor",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Eyupspor",
+    "slug": "eyupspor"
+  },
+  "20770": {
+    "country_hint": "england",
+    "crest": "england/cray-wanderers",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Cray Wanderers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cray",
+    "slug": "cray_wanderers"
+  },
+  "20771": {
+    "country_hint": "england",
+    "crest": "england/marine",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Marine",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Marine",
+    "slug": "marine"
+  },
+  "20774": {
+    "country_hint": "india",
+    "crest": "india/mohun-bagan-super-giant",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Mohun Bagan Super Giant",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Mohun Bagan",
+    "slug": "atk_mohun_bagan"
+  },
+  "208": {
+    "country_hint": null,
+    "crest": "colombia/colombia-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Colombia",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Colombia",
+    "slug": "col"
+  },
+  "209": {
+    "country_hint": null,
+    "crest": "ecuador/ecuador-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Ecuador",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Ecuador",
+    "slug": "ecu"
+  },
+  "20906": {
+    "country_hint": "usa",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Austin FC",
+    "national": false,
+    "reason": "best guess too weak (fuzzy 0.92)",
+    "score": 0.923,
+    "short": "Austin",
+    "slug": "austin_fc"
+  },
+  "21": {
+    "country_hint": "argentina",
+    "crest": "argentina/velez-sarsfield",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Vélez Sarsfield",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Vélez ",
+    "slug": "arg.velez_sarsfield"
+  },
+  "210": {
+    "country_hint": null,
+    "crest": "paraguay/paraguay-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Paraguay",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Paraguay",
+    "slug": "par"
+  },
+  "212": {
+    "country_hint": null,
+    "crest": "uruguay/uruguay-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Uruguay",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Uruguay",
+    "slug": "uru"
+  },
+  "21300": {
+    "country_hint": "usa",
+    "crest": "usa/charlotte-fc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Charlotte FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Charlotte",
+    "slug": "charlotte_fc"
+  },
+  "21581": {
+    "country_hint": "portugal",
+    "crest": "portugal/casa-pia-ac",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Casa Pia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Casa Pia",
+    "slug": "casa_pia"
+  },
+  "216": {
+    "country_hint": "mexico",
+    "crest": "mexico/atlas",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Atlas",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Atlas",
+    "slug": "mex.atlas"
+  },
+  "21607": {
+    "country_hint": "portugal",
+    "crest": "portugal/academico-de-viseu",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Académico de Viseu",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Académico",
+    "slug": "viseu"
+  },
+  "21610": {
+    "country_hint": "portugal",
+    "crest": "portugal/estrela-da-amadora",
+    "how": "subset",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Estrela",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Estrela",
+    "slug": "estrela"
+  },
+  "21613": {
+    "country_hint": "portugal",
+    "crest": "portugal/alverca",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Alverca",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Alverca",
+    "slug": "alverca"
+  },
+  "21615": {
+    "country_hint": null,
+    "crest": "portugal/torreense",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Torreense",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Torreense",
+    "slug": "torreense"
+  },
+  "21711": {
+    "country_hint": "england",
+    "crest": "england/alvechurch",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Alvechurch",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Alvechurch",
+    "slug": "alvechurch"
+  },
+  "218": {
+    "country_hint": "mexico",
+    "crest": "mexico/cruz-azul",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Cruz Azul",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cruz Azul",
+    "slug": "mex.cruz_azul"
+  },
+  "21812": {
+    "country_hint": "usa",
+    "crest": "usa/st-louis-city-sc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "St. Louis CITY SC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "St. Louis",
+    "slug": "st._louis_city_sc"
+  },
+  "219": {
+    "country_hint": "mexico",
+    "crest": "mexico/cd-guadalajara",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Guadalajara",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Guadalajara",
+    "slug": "mex.guadalajara"
+  },
+  "21922": {
+    "country_hint": null,
+    "crest": "azerbaijan/sabah",
+    "how": "exact",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "Sabah FK",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sabah",
+    "slug": "sabah_fk"
+  },
+  "21943": {
+    "country_hint": null,
+    "crest": "albania/egnatia",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Egnatia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Egnatia",
+    "slug": "egnatia"
+  },
+  "220": {
+    "country_hint": "mexico",
+    "crest": "mexico/monterrey",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Monterrey",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Monterrey",
+    "slug": "mex.monterrey"
+  },
+  "22069": {
+    "country_hint": "india",
+    "crest": "india/inter-kashi",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Inter Kashi",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Inter Kashi",
+    "slug": "inter_kashi"
+  },
+  "222": {
+    "country_hint": "mexico",
+    "crest": "mexico/queretaro-fc",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Querétaro",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Queretaro",
+    "slug": "mex.queretaro"
+  },
+  "22281": {
+    "country_hint": null,
+    "crest": "cyprus/pafos",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Pafos",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Pafos",
+    "slug": "pafos"
+  },
+  "223": {
+    "country_hint": "mexico",
+    "crest": "mexico/toluca",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Toluca",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Toluca",
+    "slug": "mex.toluca"
+  },
+  "22468": {
+    "country_hint": "england",
+    "crest": "england/harborough-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Harborough Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Harborough",
+    "slug": "harborough_town"
+  },
+  "225": {
+    "country_hint": "mexico",
+    "crest": "mexico/santos-laguna",
+    "how": "alias",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Santos",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Santos",
+    "slug": "mex.santos"
+  },
+  "2250": {
+    "country_hint": "portugal",
+    "crest": "portugal/sporting-cp",
+    "how": "exact",
+    "leagues": [
+      "por.1",
+      "uefa.champions"
+    ],
+    "name": "Sporting CP",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sporting",
+    "slug": "por.sporting_lisbon"
+  },
+  "22529": {
+    "country_hint": "usa",
+    "crest": "usa/san-diego-fc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "San Diego FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "San Diego",
+    "slug": "san_diego_fc"
+  },
+  "226": {
+    "country_hint": "mexico",
+    "crest": "mexico/atlante",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Atlante",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Atlante",
+    "slug": "mex.atlante"
+  },
+  "227": {
+    "country_hint": "mexico",
+    "crest": "mexico/club-america",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "América",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "América",
+    "slug": "mex.america"
+  },
+  "228": {
+    "country_hint": "mexico",
+    "crest": "mexico/club-leon",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "León",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "León",
+    "slug": "mex.leon"
+  },
+  "229": {
+    "country_hint": "mexico",
+    "crest": "mexico/necaxa",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Necaxa",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Necaxa",
+    "slug": "mex.necaxa"
+  },
+  "2290": {
+    "country_hint": null,
+    "crest": "france/red-star-fc",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Red Star Belgrade",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Red Star",
+    "slug": "team.red_star_belgrade"
+  },
+  "231": {
+    "country_hint": "mexico",
+    "crest": "mexico/puebla",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Puebla",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Puebla",
+    "slug": "mex.puebla"
+  },
+  "232": {
+    "country_hint": "mexico",
+    "crest": "mexico/tigres-uanl",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Tigres UANL",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Tigres",
+    "slug": "mex.un_leon"
+  },
+  "233": {
+    "country_hint": "mexico",
+    "crest": "mexico/unam-pumas",
+    "how": "core",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Pumas UNAM",
+    "national": false,
+    "reason": "",
+    "score": 0.97,
+    "short": "UNAM",
+    "slug": "mex.unam"
+  },
+  "234": {
+    "country_hint": "mexico",
+    "crest": "mexico/pachuca",
+    "how": "exact",
+    "leagues": [
+      "mex.1"
+    ],
+    "name": "Pachuca",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Pachuca",
+    "slug": "mex.pachuca"
+  },
+  "235": {
+    "country_hint": "argentina",
+    "crest": "argentina/banfield",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Banfield",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Banfield",
+    "slug": "arg.banfield"
+  },
+  "239": {
+    "country_hint": "italy",
+    "crest": "italy/torino",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Torino",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Torino",
+    "slug": "ita.torino"
+  },
+  "243": {
+    "country_hint": "spain",
+    "crest": "spain/sevilla",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Sevilla",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sevilla",
+    "slug": "esp.fc_sevilla"
+  },
+  "244": {
+    "country_hint": "spain",
+    "crest": "spain/real-betis",
+    "how": "exact",
+    "leagues": [
+      "esp.1",
+      "uefa.champions"
+    ],
+    "name": "Real Betis",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Betis",
+    "slug": "esp.betis_sevilla"
+  },
+  "250": {
+    "country_hint": "scotland",
+    "crest": "scotland/st-mirren",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "St Mirren",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "St Mirren",
+    "slug": "sco.st_mirren"
+  },
+  "2502": {
+    "country_hint": "france",
+    "crest": "france/nice",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Nice",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Nice",
+    "slug": "fra.nice"
+  },
+  "2528": {
+    "country_hint": null,
+    "crest": "kazakhstan/kairat",
+    "how": "alias",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Kairat Almaty",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Kairat Almaty",
+    "slug": "team.kairat_almaty"
+  },
+  "254": {
+    "country_hint": "scotland",
+    "crest": "scotland/falkirk",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "Falkirk",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Falkirk",
+    "slug": "sco.falkirk"
+  },
+  "256": {
+    "country_hint": "scotland",
+    "crest": "scotland/celtic",
+    "how": "exact",
+    "leagues": [
+      "sco.1",
+      "uefa.europa"
+    ],
+    "name": "Celtic",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Celtic",
+    "slug": "sco.celtic"
+  },
+  "2565": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/pec-zwolle",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "PEC Zwolle",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "PEC Zwolle",
+    "slug": "ned.fc_zwolle"
+  },
+  "2566": {
+    "country_hint": "netherlands",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "Excelsior",
+    "national": false,
+    "reason": "ambiguous: netherlands/excelsior-maassluis, netherlands/excelsior-rotterdam",
+    "score": 0.92,
+    "short": "Excelsior",
+    "slug": "ned.excelsior"
+  },
+  "2567": {
+    "country_hint": "england",
+    "crest": "england/burton",
+    "how": "subset",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Burton Albion",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Burton Albion",
+    "slug": "eng.burton_albion"
+  },
+  "257": {
+    "country_hint": "scotland",
+    "crest": "scotland/rangers",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "Rangers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Rangers",
+    "slug": "sco.rangers"
+  },
+  "2570": {
+    "country_hint": null,
+    "crest": "uzbekistan/uzbekistan-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Uzbekistan",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Uzbekistan",
+    "slug": "uzb"
+  },
+  "2572": {
+    "country_hint": "italy",
+    "crest": "italy/como-1907",
+    "how": "subset",
+    "leagues": [
+      "ita.1",
+      "uefa.champions"
+    ],
+    "name": "Como",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Como",
+    "slug": "ita.como"
+  },
+  "258": {
+    "country_hint": "scotland",
+    "crest": "scotland/hibernian",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "Hibernian",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Hibernian",
+    "slug": "sco.hibernian"
+  },
+  "2588": {
+    "country_hint": "england",
+    "crest": "england/guiseley-afc",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Guiseley",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Guiseley",
+    "slug": "team.guiseley"
+  },
+  "2589": {
+    "country_hint": "england",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Stafford Rangers",
+    "national": false,
+    "reason": "no candidate in england",
+    "score": 0.0,
+    "short": "Stafford",
+    "slug": "team.stafford_rangers"
+  },
+  "2594": {
+    "country_hint": "england",
+    "crest": "england/crawley-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Crawley Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Crawley",
+    "slug": "eng.crawley_town"
+  },
+  "2595": {
+    "country_hint": "england",
+    "crest": "england/boreham-wood",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Boreham Wood",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Boreham Wood",
+    "slug": "team.boreham_wood"
+  },
+  "2597": {
+    "country_hint": null,
+    "crest": "cabo-verde/cabo-verde-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Cape Verde",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cape Verde",
+    "slug": "cpv"
+  },
+  "260": {
+    "country_hint": "scotland",
+    "crest": "scotland/kilmarnock",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "Kilmarnock",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Kilmarnock",
+    "slug": "sco.kilmarnock"
+  },
+  "261": {
+    "country_hint": "scotland",
+    "crest": "scotland/dundee",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "Dundee",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Dundee",
+    "slug": "sco.dundee"
+  },
+  "262": {
+    "country_hint": "scotland",
+    "crest": "scotland/hearts",
+    "how": "exact",
+    "leagues": [
+      "sco.1",
+      "uefa.europa.conf"
+    ],
+    "name": "Heart of Midlothian",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Hearts",
+    "slug": "sco.hearts"
+  },
+  "2620": {
+    "country_hint": null,
+    "crest": "egypt/egypt-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Egypt",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Egypt",
+    "slug": "egy"
+  },
+  "263": {
+    "country_hint": "scotland",
+    "crest": "scotland/aberdeen",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "Aberdeen",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Aberdeen",
+    "slug": "sco.aberdeen"
+  },
+  "264": {
+    "country_hint": "scotland",
+    "crest": "scotland/dundee-united",
+    "how": "alias",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "Dundee United",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Dundee Utd",
+    "slug": "sco.dundee_utd"
+  },
+  "2654": {
+    "country_hint": null,
+    "crest": "haiti/haiti-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Haiti",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Haiti",
+    "slug": "hai"
+  },
+  "2659": {
+    "country_hint": null,
+    "crest": "panama/panama-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Panama",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Panama",
+    "slug": "pan"
+  },
+  "266": {
+    "country_hint": "scotland",
+    "crest": "scotland/motherwell",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "Motherwell",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Motherwell",
+    "slug": "sco.motherwell"
+  },
+  "2666": {
+    "country_hint": null,
+    "crest": "new-zealand/new-zealand-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "New Zealand",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "New Zealand",
+    "slug": "nzl"
+  },
+  "267": {
+    "country_hint": "scotland",
+    "crest": "scotland/st-johnstone",
+    "how": "exact",
+    "leagues": [
+      "sco.1"
+    ],
+    "name": "St Johnstone",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "St Johnstone",
+    "slug": "sco.st_johnstone"
+  },
+  "2674": {
+    "country_hint": "brazil",
+    "crest": "brazil/santos",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Santos",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Santos",
+    "slug": "bra.santos"
+  },
+  "268": {
+    "country_hint": "germany",
+    "crest": "germany/borussia-monchengladbach",
+    "how": "exact",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "Borussia Mönchengladbach",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Gladbach",
+    "slug": "ger.borussia_mgladbach"
+  },
+  "2697": {
+    "country_hint": "france",
+    "crest": "france/le-mans",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Le Mans",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Le Mans",
+    "slug": "fra.le_mans"
+  },
+  "2726": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/ado-den-haag",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "ADO Den Haag",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "ADO Den Haag",
+    "slug": "ned.ado_den_haag"
+  },
+  "273": {
+    "country_hint": "france",
+    "crest": "france/lorient",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Lorient",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lorient",
+    "slug": "fra.lorient"
+  },
+  "2731": {
+    "country_hint": "england",
+    "crest": "england/accrington",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Accrington Stanley",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Accrington",
+    "slug": "eng.accrington_stanley"
+  },
+  "279": {
+    "country_hint": "england",
+    "crest": "england/doncaster-rovers",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Doncaster Rovers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Doncaster",
+    "slug": "eng.doncaster"
+  },
+  "2790": {
+    "country_hint": null,
+    "crest": "austria/salzburg",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "RB Salzburg",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "RB Salzburg",
+    "slug": "aut.sv_salzburg"
+  },
+  "280": {
+    "country_hint": "england",
+    "crest": "england/barnet",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Barnet",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Barnet",
+    "slug": "eng.barnet"
+  },
+  "282": {
+    "country_hint": "england",
+    "crest": "england/forest-green-rovers",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Forest Green Rovers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Forest Green",
+    "slug": "eng.forest_green"
+  },
+  "284": {
+    "country_hint": "england",
+    "crest": "england/yeovil",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Yeovil Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Yeovil",
+    "slug": "eng.yeovil"
+  },
+  "285": {
+    "country_hint": "england",
+    "crest": "england/stevenage",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Stevenage",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Stevenage",
+    "slug": "eng.stevenage"
+  },
+  "2850": {
+    "country_hint": null,
+    "crest": "congo-dr/congo-dr-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Congo DR",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Congo DR",
+    "slug": "rdc"
+  },
+  "2869": {
+    "country_hint": null,
+    "crest": "morocco/morocco-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Morocco",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Morocco",
+    "slug": "mar"
+  },
+  "2917": {
+    "country_hint": null,
+    "crest": "jordan/jordan-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Jordan",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Jordan",
+    "slug": "jor"
+  },
+  "2922": {
+    "country_hint": "spain",
+    "crest": "spain/getafe",
+    "how": "exact",
+    "leagues": [
+      "esp.1",
+      "uefa.europa.conf"
+    ],
+    "name": "Getafe",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Getafe",
+    "slug": "esp.getafe"
+  },
+  "2925": {
+    "country_hint": "italy",
+    "crest": "italy/cagliari",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Cagliari",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cagliari",
+    "slug": "ita.cagliari"
+  },
+  "293": {
+    "country_hint": "england",
+    "crest": "england/dover-athletic",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Dover Athletic",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Dover",
+    "slug": "eng.dover"
+  },
+  "2950": {
+    "country_hint": "germany",
+    "crest": "germany/mainz-05",
+    "how": "alias",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "Mainz",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Mainz",
+    "slug": "ger.mainz"
+  },
+  "2975": {
+    "country_hint": "argentina",
+    "crest": "argentina/instituto-cordoba",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Instituto (Córdoba)",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Instituto",
+    "slug": "arg.instituto_de_cordoba"
+  },
+  "2980": {
+    "country_hint": null,
+    "crest": "norway/bodo-glimt",
+    "how": "exact",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "Bodo/Glimt",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bodo/Glimt",
+    "slug": "team.bodoglimt"
+  },
+  "2990": {
+    "country_hint": null,
+    "crest": "poland/lech-poznan",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Lech Poznan",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lech Poznan",
+    "slug": "pol.lech_poznan"
+  },
+  "2994": {
+    "country_hint": "portugal",
+    "crest": "portugal/sc-braga",
+    "how": "exact",
+    "leagues": [
+      "por.1",
+      "uefa.europa.conf"
+    ],
+    "name": "Braga",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Braga",
+    "slug": "por.braga"
+  },
+  "3": {
+    "country_hint": "argentina",
+    "crest": "argentina/argeninos-juniors",
+    "how": "fuzzy",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Argentinos Juniors",
+    "national": false,
+    "reason": "",
+    "score": 0.971,
+    "short": "Argentinos ",
+    "slug": "arg.argentinos_juniors"
+  },
+  "301": {
+    "country_hint": "england",
+    "crest": "england/luton-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Luton Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Luton",
+    "slug": "eng.luton"
+  },
+  "302": {
+    "country_hint": "england",
+    "crest": "england/shrewsbury",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Shrewsbury Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Shrewsbury",
+    "slug": "eng.shrewsbury"
+  },
+  "3024": {
+    "country_hint": null,
+    "crest": "switzerland/thun",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "FC Thun",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "FC Thun",
+    "slug": "sui.fc_thun"
+  },
+  "303": {
+    "country_hint": "england",
+    "crest": "england/rochdale",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Rochdale",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Rochdale",
+    "slug": "eng.rochdale"
+  },
+  "304": {
+    "country_hint": "england",
+    "crest": "england/mansfield",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Mansfield Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Mansfield",
+    "slug": "eng.mansfield"
+  },
+  "306": {
+    "country_hint": "england",
+    "crest": "england/hull-city",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Hull City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Hull",
+    "slug": "eng.hull"
+  },
+  "307": {
+    "country_hint": "england",
+    "crest": "england/plymouth-argyle",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Plymouth Argyle",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Plymouth",
+    "slug": "eng.plymouth"
+  },
+  "308": {
+    "country_hint": "england",
+    "crest": "england/bristol-rovers",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Bristol Rovers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bristol Rovers",
+    "slug": "eng.bristol_rovers"
+  },
+  "309": {
+    "country_hint": "england",
+    "crest": "england/leyton-orient",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Leyton Orient",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Leyton Orient",
+    "slug": "eng.leyton_orient"
+  },
+  "3101": {
+    "country_hint": null,
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "FC Nordsjælland",
+    "national": false,
+    "reason": "best guess too weak (fuzzy 0.92)",
+    "score": 0.917,
+    "short": "Nordsjælland",
+    "slug": "den.fc_nordsjlland"
+  },
+  "311": {
+    "country_hint": "england",
+    "crest": "england/oxford-united",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Oxford United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Oxford Utd",
+    "slug": "eng.oxford_utd"
+  },
+  "312": {
+    "country_hint": "england",
+    "crest": "england/halifax-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "FC Halifax Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Halifax",
+    "slug": "eng.halifax"
+  },
+  "3129": {
+    "country_hint": "england",
+    "crest": "england/bromley",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Bromley",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bromley",
+    "slug": "betbrain.bromley"
+  },
+  "313": {
+    "country_hint": "england",
+    "crest": "england/scunthorpe",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Scunthorpe United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Scunthorpe",
+    "slug": "eng.scunthorpe"
+  },
+  "314": {
+    "country_hint": "england",
+    "crest": "england/lincoln-city",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Lincoln City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lincoln City",
+    "slug": "eng.lincoln_city"
+  },
+  "315": {
+    "country_hint": "england",
+    "crest": "england/york",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "York City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "York City",
+    "slug": "eng.york"
+  },
+  "318": {
+    "country_hint": "england",
+    "crest": "england/swansea-city",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Swansea City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Swansea",
+    "slug": "eng.swansea"
+  },
+  "319": {
+    "country_hint": "england",
+    "crest": "england/kidderminster-harriers",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Kidderminster Harriers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Kid'minster",
+    "slug": "eng.kidderminster"
+  },
+  "320": {
+    "country_hint": "england",
+    "crest": "england/cheltenham",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Cheltenham Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cheltenham",
+    "slug": "eng.cheltenham"
+  },
+  "322": {
+    "country_hint": "england",
+    "crest": "england/carlisle",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Carlisle United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Carlisle",
+    "slug": "eng.carlisle"
+  },
+  "3231": {
+    "country_hint": "england",
+    "crest": "england/sutton-united",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Sutton United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sutton Utd",
+    "slug": "eng.sutton_united"
+  },
+  "3236": {
+    "country_hint": "france",
+    "crest": "france/le-havre-ac",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Le Havre AC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Le Havre AC",
+    "slug": "fra.le_havre_ac"
+  },
+  "324": {
+    "country_hint": "england",
+    "crest": "england/exeter",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Exeter City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Exeter",
+    "slug": "eng.exeter"
+  },
+  "3263": {
+    "country_hint": "italy",
+    "crest": "italy/genoa",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Genoa",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Genoa",
+    "slug": "ita.genoa"
+  },
+  "3307": {
+    "country_hint": "germany",
+    "crest": "germany/paderborn",
+    "how": "exact",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "SC Paderborn 07",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Paderborn",
+    "slug": "ger.sc_paderborn_07"
+  },
+  "331": {
+    "country_hint": "england",
+    "crest": "england/brighton",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.europa.conf"
+    ],
+    "name": "Brighton & Hove Albion",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Brighton",
+    "slug": "eng.brighton"
+  },
+  "332": {
+    "country_hint": "england",
+    "crest": "england/oldham",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Oldham Athletic",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Oldham",
+    "slug": "eng.oldham"
+  },
+  "333": {
+    "country_hint": "england",
+    "crest": "england/bristol-city",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Bristol City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bristol City",
+    "slug": "eng.bristol_city"
+  },
+  "334": {
+    "country_hint": "england",
+    "crest": "england/queens-park-rangers",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Queens Park Rangers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "QPR",
+    "slug": "eng.qpr"
+  },
+  "335": {
+    "country_hint": "england",
+    "crest": "england/huddersfield",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Huddersfield Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Huddersfield",
+    "slug": "eng.huddersfield"
+  },
+  "336": {
+    "country_hint": "england",
+    "crest": "england/stoke-city",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Stoke City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Stoke",
+    "slug": "eng.stoke"
+  },
+  "3362": {
+    "country_hint": null,
+    "crest": "slovenia/celje",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "NK Celje",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "NK Celje",
+    "slug": "team.nk_publikum_celje.betbrain"
+  },
+  "337": {
+    "country_hint": "england",
+    "crest": "england/brentford",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Brentford",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Brentford",
+    "slug": "eng.brentford"
+  },
+  "338": {
+    "country_hint": "england",
+    "crest": "england/reading",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Reading",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Reading",
+    "slug": "eng.reading"
+  },
+  "339": {
+    "country_hint": "england",
+    "crest": "england/colchester",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Colchester United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Colchester",
+    "slug": "eng.colchester"
+  },
+  "340": {
+    "country_hint": "england",
+    "crest": "england/notts-county",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Notts County",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Notts County",
+    "slug": "eng.notts_county"
+  },
+  "341": {
+    "country_hint": "england",
+    "crest": "england/swindon-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Swindon Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Swindon",
+    "slug": "eng.swindon"
+  },
+  "342": {
+    "country_hint": "england",
+    "crest": "england/peterborough",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Peterborough United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Peterborough",
+    "slug": "eng.peterborough"
+  },
+  "343": {
+    "country_hint": "england",
+    "crest": "england/chesterfield",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Chesterfield",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Chesterfield",
+    "slug": "eng.chesterfield"
+  },
+  "344": {
+    "country_hint": "england",
+    "crest": "england/wycombe",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Wycombe Wanderers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Wycombe",
+    "slug": "eng.wycombe"
+  },
+  "3445": {
+    "country_hint": "brazil",
+    "crest": "brazil/fluminense",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Fluminense",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Fluminense",
+    "slug": "bra.fluminense_fc"
+  },
+  "345": {
+    "country_hint": "england",
+    "crest": "england/tranmere",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Tranmere Rovers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Tranmere",
+    "slug": "eng.tranmere"
+  },
+  "3454": {
+    "country_hint": "brazil",
+    "crest": "brazil/vasco-da-gama",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Vasco da Gama",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Vasco",
+    "slug": "bra.cr_vasco_da_gama"
+  },
+  "3456": {
+    "country_hint": "brazil",
+    "crest": "brazil/coritiba",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Coritiba",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Coritiba",
+    "slug": "bra.coritiba_fbc"
+  },
+  "3457": {
+    "country_hint": "brazil",
+    "crest": "brazil/vitoria",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Vitória",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Vitória",
+    "slug": "bra.ec_vitoria"
+  },
+  "3458": {
+    "country_hint": "brazil",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Athletico-PR",
+    "national": false,
+    "reason": "best guess too weak (fuzzy 0.80)",
+    "score": 0.8,
+    "short": "Athletico-PR",
+    "slug": "bra.atletico_paranaense"
+  },
+  "346": {
+    "country_hint": "england",
+    "crest": "england/blackpool",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Blackpool",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Blackpool",
+    "slug": "eng.blackpool"
+  },
+  "347": {
+    "country_hint": "england",
+    "crest": "england/cardiff-city",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Cardiff City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cardiff",
+    "slug": "eng.cardiff"
+  },
+  "3472": {
+    "country_hint": "portugal",
+    "crest": "portugal/nacional-da-madeira",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "C.D. Nacional",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Nacional",
+    "slug": "por.cd_nacional_de_madeira"
+  },
+  "348": {
+    "country_hint": "england",
+    "crest": "england/port-vale",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Port Vale",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Port Vale",
+    "slug": "eng.port_vale"
+  },
+  "349": {
+    "country_hint": "england",
+    "crest": "england/bournemouth",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.europa"
+    ],
+    "name": "AFC Bournemouth",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bournemouth",
+    "slug": "eng.bournemouth"
+  },
+  "350": {
+    "country_hint": "england",
+    "crest": "england/wigan",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Wigan Athletic",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Wigan",
+    "slug": "eng.wigan"
+  },
+  "351": {
+    "country_hint": "england",
+    "crest": "england/cambridge-united",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Cambridge United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cambridge",
+    "slug": "eng.cambridge_utd"
+  },
+  "352": {
+    "country_hint": "england",
+    "crest": "england/wrexham",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Wrexham",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Wrexham",
+    "slug": "eng.wrexham"
+  },
+  "353": {
+    "country_hint": "england",
+    "crest": "england/northampton",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Northampton Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Northampton",
+    "slug": "eng.northampton"
+  },
+  "357": {
+    "country_hint": "england",
+    "crest": "england/leeds-united",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Leeds United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Leeds",
+    "slug": "eng.leeds"
+  },
+  "358": {
+    "country_hint": "england",
+    "crest": "england/bolton",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Bolton Wanderers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bolton",
+    "slug": "eng.bolton"
+  },
+  "359": {
+    "country_hint": "england",
+    "crest": "england/arsenal",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.champions"
+    ],
+    "name": "Arsenal",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Arsenal",
+    "slug": "eng.arsenal"
+  },
+  "360": {
+    "country_hint": "england",
+    "crest": "england/manchester-united",
+    "how": "alias",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.champions"
+    ],
+    "name": "Manchester United",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Man Utd",
+    "slug": "eng.man_utd"
+  },
+  "361": {
+    "country_hint": "england",
+    "crest": "england/newcastle",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Newcastle United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Newcastle",
+    "slug": "eng.newcastle"
+  },
+  "3611": {
+    "country_hint": null,
+    "crest": "belgium/gent",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "KAA Gent",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "KAA Gent",
+    "slug": "bel.kaa_gent"
+  },
+  "362": {
+    "country_hint": "england",
+    "crest": "england/aston-villa",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.champions"
+    ],
+    "name": "Aston Villa",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Aston Villa",
+    "slug": "eng.aston_villa"
+  },
+  "363": {
+    "country_hint": "england",
+    "crest": "england/chelsea",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Chelsea",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Chelsea",
+    "slug": "eng.chelsea"
+  },
+  "364": {
+    "country_hint": "england",
+    "crest": "england/liverpool",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.champions"
+    ],
+    "name": "Liverpool",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Liverpool",
+    "slug": "eng.liverpool"
+  },
+  "365": {
+    "country_hint": "england",
+    "crest": "england/blackburn-rovers",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Blackburn Rovers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Blackburn",
+    "slug": "eng.blackburn"
+  },
+  "366": {
+    "country_hint": "england",
+    "crest": "england/sunderland",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.europa"
+    ],
+    "name": "Sunderland",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sunderland",
+    "slug": "eng.sunderland"
+  },
+  "367": {
+    "country_hint": "england",
+    "crest": "england/tottenham",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Tottenham Hotspur",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Spurs",
+    "slug": "eng.tottenham"
+  },
+  "368": {
+    "country_hint": "england",
+    "crest": "england/everton",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Everton",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Everton",
+    "slug": "eng.everton"
+  },
+  "369": {
+    "country_hint": "england",
+    "crest": "england/middlesbrough",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Middlesbrough",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Boro",
+    "slug": "eng.middlesbrough"
+  },
+  "3696": {
+    "country_hint": "portugal",
+    "crest": "portugal/moreirense",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Moreirense",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Moreirense",
+    "slug": "por.moreirense"
+  },
+  "3699": {
+    "country_hint": "portugal",
+    "crest": "portugal/gil-vicente",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Gil Vicente",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Gil Vicente",
+    "slug": "por.gil_vicente"
+  },
+  "370": {
+    "country_hint": "england",
+    "crest": "england/fulham",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Fulham",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Fulham",
+    "slug": "eng.fulham"
+  },
+  "3706": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/go-ahead-eagles",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "Go Ahead Eagles",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Go Ahead Eagles",
+    "slug": "ned.go_ahead_eagles"
+  },
+  "371": {
+    "country_hint": "england",
+    "crest": "england/west-ham",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "West Ham United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "West Ham",
+    "slug": "eng.west_ham"
+  },
+  "372": {
+    "country_hint": "england",
+    "crest": "england/charlton",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Charlton Athletic",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Charlton",
+    "slug": "eng.charlton"
+  },
+  "373": {
+    "country_hint": "england",
+    "crest": "england/ipswich",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Ipswich Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Ipswich",
+    "slug": "eng.ipswich"
+  },
+  "3735": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/telstar",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "Telstar",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Telstar",
+    "slug": "ned.sc_stormvogels_telstar"
+  },
+  "3736": {
+    "country_hint": "netherlands",
+    "crest": "netherlands/sc-cambuur",
+    "how": "exact",
+    "leagues": [
+      "ned.1"
+    ],
+    "name": "SC Cambuur",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Cambuur",
+    "slug": "ned.cambuur_leeuwarden"
+  },
+  "374": {
+    "country_hint": "england",
+    "crest": "england/derby-county",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Derby County",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Derby",
+    "slug": "eng.derby"
+  },
+  "3746": {
+    "country_hint": null,
+    "crest": "austria/sturm-graz",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "SK Sturm Graz",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sturm Graz",
+    "slug": "aut.sk_sturm_graz"
+  },
+  "375": {
+    "country_hint": "england",
+    "crest": "england/leicester",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Leicester City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Leicester",
+    "slug": "eng.leicester"
+  },
+  "3751": {
+    "country_hint": "spain",
+    "crest": "spain/elche",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Elche",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Elche",
+    "slug": "esp.elche"
+  },
+  "376": {
+    "country_hint": "england",
+    "crest": "england/southampton",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Southampton",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Southampton",
+    "slug": "eng.southampton"
+  },
+  "379": {
+    "country_hint": "england",
+    "crest": "england/burnley",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Burnley",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Burnley",
+    "slug": "eng.burnley"
+  },
+  "380": {
+    "country_hint": "england",
+    "crest": "england/wolves",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Wolverhampton Wanderers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Wolves",
+    "slug": "eng.wolverhampton"
+  },
+  "3802": {
+    "country_hint": "england",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "AFC Wimbledon",
+    "national": false,
+    "reason": "ambiguous: england/afc-wimbledon, england/wimbledon-fc",
+    "score": 1.0,
+    "short": "Wimbledon",
+    "slug": "betbrain.afc_wimbledon"
+  },
+  "381": {
+    "country_hint": "england",
+    "crest": "england/norwich-city",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Norwich City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Norwich City",
+    "slug": "eng.norwich"
+  },
+  "382": {
+    "country_hint": "england",
+    "crest": "england/manchester-city",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.champions"
+    ],
+    "name": "Manchester City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Man City",
+    "slug": "eng.man_city"
+  },
+  "3822": {
+    "country_hint": "portugal",
+    "crest": "portugal/rio-ave",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Rio Ave",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Rio Ave",
+    "slug": "por.rio_ave"
+  },
+  "383": {
+    "country_hint": "england",
+    "crest": "england/west-bromwich-albion",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "West Bromwich Albion",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "West Brom",
+    "slug": "eng.west_brom"
+  },
+  "384": {
+    "country_hint": "england",
+    "crest": "england/crystal-palace",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup",
+      "uefa.europa"
+    ],
+    "name": "Crystal Palace",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "C Palace",
+    "slug": "eng.crystal_palace"
+  },
+  "3841": {
+    "country_hint": "germany",
+    "crest": "germany/augsburg",
+    "how": "exact",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "FC Augsburg",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Augsburg",
+    "slug": "ger.fc_augsburg"
+  },
+  "385": {
+    "country_hint": "england",
+    "crest": "england/portsmouth",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Portsmouth",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Portsmouth",
+    "slug": "eng.portsmouth"
+  },
+  "386": {
+    "country_hint": "england",
+    "crest": "england/grimsby",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Grimsby Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Grimsby",
+    "slug": "eng.grimsby"
+  },
+  "387": {
+    "country_hint": "england",
+    "crest": "england/bradford",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Bradford City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bradford",
+    "slug": "eng.bradford"
+  },
+  "388": {
+    "country_hint": "england",
+    "crest": "england/coventry-city",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Coventry City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Coventry",
+    "slug": "eng.coventry"
+  },
+  "3887": {
+    "country_hint": "england",
+    "crest": "england/wealdstone",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Wealdstone",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Wealdstone",
+    "slug": "team.wealdstone.betbrain"
+  },
+  "389": {
+    "country_hint": "england",
+    "crest": "england/gillingham",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Gillingham",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Gillingham",
+    "slug": "eng.gillingham"
+  },
+  "3891": {
+    "country_hint": "england",
+    "crest": "england/fleetwood-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Fleetwood Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Fleetwood Town",
+    "slug": "team.fleetwood_town.betbrain"
+  },
+  "3897": {
+    "country_hint": "england",
+    "crest": "england/eastleigh",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Eastleigh",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Eastleigh",
+    "slug": "team.eastleigh.betbrain"
+  },
+  "390": {
+    "country_hint": "england",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Milton Keynes Dons",
+    "national": false,
+    "reason": "ambiguous: england/afc-wimbledon, england/mk-dons, england/wimbledon-fc",
+    "score": 1.0,
+    "short": "MK Dons",
+    "slug": "eng.wimbledon"
+  },
+  "391": {
+    "country_hint": "england",
+    "crest": "england/millwall",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Millwall",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Millwall",
+    "slug": "eng.millwall"
+  },
+  "392": {
+    "country_hint": "england",
+    "crest": "england/birmingham",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Birmingham City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Birmingham",
+    "slug": "eng.birmingham"
+  },
+  "393": {
+    "country_hint": "england",
+    "crest": "england/nottingham-forest",
+    "how": "exact",
+    "leagues": [
+      "eng.1",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Nottingham Forest",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Nottm Forest",
+    "slug": "eng.nottm_forest"
+  },
+  "394": {
+    "country_hint": "england",
+    "crest": "england/preston-north-end",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Preston North End",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Preston",
+    "slug": "eng.preston"
+  },
+  "395": {
+    "country_hint": "england",
+    "crest": "england/watford",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Watford",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Watford",
+    "slug": "eng.watford"
+  },
+  "396": {
+    "country_hint": "england",
+    "crest": "england/crewe",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Crewe Alexandra",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Crewe",
+    "slug": "eng.crewe"
+  },
+  "397": {
+    "country_hint": "england",
+    "crest": "england/barnsley",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Barnsley",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Barnsley",
+    "slug": "eng.barnsley"
+  },
+  "398": {
+    "country_hint": "england",
+    "crest": "england/sheffield-united",
+    "how": "exact",
+    "leagues": [
+      "eng.2",
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Sheffield United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sheffield Utd",
+    "slug": "eng.sheff_utd"
+  },
+  "399": {
+    "country_hint": "england",
+    "crest": "england/sheffield-wednesday",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Sheffield Wednesday",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sheffield Wed",
+    "slug": "eng.sheff_wed"
+  },
+  "3997": {
+    "country_hint": "italy",
+    "crest": "italy/sassuolo",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Sassuolo",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sassuolo",
+    "slug": "ita.sassuolo"
+  },
+  "4": {
+    "country_hint": "argentina",
+    "crest": "argentina/belgrano",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Belgrano (Córdoba)",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Belgrano ",
+    "slug": "arg.belgrano_de_cordoba"
+  },
+  "400": {
+    "country_hint": "england",
+    "crest": "england/stockport-county",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Stockport County",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Stockport",
+    "slug": "eng.stockport"
+  },
+  "4007": {
+    "country_hint": "italy",
+    "crest": "italy/monza",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Monza",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Monza",
+    "slug": "ita.monza"
+  },
+  "401": {
+    "country_hint": "england",
+    "crest": "england/walsall",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Walsall",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Walsall",
+    "slug": "eng.walsall"
+  },
+  "402": {
+    "country_hint": "england",
+    "crest": "england/rotherham",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Rotherham United",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Rotherham",
+    "slug": "eng.rotherham"
+  },
+  "4057": {
+    "country_hint": "italy",
+    "crest": "italy/frosinone",
+    "how": "exact",
+    "leagues": [
+      "ita.1"
+    ],
+    "name": "Frosinone",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Frosinone",
+    "slug": "ita.frosinone"
+  },
+  "432": {
+    "country_hint": "turkey",
+    "crest": "turkey/galatasaray",
+    "how": "exact",
+    "leagues": [
+      "tur.1",
+      "uefa.champions"
+    ],
+    "name": "Galatasaray",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Galatasaray",
+    "slug": "tur.galatasaray"
+  },
+  "433": {
+    "country_hint": null,
+    "crest": "czech-republic/sparta-praha",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Sparta Prague",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sparta",
+    "slug": "cze.sparta_prague"
+  },
+  "435": {
+    "country_hint": null,
+    "crest": "greece/olympiacos",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Olympiacos",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Olympiacos",
+    "slug": "gre.olympiacos"
+  },
+  "436": {
+    "country_hint": "turkey",
+    "crest": "turkey/fenerbahce",
+    "how": "exact",
+    "leagues": [
+      "tur.1",
+      "uefa.champions"
+    ],
+    "name": "Fenerbahce",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Fenerbahce",
+    "slug": "tur.fenerbahce"
+  },
+  "437": {
+    "country_hint": "portugal",
+    "crest": "portugal/fc-porto",
+    "how": "exact",
+    "leagues": [
+      "por.1",
+      "uefa.champions"
+    ],
+    "name": "FC Porto",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "FC Porto",
+    "slug": "por.porto"
+  },
+  "4375": {
+    "country_hint": null,
+    "crest": "iraq/iraq-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Iraq",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Iraq",
+    "slug": "irq"
+  },
+  "4398": {
+    "country_hint": null,
+    "crest": "qatar/qatar-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Qatar",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Qatar",
+    "slug": "qat"
+  },
+  "441": {
+    "country_hint": null,
+    "crest": "belgium/anderlecht",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Anderlecht",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Anderlecht",
+    "slug": "bel.anderlecht"
+  },
+  "4411": {
+    "country_hint": null,
+    "crest": "austria/lask",
+    "how": "subset",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "LASK Linz",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "LASK Linz",
+    "slug": "aut.lask_linz"
+  },
+  "443": {
+    "country_hint": null,
+    "crest": "greece/panathinaikos",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Panathinaikos",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Panathinaikos",
+    "slug": "gre.panathinaikos"
+  },
+  "4469": {
+    "country_hint": null,
+    "crest": "ghana/ghana-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Ghana",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Ghana",
+    "slug": "gha"
+  },
+  "448": {
+    "country_hint": null,
+    "crest": "england/england-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "England",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "England",
+    "slug": "eng"
+  },
+  "4489": {
+    "country_hint": "england",
+    "crest": "england/oxford-city",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Oxford City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Oxford City",
+    "slug": "team.oxford_city.betbrain"
+  },
+  "449": {
+    "country_hint": null,
+    "crest": "netherlands/dutch-national-team",
+    "how": "core",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Netherlands",
+    "national": true,
+    "reason": "",
+    "score": 0.95,
+    "short": "Netherlands",
+    "slug": "ned"
+  },
+  "450": {
+    "country_hint": null,
+    "crest": "czech-republic/czech-republic-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Czechia",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Czechia",
+    "slug": "cze"
+  },
+  "451": {
+    "country_hint": null,
+    "crest": "south-korea/south-korea-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "South Korea",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "South Korea",
+    "slug": "kors"
+  },
+  "452": {
+    "country_hint": null,
+    "crest": "bosnia-and-herzegovina/bosnia-and-herzegovina-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Bosnia-Herzegovina",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bosnia-Herz",
+    "slug": "bih"
+  },
+  "459": {
+    "country_hint": null,
+    "crest": "belgium/belgium-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Belgium",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Belgium",
+    "slug": "bel"
+  },
+  "464": {
+    "country_hint": null,
+    "crest": "norway/norway-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Norway",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Norway",
+    "slug": "nor"
+  },
+  "465": {
+    "country_hint": null,
+    "crest": "turkey/turkey-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Türkiye",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Türkiye",
+    "slug": "tur"
+  },
+  "466": {
+    "country_hint": null,
+    "crest": "sweden/sweden-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Sweden",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sweden",
+    "slug": "swe"
+  },
+  "467": {
+    "country_hint": null,
+    "crest": "south-africa/south-africa-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "South Africa",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "South Africa",
+    "slug": "rsa"
+  },
+  "469": {
+    "country_hint": null,
+    "crest": "iran/iran-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Iran",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Iran",
+    "slug": "irn"
+  },
+  "4703": {
+    "country_hint": "england",
+    "crest": "england/salford-city",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Salford City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Salford City",
+    "slug": "betbrain.salford_city"
+  },
+  "474": {
+    "country_hint": null,
+    "crest": "austria/austria-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Austria",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Austria",
+    "slug": "aut"
+  },
+  "475": {
+    "country_hint": null,
+    "crest": "switzerland/switzerland-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Switzerland",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Switzerland",
+    "slug": "sui"
+  },
+  "477": {
+    "country_hint": null,
+    "crest": "croatia/croatia-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Croatia",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Croatia",
+    "slug": "cro"
+  },
+  "4771": {
+    "country_hint": "usa",
+    "crest": "usa/real-salt-lake",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Real Salt Lake",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Salt Lake",
+    "slug": "usa.real_salt_lake"
+  },
+  "478": {
+    "country_hint": null,
+    "crest": "france/france-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "France",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "France",
+    "slug": "fra"
+  },
+  "4789": {
+    "country_hint": null,
+    "crest": "cote-d-ivoire/cote-d-ivoire-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Ivory Coast",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Ivory Coast",
+    "slug": "civ"
+  },
+  "481": {
+    "country_hint": null,
+    "crest": "germany/germany-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Germany",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Germany",
+    "slug": "ger"
+  },
+  "482": {
+    "country_hint": null,
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Portugal",
+    "national": true,
+    "reason": "no national-team folder found, tried: portugal",
+    "score": 0.0,
+    "short": "Portugal",
+    "slug": "por"
+  },
+  "489": {
+    "country_hint": null,
+    "crest": "croatia/hajduk-split",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Hajduk Split",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Hajduk Split",
+    "slug": "cro.hajduk_split"
+  },
+  "490": {
+    "country_hint": null,
+    "crest": "bulgaria/levski",
+    "how": "subset",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Levski Sofia",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Levski Sofia",
+    "slug": "bul.levski_sofia"
+  },
+  "493": {
+    "country_hint": null,
+    "crest": "ukraine/shakhtar",
+    "how": "exact",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "Shakhtar Donetsk",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Shakhtar",
+    "slug": "ukr.shakhtar_donetsk"
+  },
+  "4936": {
+    "country_hint": "brazil",
+    "crest": "brazil/clube-do-remo",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Remo",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Remo",
+    "slug": "betbrain.clube_do_remo"
+  },
+  "494": {
+    "country_hint": null,
+    "crest": "czech-republic/slavia-praha",
+    "how": "alias",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "Slavia Prague",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Slavia Prague",
+    "slug": "slavia_prague"
+  },
+  "5": {
+    "country_hint": "argentina",
+    "crest": "argentina/boca-juniors",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Boca Juniors",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Boca ",
+    "slug": "arg.boca_juniors"
+  },
+  "510": {
+    "country_hint": null,
+    "crest": "norway/viking",
+    "how": "exact",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "Viking FK",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Viking FK",
+    "slug": "team.viking_fk"
+  },
+  "521": {
+    "country_hint": null,
+    "crest": "slovakia/s-bratislava",
+    "how": "exact",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "Slovan Bratislava",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "S Bratislava",
+    "slug": "svk.slovan_bratislava"
+  },
+  "5309": {
+    "country_hint": "portugal",
+    "crest": "portugal/vitoria-de-guimaraes",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Vitória de Guimaraes",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Vitória ",
+    "slug": "por.guimaraes"
+  },
+  "552": {
+    "country_hint": "portugal",
+    "crest": "portugal/maritimo",
+    "how": "exact",
+    "leagues": [
+      "por.1"
+    ],
+    "name": "Maritimo",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Maritimo",
+    "slug": "por.maritimo"
+  },
+  "570": {
+    "country_hint": null,
+    "crest": "belgium/club-brugge",
+    "how": "exact",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "Club Brugge",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Club Brugge",
+    "slug": "bel.club_brugge"
+  },
+  "572": {
+    "country_hint": null,
+    "crest": "denmark/midtjylland",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "FC Midtjylland",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Midtjylland",
+    "slug": "den.fc_midtjylland"
+  },
+  "580": {
+    "country_hint": null,
+    "crest": "scotland/scotland-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Scotland",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Scotland",
+    "slug": "sco"
+  },
+  "5807": {
+    "country_hint": null,
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Union St.-Gilloise",
+    "national": false,
+    "reason": "ambiguous: argentina/union, spain/la-union",
+    "score": 1.0,
+    "short": "Union SG",
+    "slug": "team.union_st.-gilloise.betbrain"
+  },
+  "597": {
+    "country_hint": null,
+    "crest": "croatia/dinamo-zagreb",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Dinamo Zagreb",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Dinamo Zagreb",
+    "slug": "cro.dinamo_zagreb"
+  },
+  "598": {
+    "country_hint": "germany",
+    "crest": "germany/union-berlin",
+    "how": "exact",
+    "leagues": [
+      "ger.1"
+    ],
+    "name": "1. FC Union Berlin",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Union Berlin",
+    "slug": "ger.fc_union_berlin"
+  },
+  "6077": {
+    "country_hint": "usa",
+    "crest": "usa/houston-dynamo",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Houston Dynamo FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Houston",
+    "slug": "usa.houston"
+  },
+  "6079": {
+    "country_hint": "brazil",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Red Bull Bragantino",
+    "national": false,
+    "reason": "best guess too weak (fuzzy 0.81)",
+    "score": 0.812,
+    "short": "Bragantino",
+    "slug": "bra.bragantino"
+  },
+  "6086": {
+    "country_hint": "brazil",
+    "crest": "brazil/botafogo",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Botafogo",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Botafogo",
+    "slug": "bra.botafogo"
+  },
+  "617": {
+    "country_hint": null,
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Omonia Nicosia",
+    "national": false,
+    "reason": "best guess too weak (fuzzy 0.53)",
+    "score": 0.533,
+    "short": "Omonia",
+    "slug": "team.omonia_nicosia"
+  },
+  "620": {
+    "country_hint": null,
+    "crest": "norway/brann",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "SK Brann",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "SK Brann",
+    "slug": "team.sk_brann"
+  },
+  "622": {
+    "country_hint": null,
+    "crest": "hungary/ferencvaros",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Ferencvaros",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Ferencvaros",
+    "slug": "team.ferencvaros"
+  },
+  "624": {
+    "country_hint": null,
+    "crest": "algeria/algeria-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Algeria",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Algeria",
+    "slug": "alg"
+  },
+  "627": {
+    "country_hint": null,
+    "crest": "japan/japan-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Japan",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Japan",
+    "slug": "jpn"
+  },
+  "6273": {
+    "country_hint": "brazil",
+    "crest": "brazil/gremio",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Grêmio",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Grêmio",
+    "slug": "bra.gremio"
+  },
+  "628": {
+    "country_hint": null,
+    "crest": "australia/australia-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Australia",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Australia",
+    "slug": "aus"
+  },
+  "632": {
+    "country_hint": "england",
+    "crest": "england/aldershot-town",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Aldershot Town",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Aldershot",
+    "slug": "eng.aldershot"
+  },
+  "633": {
+    "country_hint": "england",
+    "crest": "england/altrincham",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Altrincham",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Altrincham",
+    "slug": "eng.altrincham"
+  },
+  "635": {
+    "country_hint": "england",
+    "crest": "england/newport",
+    "how": "exact",
+    "leagues": [
+      "eng.fa",
+      "eng.league_cup"
+    ],
+    "name": "Newport County",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Newport",
+    "slug": "team.newport_county"
+  },
+  "642": {
+    "country_hint": "england",
+    "crest": "england/barrow",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Barrow",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Barrow",
+    "slug": "team.barrow"
+  },
+  "649": {
+    "country_hint": "england",
+    "crest": "england/worcester-city",
+    "how": "exact",
+    "leagues": [
+      "eng.fa"
+    ],
+    "name": "Worcester City",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Worcester Ci",
+    "slug": "team.worcester_city"
+  },
+  "654": {
+    "country_hint": null,
+    "crest": "senegal/senegal-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Senegal",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Senegal",
+    "slug": "sen"
+  },
+  "655": {
+    "country_hint": null,
+    "crest": "saudi-arabia/saudi-arabia-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Saudi Arabia",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Saudi Arabia",
+    "slug": "ksa"
+  },
+  "659": {
+    "country_hint": null,
+    "crest": "tunisia/tunisia-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "Tunisia",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "Tunisia",
+    "slug": "tun"
+  },
+  "660": {
+    "country_hint": null,
+    "crest": "usa/usa-national-team",
+    "how": "exact",
+    "leagues": [
+      "fifa.world"
+    ],
+    "name": "United States",
+    "national": true,
+    "reason": "",
+    "score": 1.0,
+    "short": "USA",
+    "slug": "usa"
+  },
+  "6851": {
+    "country_hint": "france",
+    "crest": "france/paris-fc",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Paris FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Paris FC",
+    "slug": "betbrain.paris_fc"
+  },
+  "6870": {
+    "country_hint": "turkey",
+    "crest": "turkey/kasimpasa",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Kasimpasa",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Kasimpasa",
+    "slug": "team.kasimpasa.betbrain"
+  },
+  "6997": {
+    "country_hint": "france",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Brest",
+    "national": false,
+    "reason": "ambiguous: france/as-brest, france/brest",
+    "score": 1.0,
+    "short": "Brest",
+    "slug": "fra.brest"
+  },
+  "7318": {
+    "country_hint": "usa",
+    "crest": "usa/toronto-fc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Toronto FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Toronto",
+    "slug": "usa.toronto_fc"
+  },
+  "7632": {
+    "country_hint": "brazil",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Atlético-MG",
+    "national": false,
+    "reason": "no candidate in brazil",
+    "score": 0.0,
+    "short": "Atlético-MG",
+    "slug": "bra.atltico-mg"
+  },
+  "7648": {
+    "country_hint": "turkey",
+    "crest": "turkey/konyaspor",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Konyaspor",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Konyaspor",
+    "slug": "tur.konyaspor"
+  },
+  "7656": {
+    "country_hint": "turkey",
+    "crest": "turkey/rizespor",
+    "how": "alias",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Caykur Rizespor",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Caykur Rizespor",
+    "slug": "tur.caykur-rizespor"
+  },
+  "7672": {
+    "country_hint": null,
+    "crest": "switzerland/lugano",
+    "how": "alias",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "FC Lugano",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "FC Lugano",
+    "slug": "team.ac-lugano"
+  },
+  "7764": {
+    "country_hint": "argentina",
+    "crest": "argentina/platense",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Platense",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Platense",
+    "slug": "betbrain.platense"
+  },
+  "7767": {
+    "country_hint": "argentina",
+    "crest": "argentina/tigre",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Tigre",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Tigre",
+    "slug": "arg.tigre"
+  },
+  "7853": {
+    "country_hint": null,
+    "crest": "denmark/agf",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "AGF",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "AGF",
+    "slug": "den.agf-aarhus"
+  },
+  "7868": {
+    "country_hint": "france",
+    "crest": "france/angers",
+    "how": "exact",
+    "leagues": [
+      "fra.1"
+    ],
+    "name": "Angers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Angers",
+    "slug": "fra.angers"
+  },
+  "789": {
+    "country_hint": "turkey",
+    "crest": "turkey/goztepe-izmir",
+    "how": "alias",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Goztepe",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Goztepe",
+    "slug": "team.goztepe"
+  },
+  "7911": {
+    "country_hint": "germany",
+    "crest": "germany/hoffenheim",
+    "how": "exact",
+    "leagues": [
+      "ger.1",
+      "uefa.europa"
+    ],
+    "name": "TSG Hoffenheim",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Hoffenheim",
+    "slug": "ger.tsg_hoffenheim"
+  },
+  "7914": {
+    "country_hint": "turkey",
+    "crest": "turkey/basaksehir",
+    "how": "subset",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Istanbul Basaksehir",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Istanbul BB",
+    "slug": "tur.istanbul-buyuksehir-bsk"
+  },
+  "7922": {
+    "country_hint": null,
+    "crest": "czech-republic/jablonec",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Jablonec",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Jablonec",
+    "slug": "team.jablonec"
+  },
+  "8": {
+    "country_hint": "argentina",
+    "crest": "argentina/estudiantes-de-la-plata",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Estudiantes de La Plata",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Estudiantes",
+    "slug": "arg.estudiantes_la_plata"
+  },
+  "8089": {
+    "country_hint": null,
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Universitatea Craiova",
+    "national": false,
+    "reason": "best guess too weak (fuzzy 0.70)",
+    "score": 0.7,
+    "short": "Craiova",
+    "slug": "team.universitatea-craiova"
+  },
+  "8169": {
+    "country_hint": null,
+    "crest": "finland/kups",
+    "how": "subset",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "KuPS Kuopio",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "KuPS Kuopio",
+    "slug": "team.kups-kuopio"
+  },
+  "819": {
+    "country_hint": "brazil",
+    "crest": "brazil/flamengo",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Flamengo",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Flamengo",
+    "slug": "bra.flamengo"
+  },
+  "83": {
+    "country_hint": "spain",
+    "crest": "spain/barcelona",
+    "how": "exact",
+    "leagues": [
+      "esp.1",
+      "uefa.champions"
+    ],
+    "name": "Barcelona",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Barcelona",
+    "slug": "esp.barcelona"
+  },
+  "85": {
+    "country_hint": "spain",
+    "crest": "spain/celta",
+    "how": "alias",
+    "leagues": [
+      "esp.1",
+      "uefa.europa"
+    ],
+    "name": "Celta Vigo",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Celta Vigo",
+    "slug": "esp.celta_vigo"
+  },
+  "86": {
+    "country_hint": "spain",
+    "crest": "spain/real-madrid",
+    "how": "alias",
+    "leagues": [
+      "esp.1",
+      "uefa.champions"
+    ],
+    "name": "Real Madrid",
+    "national": false,
+    "reason": "",
+    "score": 2.0,
+    "short": "Real Madrid",
+    "slug": "esp.real_madrid"
+  },
+  "87": {
+    "country_hint": "spain",
+    "crest": "spain/racing",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Racing Santander",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Racing",
+    "slug": "esp.racing_santander"
+  },
+  "874": {
+    "country_hint": "brazil",
+    "crest": "brazil/corinthians",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Corinthians",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Corinthians",
+    "slug": "bra.corinthians"
+  },
+  "88": {
+    "country_hint": "spain",
+    "crest": "spain/espanyol",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Espanyol",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Espanyol",
+    "slug": "esp.espanyol"
+  },
+  "887": {
+    "country_hint": null,
+    "crest": "greece/aek-athens",
+    "how": "exact",
+    "leagues": [
+      "uefa.champions"
+    ],
+    "name": "AEK Athens",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "AEK Athens",
+    "slug": "gre.aek_athens"
+  },
+  "8896": {
+    "country_hint": "india",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "Churchill Brothers",
+    "national": false,
+    "reason": "no candidate in india",
+    "score": 0.0,
+    "short": "Churchill",
+    "slug": "team.churchill-brothers-sc"
+  },
+  "8897": {
+    "country_hint": "india",
+    "crest": "india/east-bengal-fc",
+    "how": "exact",
+    "leagues": [
+      "ind.1"
+    ],
+    "name": "East Bengal FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "East Bengal",
+    "slug": "team.kingfisher-east-bengal"
+  },
+  "89": {
+    "country_hint": "spain",
+    "crest": "spain/real-sociedad",
+    "how": "exact",
+    "leagues": [
+      "esp.1",
+      "uefa.europa"
+    ],
+    "name": "Real Sociedad",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Real Sociedad",
+    "slug": "esp.real_sociedad"
+  },
+  "8950": {
+    "country_hint": "argentina",
+    "crest": "argentina/defensa-y-justicia",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Defensa y Justicia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Def. y Jus.",
+    "slug": "arg.defensa_y_justicia"
+  },
+  "9": {
+    "country_hint": "argentina",
+    "crest": "argentina/gimnasia-lp",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Gimnasia La Plata",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Gimnasia LP",
+    "slug": "arg.gimnasia_la_plata"
+  },
+  "90": {
+    "country_hint": "spain",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Deportivo",
+    "national": false,
+    "reason": "ambiguous: spain/deportivo, spain/deportivo-la-coruna",
+    "score": 1.0,
+    "short": "Deportivo",
+    "slug": "esp.deportivo_coruna"
+  },
+  "9078": {
+    "country_hint": "turkey",
+    "crest": "turkey/alanyaspor",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Alanyaspor",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Alanyaspor",
+    "slug": "betbrain.alanyaspor_k"
+  },
+  "909": {
+    "country_hint": null,
+    "crest": "denmark/copenhagen",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "F.C. København",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "København",
+    "slug": "den.fc_copenhagen"
+  },
+  "9169": {
+    "country_hint": "brazil",
+    "crest": "brazil/mirassol",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Mirassol",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Mirassol",
+    "slug": "bra.mirassol"
+  },
+  "93": {
+    "country_hint": "spain",
+    "crest": "spain/athletic-club",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Athletic Club",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Athletic",
+    "slug": "esp.athletic_club"
+  },
+  "9318": {
+    "country_hint": "brazil",
+    "crest": "brazil/chapecoense",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Chapecoense",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Chapecoense",
+    "slug": "betbrain.chapecoense_af"
+  },
+  "936": {
+    "country_hint": null,
+    "crest": "belgium/sint-truidense",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa.conf"
+    ],
+    "name": "Sint-Truidense",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Sint-Truidense",
+    "slug": "bel.st._truiden"
+  },
+  "94": {
+    "country_hint": "spain",
+    "crest": "spain/valencia",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Valencia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Valencia",
+    "slug": "esp.valencia"
+  },
+  "96": {
+    "country_hint": "spain",
+    "crest": null,
+    "how": "",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Alavés",
+    "national": false,
+    "reason": "no candidate in spain",
+    "score": 0.0,
+    "short": "Alavés",
+    "slug": "esp.alaves"
+  },
+  "97": {
+    "country_hint": "spain",
+    "crest": "spain/osasuna",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Osasuna",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Osasuna",
+    "slug": "esp.osasuna"
+  },
+  "9720": {
+    "country_hint": "usa",
+    "crest": "usa/cf-montreal",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "CF Montréal",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "CF Montréal",
+    "slug": "usa.usl.1.montreal"
+  },
+  "9723": {
+    "country_hint": "usa",
+    "crest": "usa/portland-timbers",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Portland Timbers",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Portland",
+    "slug": "usa.portland"
+  },
+  "9726": {
+    "country_hint": "usa",
+    "crest": "usa/seattle-sounders-fc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Seattle Sounders FC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Seattle",
+    "slug": "usa.seattle"
+  },
+  "9727": {
+    "country_hint": "usa",
+    "crest": "usa/vancouver-whitecaps-fc",
+    "how": "exact",
+    "leagues": [
+      "usa.1"
+    ],
+    "name": "Vancouver Whitecaps",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Vancouver",
+    "slug": "usa.vancouver"
+  },
+  "9739": {
+    "country_hint": "argentina",
+    "crest": "argentina/aldosivi",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Aldosivi",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Aldosivi",
+    "slug": "arg.aldosivi"
+  },
+  "9744": {
+    "country_hint": "argentina",
+    "crest": "argentina/independiente-rivadavia",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Independiente Rivadavia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Ind. Rivadavia",
+    "slug": "arg.independiente_rivadavia"
+  },
+  "9785": {
+    "country_hint": "argentina",
+    "crest": "argentina/atletico-tucuman",
+    "how": "exact",
+    "leagues": [
+      "arg.1"
+    ],
+    "name": "Atlético Tucumán",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Atl Tucumán",
+    "slug": "arg.atltico_tucumn"
+  },
+  "987": {
+    "country_hint": null,
+    "crest": "norway/lillestrom",
+    "how": "exact",
+    "leagues": [
+      "uefa.europa"
+    ],
+    "name": "Lillestrom",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Lillestrom",
+    "slug": "team.lillestrom"
+  },
+  "99": {
+    "country_hint": "spain",
+    "crest": "spain/malaga",
+    "how": "exact",
+    "leagues": [
+      "esp.1"
+    ],
+    "name": "Málaga",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Málaga",
+    "slug": "esp.malaga"
+  },
+  "995": {
+    "country_hint": "turkey",
+    "crest": "turkey/kocaelispor",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Kocaelispor",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Kocaelispor",
+    "slug": "team.kocaelispor"
+  },
+  "996": {
+    "country_hint": "turkey",
+    "crest": "turkey/genclerbirligi",
+    "how": "exact",
+    "leagues": [
+      "tur.1"
+    ],
+    "name": "Genclerbirligi",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Genclerbirli",
+    "slug": "team.genclerbirligi"
+  },
+  "9967": {
+    "country_hint": "brazil",
+    "crest": "brazil/bahia",
+    "how": "exact",
+    "leagues": [
+      "bra.1"
+    ],
+    "name": "Bahia",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Bahia",
+    "slug": "bra.bahia"
+  },
+  "997": {
+    "country_hint": "turkey",
+    "crest": "turkey/trabzonspor",
+    "how": "exact",
+    "leagues": [
+      "tur.1",
+      "uefa.europa.conf"
+    ],
+    "name": "Trabzonspor",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Trabzonspor",
+    "slug": "tur.trabzonspor"
+  }
+}
