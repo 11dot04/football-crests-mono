@@ -56,7 +56,7 @@ DEFAULT_LEAGUES: dict[str, str | None] = {
     "bra.1": "brazil",
     "arg.1": "argentina",
     "mex.1": "mexico",
-    "sau.1": "saudi-arabia",
+    "ksa.1": "saudi-arabia",
     "ind.1": "india",
     "fifa.world": None,
 }

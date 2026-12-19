@@ -1,6 +1,6 @@
 {
   "_readme": "ESPN team id -> 'country/slug' on football-logos.cc. Beats the matcher. Every target is checked against the catalogue on each run; a bad one is reported in mappings/audit.json and the team stays unmatched.",
-  "10": "argentina/huracan",
+  "10": "argentina/ca-huracan",
   "18": "argentina/san-lorenzo-de-almagro",
   "85": "spain/celta",
   "86": "spain/real-madrid",
@@ -10,11 +10,20 @@
   "264": "scotland/dundee-united",
   "360": "england/manchester-united",
   "494": "czech-republic/slavia-praha",
+  "617": "cyprus/omonoia",
   "789": "turkey/goztepe-izmir",
   "2528": "kazakhstan/kairat",
+  "2566": "netherlands/excelsior-rotterdam",
   "2950": "germany/mainz-05",
+  "3458": "brazil/athletico-paranaense",
+  "5807": "belgium/union-saint-gilloise",
+  "6079": "brazil/rb-bragantino",
+  "7632": "brazil/atletico-mineiro",
   "7656": "turkey/rizespor",
   "7672": "switzerland/lugano",
+  "8089": "romania/u-craiova",
   "11989": "argentina/central-cordoba",
+  "20703": "andorra/inter-escaldes",
+  "20906": "usa/austins-fc",
   "132335": "turkey/amed"
 }

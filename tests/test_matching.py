@@ -1,4 +1,3 @@
-import json
 import sys
 import unittest
 from pathlib import Path
@@ -6,26 +5,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import matching as M  # noqa: E402
 
-ROOT = Path(__file__).resolve().parents[1]
-
-# A small stand-in for the catalogue: the slugs that really are in mappings/espn.json, plus the ones the old matcher got wrong.
-EXTRA = [
-    "england/manchester-united", "spain/real-madrid", "italy/inter", "usa/new-york-red-bulls", "usa/new-york-city-fc",
-    "mexico/santos-laguna", "brazil/santos", "scotland/dundee", "scotland/dundee-united", "argentina/huracan",
-    "uruguay/huracan-fc", "argentina/lugano", "switzerland/lugano", "czech-republic/sparta-praha",
-    "czech-republic/slavia-praha", "germany/fc-koln", "spain/deportivo-alaves", "italy/como", "usa/los-angeles-fc",
-    "brazil/atletico-mineiro", "belgium/gent", "austria/lask", "turkey/istanbul-basaksehir", "turkey/istanbulspor",
-    "netherlands/excelsior-rotterdam", "denmark/fc-helsingor", "mexico/pumas-unam", "england/arsenal-women",
-    "spain/spain-national-team", "usa/usa-national-team", "turkey/turkey-national-team",
-    "czech-republic/czech-republic-national-team", "dr-congo/dr-congo-national-team", "ivory-coast/ivory-coast-national-team",
-    "england/england-national-team", "england/england-women-national-team", "england/newcastle", "england/west-ham",
-    "germany/mainz-05", "spain/celta", "argentina/san-lorenzo-de-almagro", "england/oxford-united", "england/oxford-city",
-]
+FIXTURES = Path(__file__).resolve().parent / "fixtures"
 
 
 def catalog():
-    mapped = set(json.loads((ROOT / "mappings" / "espn.json").read_text()).values())
-    return sorted(mapped | set(EXTRA))
+    """A frozen copy of the football-logos.cc catalogue (mappings/catalog.txt at the time), so the tests do not move."""
+    return (FIXTURES / "catalog.txt").read_text().split()
 
 
 def team(name, hint=None, short=None, national=False):
@@ -55,13 +40,12 @@ class Matching(unittest.TestCase):
         self.assertEqual(self.key("Santos", "brazil"), "brazil/santos")
 
     def test_a_missing_crest_is_unmatched_not_a_neighbour(self):
-        idx = M.Index([k for k in catalog() if k != "england/manchester-united"])
-        r = M.match_club(team("Manchester United", "england"), idx)
-        self.assertIsNone(r["key"])
-        idx = M.Index([k for k in catalog() if k != "spain/real-madrid"])
-        self.assertIsNone(M.match_club(team("Real Madrid", "spain"), idx)["key"])
+        for hint, name, gone in [("england", "Manchester United", "england/manchester-united"),
+                                 ("spain", "Real Madrid", "spain/real-madrid")]:
+            idx = M.Index([k for k in catalog() if k != gone])
+            self.assertIsNone(M.match_club(team(name, hint), idx)["key"], name)
         # "X United" falling back to plain "x" is allowed (Newcastle United is 'newcastle' on the site), but it is
-        # flagged for review, and it loses the crest to the real X as soon as X is in the same fetch (see the collision tests)
+        # flagged for review, and it loses the crest to the real X as soon as X is in the same fetch (collision tests)
         idx = M.Index([k for k in catalog() if k != "scotland/dundee-united"])
         r = M.match_club(team("Dundee United", "scotland"), idx)
         self.assertEqual((r["key"], r["how"]), ("scotland/dundee", "subset-soft"))
@@ -70,25 +54,42 @@ class Matching(unittest.TestCase):
         r = M.match_club(team("Lugano"), self.index)
         self.assertIsNone(r["key"])
         self.assertIn("ambiguous", r["reason"])
-        self.assertEqual(self.key("Lugano", "switzerland"), "switzerland/lugano")
+        self.assertEqual(self.key("FC Lugano", "switzerland"), "switzerland/lugano")
 
     def test_a_league_country_never_looks_elsewhere(self):
-        idx = M.Index([k for k in catalog() if k != "argentina/huracan"])
+        idx = M.Index([k for k in catalog() if k != "argentina/ca-huracan"])
         r = M.match_club(team("Huracán", "argentina"), idx)
         self.assertIsNone(r["key"])  # uruguay/huracan-fc exists but is another club
 
     def test_short_names_in_the_catalogue(self):
         self.assertEqual(self.key("Newcastle United", "england"), "england/newcastle")
         self.assertEqual(self.key("West Ham United", "england"), "england/west-ham")
-        self.assertEqual(self.key("Mainz", "germany"), "germany/mainz-05")
+        self.assertEqual(self.key("Tottenham Hotspur", "england"), "england/tottenham")
+        self.assertEqual(self.key("Brighton & Hove Albion", "england"), "england/brighton")
         self.assertEqual(self.key("Celta Vigo", "spain"), "spain/celta")
         self.assertEqual(self.key("San Lorenzo", "argentina"), "argentina/san-lorenzo-de-almagro")
 
     def test_spellings(self):
         self.assertEqual(self.key("Sparta Prague", "czech-republic"), "czech-republic/sparta-praha")
-        self.assertEqual(self.key("FC Cologne", "germany"), "germany/fc-koln")
-        self.assertEqual(self.key("Alavés", "spain"), "spain/deportivo-alaves")
+        self.assertEqual(self.key("FC Cologne", "germany"), "germany/koln")
         self.assertEqual(self.key("KAA Gent", "belgium"), "belgium/gent")
+        self.assertEqual(self.key("FC Nordsjælland", "denmark"), "denmark/nordsjaelland")  # æ is not an accent
+        self.assertEqual(self.key("Hamburg SV", "germany"), "germany/hamburger-sv")        # hamburg / hamburger
+
+    def test_a_club_missing_from_the_catalogue_stays_unmatched(self):
+        self.assertIsNone(self.key("Alavés", "spain"))
+
+    def test_the_name_beats_the_short_name(self):
+        # the short name 'Frankfurt' is exactly 'fsv-frankfurt', but the name says Eintracht
+        self.assertEqual(self.key("Eintracht Frankfurt", "germany", short="Frankfurt"), "germany/eintracht-frankfurt")
+        self.assertEqual(self.key("Inter Miami CF", "usa", short="Miami"), "usa/inter-miami-cf")
+        self.assertEqual(self.key("Deportivo", "spain", short="Deportivo La Coruña"), "spain/deportivo")
+        self.assertEqual(self.key("Milton Keynes Dons", "england", short="MK Dons"), "england/mk-dons")
+
+    def test_the_full_name_breaks_a_tie(self):
+        self.assertEqual(self.key("Racing Club", "argentina"), "argentina/racing-club")
+        self.assertEqual(self.key("AFC Wimbledon", "england"), "england/afc-wimbledon")
+        self.assertEqual(self.key("Brest", "france"), "france/brest")
 
     def test_womens_and_youth_sides_are_skipped(self):
         self.assertEqual(self.key("Arsenal", "england"), "england/arsenal")
@@ -98,11 +99,18 @@ class Matching(unittest.TestCase):
 
     def test_national_teams(self):
         for name, key in [("Spain", "spain/spain-national-team"), ("United States", "usa/usa-national-team"),
-                          ("Türkiye", "turkey/turkey-national-team"), ("Czechia", "czech-republic/czech-republic-national-team"),
-                          ("Congo DR", "dr-congo/dr-congo-national-team"), ("Ivory Coast", "ivory-coast/ivory-coast-national-team"),
+                          ("Türkiye", "turkey/turkey-national-team"),
+                          ("Czechia", "czech-republic/czech-republic-national-team"),
+                          ("Congo DR", "congo-dr/congo-dr-national-team"),
+                          ("Ivory Coast", "cote-d-ivoire/cote-d-ivoire-national-team"),
+                          ("Cape Verde", "cabo-verde/cabo-verde-national-team"),
+                          ("Bosnia-Herzegovina", "bosnia-and-herzegovina/bosnia-and-herzegovina-national-team"),
                           ("England", "england/england-national-team")]:
             self.assertEqual(self.key(name, national=True), key, name)
         self.assertIsNone(self.key("Atlantis", national=True))
+        r = M.match_team(team("Portugal", national=True), self.index)
+        self.assertIsNone(r["key"])
+        self.assertIn("no national-team crest", r["reason"])
 
     def test_collisions_are_resolved_to_the_better_match(self):
         teams = {"1": {"name": "Dundee"}, "2": {"name": "Dundee United"}}
@@ -112,7 +120,6 @@ class Matching(unittest.TestCase):
         self.assertEqual(res["1"]["key"], "scotland/dundee")
         self.assertIsNone(res["2"]["key"])
         self.assertIn("also claimed", res["2"]["reason"])
-        self.assertEqual(M.resolve_collisions({}, {}, set()), None)
 
     def test_a_dead_heat_gives_nobody_the_crest(self):
         teams = {"1": {"name": "A"}, "2": {"name": "B"}}

@@ -63,11 +63,15 @@ NATIONAL_FOLDERS = {
 }
 NATIONAL_SKIP = ("women", "u15", "u16", "u17", "u18", "u19", "u20", "u21", "u23", "futsal", "olympic", "beach")
 
-HOW_RANK = {"alias": 5, "exact": 4, "core": 3, "subset": 2, "subset-soft": 1, "fuzzy": 0}
+HOW_RANK = {"alias": 6, "exact": 5, "core": 4, "stem": 3, "subset": 2, "subset-soft": 1, "fuzzy": 0}
+
+
+# letters that do not decompose into ascii (Nordsjælland, Brøndby, Łódź ...)
+TRANSLIT = str.maketrans({"æ": "ae", "œ": "oe", "ø": "o", "ß": "ss", "đ": "d", "ð": "d", "þ": "th", "ł": "l", "ı": "i"})
 
 
 def norm(text: str) -> str:
-    text = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
+    text = unicodedata.normalize("NFKD", (text or "").lower().translate(TRANSLIT)).encode("ascii", "ignore").decode()
     text = text.replace("&", " and ")
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", text)).strip()
 
@@ -83,10 +87,16 @@ def slugify(text: str) -> str:
     return norm(text).replace(" ", "-")
 
 
+def raw_tokens(text: str) -> tuple[str, ...]:
+    """Tokens with the 'kind of club' words kept: 'Racing Club' and 'racing-club' are the same thing, 'racing' is not."""
+    return tuple(SYNONYMS.get(t, t) for t in norm(text).split())
+
+
 @dataclass(frozen=True)
 class Entry:
     key: str
     country: str
+    raw: tuple
     order: tuple
     toks: frozenset
     soft: frozenset
@@ -108,7 +118,7 @@ class Index:
             order = tokenize(slug.replace("-", " "))
             ts = frozenset(order)
             e = Entry(
-                key, country, order, ts, frozenset(ts & SOFT), " ".join(order),
+                key, country, raw_tokens(slug.replace("-", " ")), order, ts, frozenset(ts & SOFT), " ".join(order),
                 national=slug.endswith("national-team"),
                 reserve=bool(ts & NON_FIRST_TEAM),
             )
@@ -120,7 +130,11 @@ class Index:
         return [e for e in pool if not e.national and (allow_reserve or not e.reserve)]
 
 
-def variants_for(team: dict) -> list[tuple[str, tuple]]:
+VARIANT_RANK = {"name": 0, "short": 1, "slug": 2}
+
+
+def variants_for(team: dict) -> list[tuple[str, tuple, tuple]]:
+    """(kind, tokens without the legal words, raw tokens) for the name, the short name and ESPN's slug."""
     out = []
     for kind, text in (("name", team.get("name")), ("short", team.get("short")), ("slug", team.get("slug"))):
         if not text:
@@ -128,34 +142,60 @@ def variants_for(team: dict) -> list[tuple[str, tuple]]:
         if kind == "slug":
             text = text.split(".", 1)[-1].replace("_", " ").replace("-", " ")
         toks = tokenize(text)
-        if toks and (kind, toks) not in out:
-            out.append((kind, toks))
+        if toks and not any(k == kind and t == toks for k, t, _ in out):
+            out.append((kind, toks, raw_tokens(text)))
     return out
 
 
-def score_entry(variants: list[tuple[str, tuple]], e: Entry) -> tuple[float, str]:
-    best = (0.0, "")
-    for kind, toks in variants:
+def token_like(a: str, b: str) -> bool:
+    """Same word, or one a longer form of the other (hamburg / hamburger)."""
+    if a == b:
+        return True
+    short, long_ = sorted((a, b), key=len)
+    return len(short) >= 7 and long_.startswith(short) and len(long_) - len(short) <= 3
+
+
+def in_order(short: tuple, long_: tuple) -> bool:
+    """The words of [short] appear in [long_] in the same order ('manchester united' is not 'united of manchester')."""
+    it = iter(long_)
+    return all(w in it for w in short)
+
+
+def sets_like(a: frozenset, b: frozenset) -> bool:
+    if len(a) != len(b):
+        return False
+    return all(token_like(x, y) for x, y in zip(sorted(a), sorted(b)))
+
+
+def score_entry(variants: list[tuple[str, tuple, tuple]], e: Entry) -> tuple[float, str, int, bool]:
+    """(score, how, variant rank, raw-exact) of the best variant against one catalogue entry."""
+    best = (0.0, "", 9, False)
+    for kind, toks, raw in variants:
+        rank = VARIANT_RANK[kind]
         ts = set(toks)
         soft = ts & SOFT
         if soft and e.soft and soft != e.soft:
             continue  # "united" against "city": different clubs
         if toks == e.order:
-            return 1.0, "exact"
-        if ts == e.toks:
-            cand = (0.97, "core")
-        elif kind == "name" and ts and e.toks and (ts < e.toks or e.toks < ts):
+            cand = (1.0, "exact", rank, raw == e.raw)
+        elif ts == e.toks:
+            cand = (0.97, "core", rank, raw == e.raw)
+        elif sets_like(frozenset(ts), e.toks):
+            cand = (0.95, "stem", rank, False)
+        elif kind == "name" and ts and e.toks and (
+            (ts < e.toks and in_order(toks, e.order)) or (e.toks < ts and in_order(e.order, toks))
+        ):
             extra = (e.toks - ts) or (ts - e.toks)
-            cand = (0.88, "subset-soft") if extra & SOFT else (0.92, "subset")
+            cand = (0.88, "subset-soft", rank, False) if extra & SOFT else (0.92, "subset", rank, False)
         elif kind == "name":
             joined = " ".join(toks)
             sm = difflib.SequenceMatcher(None, joined, e.joined)
             if sm.real_quick_ratio() < 0.8 or sm.quick_ratio() < 0.8:
                 continue
-            cand = (sm.ratio(), "fuzzy")
+            cand = (sm.ratio(), "fuzzy", rank, False)
         else:
             continue
-        if cand > best:
+        if (cand[0], -cand[2]) > (best[0], -best[2]):
             best = cand
     return best
 
@@ -175,20 +215,27 @@ def match_club(team: dict, index: Index) -> dict:
         return _unmatched(f"no '{hint}' folder in the catalogue")
     scored = []
     for e in pool:
-        s, how = score_entry(variants, e)
+        s, how, rank, rawx = score_entry(variants, e)
         if s > 0:
-            scored.append((s, how, e))
+            scored.append((s, how, rank, rawx, e))
     if not scored:
         return _unmatched("no candidate" + (f" in {hint}" if hint else ""))
-    scored.sort(key=lambda x: (-x[0], x[2].key))
-    top_s, top_how, top_e = scored[0]
-    accept = top_how in ("exact", "core", "subset", "subset-soft") or (top_how == "fuzzy" and hint and top_s >= 0.93)
+    # best score first; at the same score the name beats the short name, which beats ESPN's slug
+    scored.sort(key=lambda x: (-x[0], x[2], x[4].key))
+    top_s, top_how, top_rank, _, top_e = scored[0]
+    accept = top_how in ("exact", "core", "stem", "subset", "subset-soft") or (top_how == "fuzzy" and hint and top_s >= 0.93)
     if not accept:
         return _unmatched(f"best guess too weak ({top_how} {top_s:.2f})", top_e.key, top_s)
-    ties = sorted({e.key for s, h, e in scored if abs(s - top_s) < 1e-9})
-    if len(ties) > 1:
-        return _unmatched("ambiguous: " + ", ".join(ties[:5]), top_e.key, top_s)
-    return {"key": top_e.key, "score": round(top_s, 3), "how": top_how, "reason": "", "best_guess": top_e.key}
+    tied = [x for x in scored if abs(x[0] - top_s) < 1e-9 and x[2] == top_rank]
+    if len(tied) > 1:
+        exact_raw = [x for x in tied if x[3]]  # "Racing Club" is 'racing-club', not 'racing'
+        if len(exact_raw) == 1:
+            tied = exact_raw
+    if len(tied) > 1:
+        keys = sorted({x[4].key for x in tied})
+        return _unmatched("ambiguous: " + ", ".join(keys[:5]), top_e.key, top_s)
+    best = tied[0]
+    return {"key": best[4].key, "score": round(best[0], 3), "how": best[1], "reason": "", "best_guess": best[4].key}
 
 
 def national_candidates(name: str) -> list[str]:
@@ -211,6 +258,9 @@ def match_national(team: dict, index: Index) -> dict:
             return {"key": cands[0], "score": 0.95, "how": "core", "reason": "", "best_guess": cands[0]}
         if len(cands) > 1:
             return _unmatched("ambiguous: " + ", ".join(cands[:5]), cands[0])
+    have = [f for f in tried if index.by_country.get(f)]
+    if have:
+        return _unmatched(f"the '{have[0]}' folder has no national-team crest")
     return _unmatched("no national-team folder found, tried: " + ", ".join(tried))
 
 

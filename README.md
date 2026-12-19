@@ -22,7 +22,9 @@ Single-colour club crests as one-path SVGs, with a map from ESPN team ids to the
 5. One crest, one team: if two ESPN ids end up on the same crest, the better match keeps it.
 6. Anything below that bar goes to `unmatched.json`. Fix it with an alias.
 
-`python3 -m unittest discover -s tests` runs the rules against a stand-in catalogue.
+`python3 -m unittest discover -s tests` runs the rules against a frozen copy of the catalogue and of ESPN's team list
+(`tests/fixtures/`), so the tests do not move when the site adds crests. To refresh the fixtures, copy
+`mappings/catalog.txt` and `mappings/teams.json` over them and check the expectations in `tests/test_pipeline.py`.
 
 ## After a run
 
