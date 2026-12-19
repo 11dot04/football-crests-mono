@@ -1,221 +1,12 @@
 {
-  "blocking": {
-    "bad_aliases": [
-      {
-        "alias": "argentina/huracan",
-        "did_you_mean": [
-          "argentina/ca-huracan",
-          "argentina/racing",
-          "argentina/lujan"
-        ],
-        "id": "10"
-      }
-    ],
-    "leagues_with_no_teams": {
-      "sau.1": {
-        "error": "HTTPError: HTTP Error 404: Not Found",
-        "teams": 0
-      }
-    }
-  },
+  "blocking": {},
   "check_these": {
-    "changed_since_last_run": [
-      {
-        "id": "10",
-        "name": "Huracán",
-        "now": null,
-        "was": "uruguay/huracan-fc"
-      },
-      {
-        "id": "15",
-        "name": "Racing Club",
-        "now": null,
-        "was": "argentina/racing"
-      },
-      {
-        "id": "86",
-        "name": "Real Madrid",
-        "now": "spain/real-madrid",
-        "was": "spain/atletico-madrid"
-      },
-      {
-        "id": "90",
-        "name": "Deportivo",
-        "now": null,
-        "was": "spain/deportivo"
-      },
-      {
-        "id": "110",
-        "name": "Internazionale",
-        "now": "italy/inter",
-        "was": "italy/milan"
-      },
-      {
-        "id": "125",
-        "name": "Eintracht Frankfurt",
-        "now": null,
-        "was": "germany/eintracht-frankfurt"
-      },
-      {
-        "id": "127",
-        "name": "Hamburg SV",
-        "now": null,
-        "was": "germany/hamburger-sv"
-      },
-      {
-        "id": "187",
-        "name": "LA Galaxy",
-        "now": null,
-        "was": "usa/la-galaxy"
-      },
-      {
-        "id": "190",
-        "name": "Red Bull New York",
-        "now": "usa/new-york-red-bulls",
-        "was": "usa/new-york-city-fc"
-      },
-      {
-        "id": "205",
-        "name": "Brazil",
-        "now": "brazil/brazil-national-team",
-        "was": "italy/bra"
-      },
-      {
-        "id": "225",
-        "name": "Santos",
-        "now": "mexico/santos-laguna",
-        "was": "brazil/santos"
-      },
-      {
-        "id": "264",
-        "name": "Dundee United",
-        "now": "scotland/dundee-united",
-        "was": "scotland/dundee"
-      },
-      {
-        "id": "311",
-        "name": "Oxford United",
-        "now": "england/oxford-united",
-        "was": "england/oxford-city"
-      },
-      {
-        "id": "360",
-        "name": "Manchester United",
-        "now": "england/manchester-united",
-        "was": "england/manchester-city"
-      },
-      {
-        "id": "390",
-        "name": "Milton Keynes Dons",
-        "now": null,
-        "was": "england/afc-wimbledon"
-      },
-      {
-        "id": "482",
-        "name": "Portugal",
-        "now": null,
-        "was": "portugal/atletico-clube-de-portugal"
-      },
-      {
-        "id": "617",
-        "name": "Omonia Nicosia",
-        "now": null,
-        "was": "cyprus/omonoia"
-      },
-      {
-        "id": "2589",
-        "name": "Stafford Rangers",
-        "now": null,
-        "was": "england/stamford-afc"
-      },
-      {
-        "id": "3101",
-        "name": "FC Nordsjælland",
-        "now": null,
-        "was": "denmark/nordsjaelland"
-      },
-      {
-        "id": "3458",
-        "name": "Athletico-PR",
-        "now": null,
-        "was": "brazil/athletico-paranaense"
-      },
-      {
-        "id": "3802",
-        "name": "AFC Wimbledon",
-        "now": null,
-        "was": "england/afc-wimbledon"
-      },
-      {
-        "id": "4398",
-        "name": "Qatar",
-        "now": "qatar/qatar-national-team",
-        "was": "qatar/qatar-sc"
-      },
-      {
-        "id": "5807",
-        "name": "Union St.-Gilloise",
-        "now": null,
-        "was": "belgium/union-saint-gilloise"
-      },
-      {
-        "id": "6079",
-        "name": "Red Bull Bragantino",
-        "now": null,
-        "was": "brazil/rb-bragantino"
-      },
-      {
-        "id": "6997",
-        "name": "Brest",
-        "now": null,
-        "was": "france/as-brest"
-      },
-      {
-        "id": "7672",
-        "name": "FC Lugano",
-        "now": "switzerland/lugano",
-        "was": "argentina/lugano"
-      },
-      {
-        "id": "8089",
-        "name": "Universitatea Craiova",
-        "now": null,
-        "was": "romania/u-craiova"
-      },
-      {
-        "id": "20232",
-        "name": "Inter Miami CF",
-        "now": null,
-        "was": "usa/inter-miami-cf"
-      },
-      {
-        "id": "20703",
-        "name": "Inter D'Escaldes",
-        "now": null,
-        "was": "andorra/inter-escaldes"
-      },
-      {
-        "id": "20906",
-        "name": "Austin FC",
-        "now": null,
-        "was": "usa/austins-fc"
-      }
-    ],
+    "changed_since_last_run": [],
     "country_differs_from_id_neighbours": [
-      {
-        "crest": "spain/rayo-vallecano",
-        "id": "101",
-        "neighbours_mostly": "italy"
-      },
       {
         "crest": "spain/villarreal",
         "id": "102",
         "neighbours_mostly": "italy"
-      },
-      {
-        "crest": "germany/werder-bremen",
-        "id": "137",
-        "neighbours_mostly": "netherlands"
       },
       {
         "crest": "spain/spain-national-team",
@@ -329,17 +120,23 @@
         "id": "20",
         "name": "Unión (Santa Fe)",
         "score": 0.92
+      },
+      {
+        "crest": "saudi-arabia/diriyah-club",
+        "how": "subset",
+        "id": "131746",
+        "name": "Al Diriyah",
+        "score": 0.92
       }
     ],
     "svg_files_nobody_points_to": [
-      "svg/argentina/lugano.svg",
       "svg/india/india-national-team.svg"
     ]
   },
   "counts": {
-    "mapped": 452,
-    "teams_fetched": 479,
-    "unmatched": 27
+    "mapped": 490,
+    "teams_fetched": 497,
+    "unmatched": 7
   },
   "leagues": {
     "arg.1": {
@@ -378,6 +175,9 @@
     "ita.1": {
       "teams": 20
     },
+    "ksa.1": {
+      "teams": 18
+    },
     "mex.1": {
       "teams": 18
     },
@@ -386,10 +186,6 @@
     },
     "por.1": {
       "teams": 18
-    },
-    "sau.1": {
-      "error": "HTTPError: HTTP Error 404: Not Found",
-      "teams": 0
     },
     "sco.1": {
       "teams": 12

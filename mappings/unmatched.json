@@ -1,12 +1,4 @@
 {
-  "10": {
-    "best_guess": "argentina/ca-huracan",
-    "country_hint": "argentina",
-    "name": "Huracán",
-    "national": false,
-    "reason": "alias target not in the catalogue: argentina/huracan",
-    "score": 0.0
-  },
   "11972": {
     "best_guess": null,
     "country_hint": "argentina",
@@ -14,22 +6,6 @@
     "national": false,
     "reason": "no candidate in argentina",
     "score": 0.0
-  },
-  "125": {
-    "best_guess": "germany/eintracht-frankfurt",
-    "country_hint": "germany",
-    "name": "Eintracht Frankfurt",
-    "national": false,
-    "reason": "ambiguous: germany/eintracht-frankfurt, germany/fsv-frankfurt",
-    "score": 1.0
-  },
-  "127": {
-    "best_guess": "germany/sc-condor-hamburg",
-    "country_hint": "germany",
-    "name": "Hamburg SV",
-    "national": false,
-    "reason": "ambiguous: germany/sc-condor-hamburg, germany/sc-victoria-hamburg",
-    "score": 0.92
   },
   "132415": {
     "best_guess": null,
@@ -39,22 +15,6 @@
     "reason": "no candidate in england",
     "score": 0.0
   },
-  "15": {
-    "best_guess": "argentina/racing",
-    "country_hint": "argentina",
-    "name": "Racing Club",
-    "national": false,
-    "reason": "ambiguous: argentina/racing, argentina/racing-club",
-    "score": 1.0
-  },
-  "187": {
-    "best_guess": "usa/la-galaxy",
-    "country_hint": "usa",
-    "name": "LA Galaxy",
-    "national": false,
-    "reason": "ambiguous: usa/la-galaxy, usa/los-angeles-fc",
-    "score": 1.0
-  },
   "19267": {
     "best_guess": null,
     "country_hint": "turkey",
@@ -62,38 +22,6 @@
     "national": false,
     "reason": "no candidate in turkey",
     "score": 0.0
-  },
-  "20232": {
-    "best_guess": "usa/inter-miami-cf",
-    "country_hint": "usa",
-    "name": "Inter Miami CF",
-    "national": false,
-    "reason": "ambiguous: usa/inter-miami-cf, usa/miami-fc",
-    "score": 1.0
-  },
-  "20703": {
-    "best_guess": "andorra/inter-escaldes",
-    "country_hint": null,
-    "name": "Inter D'Escaldes",
-    "national": false,
-    "reason": "ambiguous: andorra/inter-escaldes, italy/inter",
-    "score": 0.92
-  },
-  "20906": {
-    "best_guess": "usa/austins-fc",
-    "country_hint": "usa",
-    "name": "Austin FC",
-    "national": false,
-    "reason": "best guess too weak (fuzzy 0.92)",
-    "score": 0.923
-  },
-  "2566": {
-    "best_guess": "netherlands/excelsior-maassluis",
-    "country_hint": "netherlands",
-    "name": "Excelsior",
-    "national": false,
-    "reason": "ambiguous: netherlands/excelsior-maassluis, netherlands/excelsior-rotterdam",
-    "score": 0.92
   },
   "2589": {
     "best_guess": null,
@@ -103,93 +31,13 @@
     "reason": "no candidate in england",
     "score": 0.0
   },
-  "3101": {
-    "best_guess": "denmark/nordsjaelland",
-    "country_hint": null,
-    "name": "FC Nordsjælland",
-    "national": false,
-    "reason": "best guess too weak (fuzzy 0.92)",
-    "score": 0.917
-  },
-  "3458": {
-    "best_guess": "brazil/athletic",
-    "country_hint": "brazil",
-    "name": "Athletico-PR",
-    "national": false,
-    "reason": "best guess too weak (fuzzy 0.80)",
-    "score": 0.8
-  },
-  "3802": {
-    "best_guess": "england/afc-wimbledon",
-    "country_hint": "england",
-    "name": "AFC Wimbledon",
-    "national": false,
-    "reason": "ambiguous: england/afc-wimbledon, england/wimbledon-fc",
-    "score": 1.0
-  },
-  "390": {
-    "best_guess": "england/afc-wimbledon",
-    "country_hint": "england",
-    "name": "Milton Keynes Dons",
-    "national": false,
-    "reason": "ambiguous: england/afc-wimbledon, england/mk-dons, england/wimbledon-fc",
-    "score": 1.0
-  },
   "482": {
     "best_guess": null,
     "country_hint": null,
     "name": "Portugal",
     "national": true,
-    "reason": "no national-team folder found, tried: portugal",
+    "reason": "the 'portugal' folder has no national-team crest",
     "score": 0.0
-  },
-  "5807": {
-    "best_guess": "argentina/union",
-    "country_hint": null,
-    "name": "Union St.-Gilloise",
-    "national": false,
-    "reason": "ambiguous: argentina/union, spain/la-union",
-    "score": 1.0
-  },
-  "6079": {
-    "best_guess": "brazil/rb-bragantino",
-    "country_hint": "brazil",
-    "name": "Red Bull Bragantino",
-    "national": false,
-    "reason": "best guess too weak (fuzzy 0.81)",
-    "score": 0.812
-  },
-  "617": {
-    "best_guess": "france/chamois-niortais",
-    "country_hint": null,
-    "name": "Omonia Nicosia",
-    "national": false,
-    "reason": "best guess too weak (fuzzy 0.53)",
-    "score": 0.533
-  },
-  "6997": {
-    "best_guess": "france/as-brest",
-    "country_hint": "france",
-    "name": "Brest",
-    "national": false,
-    "reason": "ambiguous: france/as-brest, france/brest",
-    "score": 1.0
-  },
-  "7632": {
-    "best_guess": null,
-    "country_hint": "brazil",
-    "name": "Atlético-MG",
-    "national": false,
-    "reason": "no candidate in brazil",
-    "score": 0.0
-  },
-  "8089": {
-    "best_guess": "bolivia/universitario-de-vinto",
-    "country_hint": null,
-    "name": "Universitatea Craiova",
-    "national": false,
-    "reason": "best guess too weak (fuzzy 0.70)",
-    "score": 0.7
   },
   "8896": {
     "best_guess": null,
@@ -198,14 +46,6 @@
     "national": false,
     "reason": "no candidate in india",
     "score": 0.0
-  },
-  "90": {
-    "best_guess": "spain/deportivo",
-    "country_hint": "spain",
-    "name": "Deportivo",
-    "national": false,
-    "reason": "ambiguous: spain/deportivo, spain/deportivo-la-coruna",
-    "score": 1.0
   },
   "96": {
     "best_guess": null,

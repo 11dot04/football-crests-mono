@@ -35,6 +35,9 @@
   "ita.1": {
     "teams": 20
   },
+  "ksa.1": {
+    "teams": 18
+  },
   "mex.1": {
     "teams": 18
   },
@@ -43,10 +46,6 @@
   },
   "por.1": {
     "teams": 18
-  },
-  "sau.1": {
-    "error": "HTTPError: HTTP Error 404: Not Found",
-    "teams": 0
   },
   "sco.1": {
     "teams": 12

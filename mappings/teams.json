@@ -1,15 +1,15 @@
 {
   "10": {
     "country_hint": "argentina",
-    "crest": null,
-    "how": "",
+    "crest": "argentina/ca-huracan",
+    "how": "alias",
     "leagues": [
       "arg.1"
     ],
     "name": "Huracán",
     "national": false,
-    "reason": "alias target not in the catalogue: argentina/huracan",
-    "score": 0.0,
+    "reason": "",
+    "score": 2.0,
     "short": "Huracán ",
     "slug": "arg.huracan"
   },
@@ -543,14 +543,14 @@
   },
   "125": {
     "country_hint": "germany",
-    "crest": null,
-    "how": "",
+    "crest": "germany/eintracht-frankfurt",
+    "how": "exact",
     "leagues": [
       "ger.1"
     ],
     "name": "Eintracht Frankfurt",
     "national": false,
-    "reason": "ambiguous: germany/eintracht-frankfurt, germany/fsv-frankfurt",
+    "reason": "",
     "score": 1.0,
     "short": "Frankfurt",
     "slug": "ger.frankfurt"
@@ -586,17 +586,31 @@
   },
   "127": {
     "country_hint": "germany",
-    "crest": null,
-    "how": "",
+    "crest": "germany/hamburger-sv",
+    "how": "stem",
     "leagues": [
       "ger.1"
     ],
     "name": "Hamburg SV",
     "national": false,
-    "reason": "ambiguous: germany/sc-condor-hamburg, germany/sc-victoria-hamburg",
-    "score": 0.92,
+    "reason": "",
+    "score": 0.95,
     "short": "Hamburg",
     "slug": "ger.hamburg"
+  },
+  "13033": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-fateh",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Fateh",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Fateh",
+    "slug": "uefa.al-fateh"
   },
   "13083": {
     "country_hint": null,
@@ -611,6 +625,20 @@
     "score": 1.0,
     "short": "Hapoel Be'er",
     "slug": "esp.hapoel_beer_sheva"
+  },
+  "130899": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/neom",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Neom SC",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Neom SC",
+    "slug": "neom_sc"
   },
   "131": {
     "country_hint": "germany",
@@ -654,6 +682,20 @@
     "score": 1.0,
     "short": "SC Delhi",
     "slug": "sc-delhi"
+  },
+  "131746": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/diriyah-club",
+    "how": "subset",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Diriyah",
+    "national": false,
+    "reason": "",
+    "score": 0.92,
+    "short": "Al Diriyah",
+    "slug": "aldiriyah"
   },
   "132": {
     "country_hint": "germany",
@@ -972,14 +1014,14 @@
   },
   "15": {
     "country_hint": "argentina",
-    "crest": null,
-    "how": "",
+    "crest": "argentina/racing-club",
+    "how": "exact",
     "leagues": [
       "arg.1"
     ],
     "name": "Racing Club",
     "national": false,
-    "reason": "ambiguous: argentina/racing, argentina/racing-club",
+    "reason": "",
     "score": 1.0,
     "short": "Racing ",
     "slug": "arg.racing_club"
@@ -1538,6 +1580,20 @@
     "short": "Atlanta",
     "slug": "usa.atlanta_united_fc"
   },
+  "18459": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-taawoun",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Taawoun",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Taawoun",
+    "slug": "al-taawoun"
+  },
   "185": {
     "country_hint": "usa",
     "crest": "usa/fc-dallas",
@@ -1568,14 +1624,14 @@
   },
   "187": {
     "country_hint": "usa",
-    "crest": null,
-    "how": "",
+    "crest": "usa/la-galaxy",
+    "how": "exact",
     "leagues": [
       "usa.1"
     ],
     "name": "LA Galaxy",
     "national": false,
-    "reason": "ambiguous: usa/la-galaxy, usa/los-angeles-fc",
+    "reason": "",
     "score": 1.0,
     "short": "LA Galaxy",
     "slug": "usa.los_angeles"
@@ -1906,14 +1962,14 @@
   },
   "20232": {
     "country_hint": "usa",
-    "crest": null,
-    "how": "",
+    "crest": "usa/inter-miami-cf",
+    "how": "exact",
     "leagues": [
       "usa.1"
     ],
     "name": "Inter Miami CF",
     "national": false,
-    "reason": "ambiguous: usa/inter-miami-cf, usa/miami-fc",
+    "reason": "",
     "score": 1.0,
     "short": "Miami",
     "slug": "usa.inter_miami"
@@ -2004,15 +2060,15 @@
   },
   "20703": {
     "country_hint": null,
-    "crest": null,
-    "how": "",
+    "crest": "andorra/inter-escaldes",
+    "how": "alias",
     "leagues": [
       "uefa.europa.conf"
     ],
     "name": "Inter D'Escaldes",
     "national": false,
-    "reason": "ambiguous: andorra/inter-escaldes, italy/inter",
-    "score": 0.92,
+    "reason": "",
+    "score": 2.0,
     "short": "Inter D'Escaldes",
     "slug": "inter_descaldes"
   },
@@ -2116,15 +2172,15 @@
   },
   "20906": {
     "country_hint": "usa",
-    "crest": null,
-    "how": "",
+    "crest": "usa/austins-fc",
+    "how": "alias",
     "leagues": [
       "usa.1"
     ],
     "name": "Austin FC",
     "national": false,
-    "reason": "best guess too weak (fuzzy 0.92)",
-    "score": 0.923,
+    "reason": "",
+    "score": 2.0,
     "short": "Austin",
     "slug": "austin_fc"
   },
@@ -2183,6 +2239,20 @@
     "score": 1.0,
     "short": "Charlotte",
     "slug": "charlotte_fc"
+  },
+  "21446": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-faisaly-fc",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Faisaly",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Faisaly",
+    "slug": "sa_al-faisaly"
   },
   "21581": {
     "country_hint": "portugal",
@@ -2310,6 +2380,48 @@
     "short": "St. Louis",
     "slug": "st._louis_city_sc"
   },
+  "21827": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-fayha",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Fayha",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Fayha",
+    "slug": "al_fayha"
+  },
+  "21829": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-khaleej",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Khaleej",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Khaleej",
+    "slug": "al_khaleej"
+  },
+  "21833": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/abha",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Abha",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Abha",
+    "slug": "abha"
+  },
   "219": {
     "country_hint": "mexico",
     "crest": "mexico/cd-guadalajara",
@@ -2352,6 +2464,34 @@
     "short": "Egnatia",
     "slug": "egnatia"
   },
+  "21964": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-hazem",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Hazem",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Hazem",
+    "slug": "al-hazm"
+  },
+  "21965": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-riyadh",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Riyadh",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Riyadh",
+    "slug": "al-riyadh"
+  },
   "220": {
     "country_hint": "mexico",
     "crest": "mexico/monterrey",
@@ -2365,6 +2505,34 @@
     "score": 1.0,
     "short": "Monterrey",
     "slug": "mex.monterrey"
+  },
+  "22022": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-qadsiah",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Qadsiah",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Qadsiah",
+    "slug": "al_qadsiah"
+  },
+  "22028": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-kholood",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Kholood",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Kholood",
+    "slug": "al_kholood"
   },
   "22069": {
     "country_hint": "india",
@@ -2506,6 +2674,20 @@
     "score": 1.0,
     "short": "América",
     "slug": "mex.america"
+  },
+  "2276": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-ittihad",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Ittihad",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Ittihad",
+    "slug": "team.al-ittihad"
   },
   "228": {
     "country_hint": "mexico",
@@ -2749,15 +2931,15 @@
   },
   "2566": {
     "country_hint": "netherlands",
-    "crest": null,
-    "how": "",
+    "crest": "netherlands/excelsior-rotterdam",
+    "how": "alias",
     "leagues": [
       "ned.1"
     ],
     "name": "Excelsior",
     "national": false,
-    "reason": "ambiguous: netherlands/excelsior-maassluis, netherlands/excelsior-rotterdam",
-    "score": 0.92,
+    "reason": "",
+    "score": 2.0,
     "short": "Excelsior",
     "slug": "ned.excelsior"
   },
@@ -3538,15 +3720,15 @@
   },
   "3101": {
     "country_hint": null,
-    "crest": null,
-    "how": "",
+    "crest": "denmark/nordsjaelland",
+    "how": "exact",
     "leagues": [
       "uefa.europa.conf"
     ],
     "name": "FC Nordsjælland",
     "national": false,
-    "reason": "best guess too weak (fuzzy 0.92)",
-    "score": 0.917,
+    "reason": "",
+    "score": 1.0,
     "short": "Nordsjælland",
     "slug": "den.fc_nordsjlland"
   },
@@ -4072,15 +4254,15 @@
   },
   "3458": {
     "country_hint": "brazil",
-    "crest": null,
-    "how": "",
+    "crest": "brazil/athletico-paranaense",
+    "how": "alias",
     "leagues": [
       "bra.1"
     ],
     "name": "Athletico-PR",
     "national": false,
-    "reason": "best guess too weak (fuzzy 0.80)",
-    "score": 0.8,
+    "reason": "",
+    "score": 2.0,
     "short": "Athletico-PR",
     "slug": "bra.atletico_paranaense"
   },
@@ -4692,15 +4874,15 @@
   },
   "3802": {
     "country_hint": "england",
-    "crest": null,
-    "how": "",
+    "crest": "england/afc-wimbledon",
+    "how": "exact",
     "leagues": [
       "eng.fa",
       "eng.league_cup"
     ],
     "name": "AFC Wimbledon",
     "national": false,
-    "reason": "ambiguous: england/afc-wimbledon, england/wimbledon-fc",
+    "reason": "",
     "score": 1.0,
     "short": "Wimbledon",
     "slug": "betbrain.afc_wimbledon"
@@ -4921,15 +5103,15 @@
   },
   "390": {
     "country_hint": "england",
-    "crest": null,
-    "how": "",
+    "crest": "england/mk-dons",
+    "how": "exact",
     "leagues": [
       "eng.fa",
       "eng.league_cup"
     ],
     "name": "Milton Keynes Dons",
     "national": false,
-    "reason": "ambiguous: england/afc-wimbledon, england/mk-dons, england/wimbledon-fc",
+    "reason": "",
     "score": 1.0,
     "short": "MK Dons",
     "slug": "eng.wimbledon"
@@ -5623,7 +5805,7 @@
     ],
     "name": "Portugal",
     "national": true,
-    "reason": "no national-team folder found, tried: portugal",
+    "reason": "the 'portugal' folder has no national-team crest",
     "score": 0.0,
     "short": "Portugal",
     "slug": "por"
@@ -5812,15 +5994,15 @@
   },
   "5807": {
     "country_hint": null,
-    "crest": null,
-    "how": "",
+    "crest": "belgium/union-saint-gilloise",
+    "how": "alias",
     "leagues": [
       "uefa.europa"
     ],
     "name": "Union St.-Gilloise",
     "national": false,
-    "reason": "ambiguous: argentina/union, spain/la-union",
-    "score": 1.0,
+    "reason": "",
+    "score": 2.0,
     "short": "Union SG",
     "slug": "team.union_st.-gilloise.betbrain"
   },
@@ -5868,15 +6050,15 @@
   },
   "6079": {
     "country_hint": "brazil",
-    "crest": null,
-    "how": "",
+    "crest": "brazil/rb-bragantino",
+    "how": "alias",
     "leagues": [
       "bra.1"
     ],
     "name": "Red Bull Bragantino",
     "national": false,
-    "reason": "best guess too weak (fuzzy 0.81)",
-    "score": 0.812,
+    "reason": "",
+    "score": 2.0,
     "short": "Bragantino",
     "slug": "bra.bragantino"
   },
@@ -5896,15 +6078,15 @@
   },
   "617": {
     "country_hint": null,
-    "crest": null,
-    "how": "",
+    "crest": "cyprus/omonoia",
+    "how": "alias",
     "leagues": [
       "uefa.europa"
     ],
     "name": "Omonia Nicosia",
     "national": false,
-    "reason": "best guess too weak (fuzzy 0.53)",
-    "score": 0.533,
+    "reason": "",
+    "score": 2.0,
     "short": "Omonia",
     "slug": "team.omonia_nicosia"
   },
@@ -6149,14 +6331,14 @@
   },
   "6997": {
     "country_hint": "france",
-    "crest": null,
-    "how": "",
+    "crest": "france/brest",
+    "how": "exact",
     "leagues": [
       "fra.1"
     ],
     "name": "Brest",
     "national": false,
-    "reason": "ambiguous: france/as-brest, france/brest",
+    "reason": "",
     "score": 1.0,
     "short": "Brest",
     "slug": "fra.brest"
@@ -6177,15 +6359,15 @@
   },
   "7632": {
     "country_hint": "brazil",
-    "crest": null,
-    "how": "",
+    "crest": "brazil/atletico-mineiro",
+    "how": "alias",
     "leagues": [
       "bra.1"
     ],
     "name": "Atlético-MG",
     "national": false,
-    "reason": "no candidate in brazil",
-    "score": 0.0,
+    "reason": "",
+    "score": 2.0,
     "short": "Atlético-MG",
     "slug": "bra.atltico-mg"
   },
@@ -6344,6 +6526,20 @@
     "short": "Jablonec",
     "slug": "team.jablonec"
   },
+  "793": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-shabab",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Shabab",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Shabab",
+    "slug": "team.al_shabab"
+  },
   "8": {
     "country_hint": "argentina",
     "crest": "argentina/estudiantes-de-la-plata",
@@ -6360,15 +6556,15 @@
   },
   "8089": {
     "country_hint": null,
-    "crest": null,
-    "how": "",
+    "crest": "romania/u-craiova",
+    "how": "alias",
     "leagues": [
       "uefa.europa.conf"
     ],
     "name": "Universitatea Craiova",
     "national": false,
-    "reason": "best guess too weak (fuzzy 0.70)",
-    "score": 0.7,
+    "reason": "",
+    "score": 2.0,
     "short": "Craiova",
     "slug": "team.universitatea-craiova"
   },
@@ -6385,6 +6581,20 @@
     "score": 0.92,
     "short": "KuPS Kuopio",
     "slug": "team.kups-kuopio"
+  },
+  "817": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-nassr",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Nassr",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Nassr",
+    "slug": "team.al_nassr"
   },
   "819": {
     "country_hint": "brazil",
@@ -6414,6 +6624,34 @@
     "score": 1.0,
     "short": "Barcelona",
     "slug": "esp.barcelona"
+  },
+  "8346": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-ahli",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Ahli",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Ahli",
+    "slug": "team.al-ahly"
+  },
+  "8363": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-ettifaq",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Ettifaq",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Ettifaq",
+    "slug": "team.al-ittifaq"
   },
   "85": {
     "country_hint": "spain",
@@ -6574,14 +6812,14 @@
   },
   "90": {
     "country_hint": "spain",
-    "crest": null,
-    "how": "",
+    "crest": "spain/deportivo",
+    "how": "exact",
     "leagues": [
       "esp.1"
     ],
     "name": "Deportivo",
     "national": false,
-    "reason": "ambiguous: spain/deportivo, spain/deportivo-la-coruna",
+    "reason": "",
     "score": 1.0,
     "short": "Deportivo",
     "slug": "esp.deportivo_coruna"
@@ -6627,6 +6865,20 @@
     "score": 1.0,
     "short": "Mirassol",
     "slug": "bra.mirassol"
+  },
+  "929": {
+    "country_hint": "saudi-arabia",
+    "crest": "saudi-arabia/al-hilal",
+    "how": "exact",
+    "leagues": [
+      "ksa.1"
+    ],
+    "name": "Al Hilal",
+    "national": false,
+    "reason": "",
+    "score": 1.0,
+    "short": "Al Hilal",
+    "slug": "team.al_hilal"
   },
   "93": {
     "country_hint": "spain",
