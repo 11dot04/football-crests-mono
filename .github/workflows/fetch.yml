@@ -19,6 +19,10 @@ on:
         description: "Delay in seconds between requests"
         type: string
         default: "0.75"
+      strict:
+        description: "Stop before downloading anything if the audit finds a blocking problem (two teams on one crest, a bad alias, an empty league)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,14 +39,27 @@ jobs:
           sudo apt-get install -y librsvg2-bin potrace python3-pil
           npm install -g svgo
 
+      - name: Test the matching rules
+        run: python3 -m unittest discover -s tests
+
       - name: Fetch, map, and flatten
         run: |
           python3 scripts/fetch_and_map.py \
             --mode "${{ inputs.mode }}" \
             --limit "${{ inputs.limit }}" \
-            --delay "${{ inputs.delay }}"
+            --delay "${{ inputs.delay }}" \
+            ${{ inputs.strict && '--strict' || '' }}
+
+      # mappings/audit.json says what to look at; keep it even when the run stopped early
+      - name: Keep the audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mappings
+          path: mappings/
 
       - name: Commit results
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

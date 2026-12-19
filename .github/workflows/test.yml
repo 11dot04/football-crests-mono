@@ -1,0 +1,14 @@
+name: Tests
+
+on:
+  push:
+    paths: ["scripts/**", "tests/**", "mappings/aliases.json", "mappings/shared.json"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Matching rules
+        run: python3 -m unittest discover -s tests

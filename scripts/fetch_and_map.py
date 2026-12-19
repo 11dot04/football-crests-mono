@@ -4,14 +4,12 @@ Fetch team lists from ESPN's unofficial API, match them against football-logos.c
 sitemap catalog, download source SVGs politely, and flatten them into svg/.
 """
 import argparse
-import difflib
 import html as html_lib
 import json
 import re
 import sys
 import tempfile
 import time
-import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -19,7 +17,9 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import audit  # noqa: E402
 import flatten  # noqa: E402
+import matching  # noqa: E402
 
 HEADERS = {
     "User-Agent": (
@@ -31,6 +31,9 @@ HEADERS = {
 }
 
 ESPN_BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
+
+# Leagues whose "teams" are countries: matched against <country>/<country>-national-team
+NATIONAL_LEAGUES = {"fifa.world"}
 
 # ESPN league slug -> preferred football-logos.cc country folder (None for international/continental)
 DEFAULT_LEAGUES: dict[str, str | None] = {
@@ -64,14 +67,6 @@ EXCLUDED_FIRST_SEGMENTS = {
     "wallpapers", "about", "contact", "privacy", "terms", "search",
 }
 
-STOPWORDS = {
-    "fc", "cf", "sc", "ac", "as", "afc", "rc", "cd", "ud", "sd", "sv", "vfb",
-    "vfl", "tsg", "rb", "fk", "sk", "bk", "if", "nk", "gnk", "ss", "ssc", "us",
-    "club", "clube", "de", "la", "el", "los", "las", "the", "united", "city",
-    "sporting", "atletico", "real", "inter", "olympique", "borussia",
-}
-
-
 def http_get(url: str, referer: str | None = None, timeout: int = 20) -> bytes:
     hdrs = dict(HEADERS)
     if referer:
@@ -79,18 +74,6 @@ def http_get(url: str, referer: str | None = None, timeout: int = 20) -> bytes:
     req = urllib.request.Request(url, headers=hdrs)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
-
-
-def norm(text: str) -> str:
-    s = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
-    s = s.lower()
-    s = re.sub(r"[^a-z0-9]+", " ", s).strip()
-    return s
-
-
-def strip_stops(text: str) -> str:
-    tokens = [t for t in norm(text).split() if t not in STOPWORDS]
-    return " ".join(tokens) if tokens else norm(text)
 
 
 def load_sitemap_catalog(sitemap_url: str = "https://football-logos.cc/sitemap-index.xml") -> list[str]:
@@ -126,16 +109,26 @@ def load_sitemap_catalog(sitemap_url: str = "https://football-logos.cc/sitemap-i
     return sorted(keys)
 
 
-def fetch_espn_teams(leagues: list[str]) -> dict[str, dict]:
-    """Fetch team metadata keyed by ESPN numeric team ID."""
+def fetch_espn_teams(leagues: list[str]) -> tuple[dict[str, dict], dict[str, dict]]:
+    """Fetch team metadata keyed by ESPN numeric team ID, plus how many teams each league returned."""
     teams: dict[str, dict] = {}
+    stats: dict[str, dict] = {}
     for lg in leagues:
         url = f"{ESPN_BASE}/{lg}/teams?limit=200"
-        try:
-            data = json.loads(http_get(url).decode("utf-8"))
-        except Exception as e:
-            print(f"[espn] skip {lg}: {e}")
+        data = None
+        err = ""
+        for attempt in range(3):
+            try:
+                data = json.loads(http_get(url).decode("utf-8"))
+                break
+            except Exception as e:  # noqa: BLE001
+                err = f"{type(e).__name__}: {e}"
+                time.sleep(1.5 * (attempt + 1))
+        if data is None:
+            print(f"[espn] FAILED {lg}: {err}")
+            stats[lg] = {"teams": 0, "error": err}
             continue
+        n = 0
         for sport in data.get("sports", []):
             for league in sport.get("leagues", []):
                 for entry in league.get("teams", []):
@@ -143,6 +136,7 @@ def fetch_espn_teams(leagues: list[str]) -> dict[str, dict]:
                     tid = str(t.get("id", "")).strip()
                     if not tid:
                         continue
+                    n += 1
                     if tid not in teams:
                         teams[tid] = {
                             "id": tid,
@@ -150,78 +144,19 @@ def fetch_espn_teams(leagues: list[str]) -> dict[str, dict]:
                             "short": t.get("shortDisplayName") or "",
                             "slug": t.get("slug") or "",
                             "country_hint": DEFAULT_LEAGUES.get(lg),
+                            "national": lg in NATIONAL_LEAGUES,
+                            "leagues": [],
                         }
                     elif not teams[tid]["country_hint"] and DEFAULT_LEAGUES.get(lg):
                         teams[tid]["country_hint"] = DEFAULT_LEAGUES[lg]
+                    # a team that also plays in a club league is a club, not a national team
+                    if lg not in NATIONAL_LEAGUES:
+                        teams[tid]["national"] = False
+                    teams[tid]["leagues"].append(lg)
+        stats[lg] = {"teams": n}
+        print(f"[espn] {lg}: {n} teams")
         time.sleep(0.2)
-    return teams
-
-
-def match_espn_to_catalog(
-    teams: dict[str, dict],
-    catalog: list[str],
-    existing: dict[str, str],
-) -> tuple[dict[str, str], dict[str, dict]]:
-    """Match ESPN teams to 'country/slug' entries. Preserves existing manual mappings."""
-    by_country: dict[str, list[tuple[str, str, str]]] = {}
-    all_entries: list[tuple[str, str, str]] = []
-    for key in catalog:
-        country, slug = key.split("/", 1)
-        n_full = norm(slug.replace("-", " "))
-        n_core = strip_stops(slug.replace("-", " "))
-        item = (key, n_full, n_core)
-        by_country.setdefault(country, []).append(item)
-        all_entries.append(item)
-
-    mapping = dict(existing)
-    unmatched: dict[str, dict] = {}
-
-    for tid, info in sorted(teams.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0):
-        if tid in mapping:
-            continue
-
-        candidates_names = [info["name"], info["short"]]
-        if info["slug"]:
-            # ESPN slug looks like "eng.arsenal" or "usa.inter_miami"
-            slug_tail = info["slug"].split(".", 1)[-1].replace("_", " ").replace("-", " ")
-            candidates_names.append(slug_tail)
-        cand_norms = [norm(x) for x in candidates_names if x]
-        cand_cores = [strip_stops(x) for x in candidates_names if x]
-
-        pool = by_country.get(info["country_hint"] or "", []) if info["country_hint"] else all_entries
-        search_pools = [pool, all_entries] if pool is not all_entries else [all_entries]
-
-        best_key = None
-        best_score = 0.0
-
-        for p_list in search_pools:
-            for key, n_full, n_core in p_list:
-                # Exact match on full or core name
-                if n_full in cand_norms or n_core in cand_cores:
-                    best_key = key
-                    best_score = 1.0
-                    break
-                for cn, cc in zip(cand_norms, cand_cores):
-                    s1 = difflib.SequenceMatcher(None, cn, n_full).ratio()
-                    s2 = difflib.SequenceMatcher(None, cc, n_core).ratio()
-                    sc = max(s1, s2)
-                    if sc > best_score:
-                        best_score = sc
-                        best_key = key
-            if best_score >= 0.88:
-                break
-
-        if best_key and best_score >= 0.86:
-            mapping[tid] = best_key
-        else:
-            unmatched[tid] = {
-                "name": info["name"],
-                "country_hint": info["country_hint"],
-                "best_guess": best_key,
-                "score": round(best_score, 3),
-            }
-
-    return mapping, unmatched
+    return teams, stats
 
 
 def extract_svg_url(page_html: str, key: str) -> str | None:
@@ -246,6 +181,15 @@ def download_svg(key: str) -> bytes | None:
     data = http_get(svg_url, referer=page_url)
     return data if b"<svg" in data[:1024].lower() else None
 
+def read_json(path: Path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def write_json(path: Path, data) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["espn", "batch", "map-only"], default="espn")
@@ -257,28 +201,56 @@ def main() -> None:
     ap.add_argument("--svgo-config", type=Path, default=Path("svgo.config.mjs"))
     ap.add_argument("--mapping", type=Path, default=Path("mappings/espn.json"))
     ap.add_argument("--unmatched", type=Path, default=Path("mappings/unmatched.json"))
+    ap.add_argument("--aliases", type=Path, default=Path("mappings/aliases.json"))
+    ap.add_argument("--shared", type=Path, default=Path("mappings/shared.json"))
+    ap.add_argument("--strict", action="store_true", help="Fail the run when the audit finds a blocking problem")
     args = ap.parse_args()
+    maps = args.mapping.parent
 
     print("Loading football-logos.cc sitemap...")
     catalog = load_sitemap_catalog()
     print(f"Found {len(catalog)} logo entries in sitemap.")
+    maps.mkdir(parents=True, exist_ok=True)
+    (maps / "catalog.txt").write_text("\n".join(catalog) + "\n", encoding="utf-8")  # lets the audit and the tests run offline
+    index = matching.Index(catalog)
 
-    existing_map: dict[str, str] = {}
-    if args.mapping.exists():
-        existing_map = json.loads(args.mapping.read_text(encoding="utf-8"))
+    existing_map: dict[str, str] = read_json(args.mapping, {})
+    blocked = False
 
     if args.mode in ("espn", "map-only"):
         leagues = [x.strip() for x in args.leagues.split(",")] if args.leagues else list(DEFAULT_LEAGUES.keys())
         print(f"Fetching ESPN teams for {len(leagues)} leagues...")
-        teams = fetch_espn_teams(leagues)
+        teams, stats = fetch_espn_teams(leagues)
         print(f"Found {len(teams)} unique ESPN teams.")
-        mapping, unmatched = match_espn_to_catalog(teams, catalog, existing_map)
-        args.mapping.parent.mkdir(parents=True, exist_ok=True)
-        args.mapping.write_text(json.dumps(mapping, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-        args.unmatched.write_text(json.dumps(unmatched, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+        aliases = read_json(args.aliases, {})
+        shared = set(read_json(args.shared, []))
+        mapping, unmatched, results, alias_problems = matching.map_teams(teams, index, aliases, shared, existing_map)
+        report = audit.build_report(mapping, teams, results, alias_problems, shared, stats, existing_map, args.out_dir)
+
+        write_json(args.mapping, mapping)
+        write_json(args.unmatched, unmatched)
+        write_json(maps / "leagues.json", stats)
+        write_json(maps / "audit.json", report)
+        write_json(maps / "teams.json", {
+            tid: {
+                "name": t["name"], "short": t["short"], "slug": t["slug"], "country_hint": t["country_hint"],
+                "national": t["national"], "leagues": sorted(set(t["leagues"])),
+                "crest": results[tid]["key"], "how": results[tid]["how"], "score": results[tid]["score"],
+                "reason": results[tid]["reason"],
+            }
+            for tid, t in teams.items()
+        })
         print(f"Mapped {len(mapping)} teams ({len(unmatched)} unmatched).")
+        audit.print_report(report)
+        for section in report["blocking"]:
+            print(f"::warning title=Crest audit::{section} (see mappings/audit.json)")
+        blocked = bool(report["blocking"])
         if args.mode == "map-only":
-            return
+            sys.exit(1 if (args.strict and blocked) else 0)
+        if args.strict and blocked:
+            print("Strict mode: stopping before any download.")
+            sys.exit(1)
         targets = sorted(set(mapping.values()))
     else:
         targets = catalog
