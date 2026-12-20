@@ -76,12 +76,17 @@ def http_get(url: str, referer: str | None = None, timeout: int = 20) -> bytes:
         return resp.read()
 
 
+SITEMAP_STATS: dict = {}
+
+
 def load_sitemap_catalog(sitemap_url: str = "https://football-logos.cc/sitemap-index.xml") -> list[str]:
     """Return sorted list of 'country/slug' keys from football-logos.cc sitemap."""
     urls: list[str] = []
+    files: list[str] = []
 
     def walk(url: str) -> None:
         raw = http_get(url)
+        files.append(url)
         root = ET.fromstring(raw)
         ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
         sub = root.findall("sm:sitemap/sm:loc", ns)
@@ -97,16 +102,53 @@ def load_sitemap_catalog(sitemap_url: str = "https://football-logos.cc/sitemap-i
     walk(sitemap_url)
 
     keys: set[str] = set()
+    by_depth: dict[str, int] = {}
+    dropped: dict[str, int] = {}
     for u in urls:
         parsed = urllib.parse.urlparse(u)
         parts = [p for p in parsed.path.strip("/").split("/") if p]
+        by_depth[str(len(parts))] = by_depth.get(str(len(parts)), 0) + 1
         if len(parts) != 2:
+            dropped[f"depth {len(parts)}: /{'/'.join(parts[:2])}"] = dropped.get(f"depth {len(parts)}: /{'/'.join(parts[:2])}", 0) + 1
             continue
         country, slug = parts
         if country in EXCLUDED_FIRST_SEGMENTS:
+            dropped[f"excluded: {country}"] = dropped.get(f"excluded: {country}", 0) + 1
             continue
         keys.add(f"{country}/{slug}")
+    top = dict(sorted(dropped.items(), key=lambda kv: -kv[1])[:25])
+    SITEMAP_STATS.update({"sitemap_files": len(files), "urls": len(urls), "urls_by_path_depth": by_depth,
+                          "kept": len(keys), "dropped_most_common": top})
     return sorted(keys)
+
+
+def probe_unmatched(unmatched: dict, teams: dict, mapping: dict, index, delay: float, limit: int) -> dict[str, str]:
+    """For a team without a crest, ask the site whether the obvious page exists (the sitemap can lag behind the site)."""
+    found: dict[str, str] = {}
+    used = set(mapping.values())
+    asked = 0
+    for tid in sorted(unmatched, key=lambda x: int(x) if x.isdigit() else 0):
+        t = teams.get(tid)
+        if not t:
+            continue
+        for key in matching.probe_keys(t, index):
+            if key in used:
+                continue
+            if asked >= limit:
+                return found
+            asked += 1
+            time.sleep(delay)
+            try:
+                page = http_get(f"https://football-logos.cc/{key}/").decode("utf-8", errors="replace")
+            except Exception:  # noqa: BLE001  (404 and friends: not there)
+                continue
+            if extract_svg_url(page, key):
+                found[tid] = key
+                used.add(key)
+                print(f"[probe] {t['name']}: {key}")
+                break
+    print(f"[probe] asked {asked} pages, found {len(found)}")
+    return found
 
 
 def fetch_espn_teams(leagues: list[str]) -> tuple[dict[str, dict], dict[str, dict]]:
@@ -204,13 +246,19 @@ def main() -> None:
     ap.add_argument("--aliases", type=Path, default=Path("mappings/aliases.json"))
     ap.add_argument("--shared", type=Path, default=Path("mappings/shared.json"))
     ap.add_argument("--strict", action="store_true", help="Fail the run when the audit finds a blocking problem")
+    ap.add_argument("--no-probe", action="store_true", help="Do not ask the site for pages the sitemap does not list")
+    ap.add_argument("--probe-limit", type=int, default=80, help="Max pages to ask for directly")
     args = ap.parse_args()
     maps = args.mapping.parent
 
     print("Loading football-logos.cc sitemap...")
     catalog = load_sitemap_catalog()
     print(f"Found {len(catalog)} logo entries in sitemap.")
+    print(f"[sitemap] {SITEMAP_STATS}")
     maps.mkdir(parents=True, exist_ok=True)
+    write_json(maps / "catalog_stats.json", SITEMAP_STATS)
+    # pages that exist on the site but were not in the sitemap, found by an earlier probe
+    catalog = sorted(set(catalog) | set(read_json(maps / "probed.json", [])))
     (maps / "catalog.txt").write_text("\n".join(catalog) + "\n", encoding="utf-8")  # lets the audit and the tests run offline
     index = matching.Index(catalog)
 
@@ -226,6 +274,14 @@ def main() -> None:
         aliases = read_json(args.aliases, {})
         shared = set(read_json(args.shared, []))
         mapping, unmatched, results, alias_problems = matching.map_teams(teams, index, aliases, shared, existing_map)
+        if unmatched and not args.no_probe:
+            probed = probe_unmatched(unmatched, teams, mapping, index, args.delay, args.probe_limit)
+            for tid, key in probed.items():
+                mapping[tid] = key
+                results[tid] = {"key": key, "score": 1.0, "how": "probe", "reason": "", "best_guess": key}
+                unmatched.pop(tid, None)
+            if probed:
+                write_json(maps / "probed.json", sorted(set(read_json(maps / "probed.json", [])) | set(probed.values())))
         report = audit.build_report(mapping, teams, results, alias_problems, shared, stats, existing_map, args.out_dir)
 
         write_json(args.mapping, mapping)

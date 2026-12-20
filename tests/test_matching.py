@@ -112,6 +112,12 @@ class Matching(unittest.TestCase):
         self.assertIsNone(r["key"])
         self.assertIn("no national-team crest", r["reason"])
 
+    def test_pages_worth_asking_for(self):
+        self.assertEqual(M.probe_keys(team("Portugal", national=True), self.index), ["portugal/portugal-national-team"])
+        self.assertEqual(M.probe_keys(team("Churchill Brothers", "india"), self.index), ["india/churchill-brothers"])
+        self.assertEqual(M.probe_keys(team("Arsenal", "england"), self.index), [])  # already in the catalogue
+        self.assertEqual(M.probe_keys(team("Lugano"), self.index), [])              # no country: no guessing
+
     def test_collisions_are_resolved_to_the_better_match(self):
         teams = {"1": {"name": "Dundee"}, "2": {"name": "Dundee United"}}
         res = {"1": {"key": "scotland/dundee", "score": 1.0, "how": "exact", "reason": "", "best_guess": ""},

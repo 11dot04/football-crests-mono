@@ -35,5 +35,11 @@ blocking problem (two teams on one crest, a bad alias, a league that returned no
 
 ## Source and rights
 
-The crests are derived from artwork on football-logos.cc, and club crests are trademarks of their owners. Check that
-site's terms before redistributing.
+The crest artwork comes from [football-logos.cc](https://football-logos.cc), which asks anyone using its logos to
+credit and link to it. Please keep that credit wherever these files are shown. Club crests are trademarks of their owners.
+
+## When the site has a page the sitemap does not list
+
+The sitemap can lag behind the site. For a team without a crest, the script asks the site for the obvious page
+(`<country>/<slug>`, or `<country>/<country>-national-team`) and keeps what it finds in `mappings/probed.json`.
+`mappings/catalog_stats.json` says what the sitemap contained and what was left out.

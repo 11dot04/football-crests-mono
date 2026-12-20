@@ -268,6 +268,26 @@ def match_team(team: dict, index: Index) -> dict:
     return match_national(team, index) if team.get("national") else match_club(team, index)
 
 
+def probe_keys(team: dict, index: Index) -> list[str]:
+    """Crest pages worth asking the site for directly. The sitemap can lag behind the site, so a team the catalogue
+    does not know may still have a page at the obvious address."""
+    out: list[str] = []
+    if team.get("national"):
+        out = [f"{f}/{f}-national-team" for f in national_candidates(team.get("name", ""))]
+    else:
+        hint = team.get("country_hint")
+        if not hint:
+            return []
+        for text in (team.get("name"), team.get("short")):
+            if not text:
+                continue
+            toks = norm(text).split()
+            for toks_ in (toks, [t for t in toks if t not in LEGAL]):
+                if toks_:
+                    out.append(f"{hint}/" + "-".join(toks_))
+    return [k for k in dict.fromkeys(out) if k not in index.keys]
+
+
 def apply_aliases(results: dict[str, dict], aliases: dict[str, str], index: Index) -> list[dict]:
     """Aliases beat the matcher. A target that is not in the catalogue is reported, never used."""
     problems = []
