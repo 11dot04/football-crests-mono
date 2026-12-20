@@ -5798,15 +5798,15 @@
   },
   "482": {
     "country_hint": null,
-    "crest": null,
-    "how": "",
+    "crest": "portugal/portugal-national-team",
+    "how": "probe",
     "leagues": [
       "fifa.world"
     ],
     "name": "Portugal",
     "national": true,
-    "reason": "the 'portugal' folder has no national-team crest",
-    "score": 0.0,
+    "reason": "",
+    "score": 1.0,
     "short": "Portugal",
     "slug": "por"
   },
