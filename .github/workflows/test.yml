@@ -10,5 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Matching rules
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin potrace python3-pil
+          npm install -g svgo
+      - name: Matching rules and flattening
         run: python3 -m unittest discover -s tests

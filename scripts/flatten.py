@@ -39,6 +39,57 @@ def get_fill(el: ET.Element, css: dict[str, str]) -> str:
     return css.get(el.get("class", "").strip(), "#000")
 
 
+def parse_css_strokes(root: ET.Element) -> dict[str, str]:
+    strokes = {}
+    for style in root.findall(f".//{{{SVG_NS}}}style"):
+        if not style.text:
+            continue
+        for cls, body in re.findall(r"\.([\w-]+)\s*\{([^}]*)\}", style.text):
+            m = re.search(r"(?<![\w-])stroke\s*:\s*([^;}\s]+)", body)
+            if m:
+                strokes[cls] = m.group(1)
+    return strokes
+
+
+def get_stroke(el: ET.Element, css_strokes: dict[str, str]) -> str:
+    style = el.get("style", "")
+    m = re.search(r"(?<![\w-])stroke\s*:\s*([^;}\s]+)", style)
+    if m:
+        return m.group(1)
+    if el.get("stroke"):
+        return el.get("stroke")
+    return css_strokes.get(el.get("class", "").strip(), "none")
+
+
+def has_no_paint(value: str) -> bool:
+    return value.strip().lower() in ("none", "transparent")
+
+
+_COLOR_TOKEN = re.compile(r"#[0-9a-fA-F]{8}\b|#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3,4}\b|rgba?\([^)]*\)|hsla?\([^)]*\)", re.I)
+_NAMED = re.compile(r"(?:fill|stroke|stop-color|color)\s*[:=]\s*[\"']?\s*([a-zA-Z]+)", re.I)
+_GREYISH_NAMES = {"none", "black", "white", "transparent", "currentcolor", "inherit", "gray", "grey", "silver", "gainsboro",
+                  "whitesmoke", "lightgray", "lightgrey", "darkgray", "darkgrey", "dimgray", "dimgrey", "url"}
+
+
+def is_mono_source(svg_text: str) -> bool:
+    """True when the drawing only uses black, white and greys (the site's own monochrome files). Those are rendered and
+    thresholded as they are: every stroke, outline and opacity is then honoured, which the per-path logic cannot do."""
+    low = svg_text.lower()
+    if any(tag in low for tag in ("<lineargradient", "<radialgradient", "<image", "<filter", "<pattern")):
+        return False
+    text = re.sub(r"url\(#[^)]*\)", "", svg_text)
+    text = re.sub(r"(?:xlink:)?href\s*=\s*[\"']#[^\"']*[\"']", "", text)
+    text = re.sub(r"\bid\s*=\s*[\"'][^\"']*[\"']", "", text)
+    for tok in _COLOR_TOKEN.findall(text):
+        r, g, b = parse_rgb(tok)
+        if max(r, g, b) - min(r, g, b) > 24:
+            return False
+    for name in _NAMED.findall(text):
+        if name.lower() not in _GREYISH_NAMES and not name.lower().startswith("rgb"):
+            return False
+    return True
+
+
 def parse_rgb(color: str) -> tuple[int, int, int]:
     c = color.strip().lower()
     if c == "white":
@@ -73,7 +124,8 @@ def strip_clutter(root: ET.Element) -> None:
                     parent.remove(child)
 
 
-def auto_mask(root: ET.Element, paths: list[ET.Element], css: dict[str, str], probe_size: int = 96) -> list[int]:
+def auto_mask(root: ET.Element, paths: list[ET.Element], css: dict[str, str], probe_size: int = 96,
+              css_strokes: dict[str, str] | None = None) -> list[int]:
     """Infer keep (1) vs cutout (0) per path by tracking canvas ink state and color contrast."""
     vb = root.get("viewBox")
     w_attr = root.get("width")
@@ -89,7 +141,11 @@ def auto_mask(root: ET.Element, paths: list[ET.Element], css: dict[str, str], pr
         png_p = tmp_dir / "p.png"
 
         for p in paths:
-            orig_rgb = parse_rgb(get_fill(p, css))
+            fill = get_fill(p, css)
+            stroke = get_stroke(p, css_strokes or {})
+            stroke_only = has_no_paint(fill) and not has_no_paint(stroke)
+            # a path painted by its outline alone is judged by the colour of that outline
+            orig_rgb = parse_rgb(stroke if stroke_only else fill)
 
             # Build a minimal single-path SVG to measure its exact pixel footprint
             wrapper = ET.Element(f"{{{SVG_NS}}}svg")
@@ -99,13 +155,14 @@ def auto_mask(root: ET.Element, paths: list[ET.Element], css: dict[str, str], pr
                 wrapper.set("width", w_attr)
                 wrapper.set("height", h_attr)
 
-            clone = ET.SubElement(wrapper, f"{{{SVG_NS}}}path", {"d": p.get("d", ""), "fill": "#000000"})
+            clone = ET.SubElement(wrapper, f"{{{SVG_NS}}}path", {"d": p.get("d", ""), "fill": "none" if stroke_only else "#000000"})
             if p.get("fill-rule"):
                 clone.set("fill-rule", p.get("fill-rule"))  # type: ignore[arg-type]
-            if p.get("stroke") and p.get("stroke") != "none":
+            if not has_no_paint(stroke):
                 clone.set("stroke", "#000000")
-                if p.get("stroke-width"):
-                    clone.set("stroke-width", p.get("stroke-width"))  # type: ignore[arg-type]
+                for attr in ("stroke-width", "stroke-linecap", "stroke-linejoin", "stroke-miterlimit"):
+                    if p.get(attr):
+                        clone.set(attr, p.get(attr))  # type: ignore[arg-type]
 
             svg_p.write_text(ET.tostring(wrapper, encoding="unicode"), encoding="utf-8")
             subprocess.run(
@@ -154,16 +211,19 @@ def prepare_bw_svg(src: Path, mask_bits: list[int] | None) -> str:
     tree = ET.parse(src)
     root = tree.getroot()
     css = parse_css_fills(root)
+    css_strokes = parse_css_strokes(root)
     strip_clutter(root)
 
     paths = root.findall(f".//{{{SVG_NS}}}path")
-    bits = mask_bits if mask_bits is not None else auto_mask(root, paths, css)
+    bits = mask_bits if mask_bits is not None else auto_mask(root, paths, css, css_strokes=css_strokes)
 
     for i, p in enumerate(paths):
         keep = bool(bits[i]) if i < len(bits) else True
         color = "#000000" if keep else "#ffffff"
-        p.set("fill", color)
-        if p.get("stroke") and p.get("stroke") != "none":
+        fill, stroke = get_fill(p, css), get_stroke(p, css_strokes)
+        stroke_only = has_no_paint(fill) and not has_no_paint(stroke)
+        p.set("fill", "none" if stroke_only else color)
+        if not has_no_paint(stroke):
             p.set("stroke", color)
         p.attrib.pop("class", None)
         p.attrib.pop("style", None)
@@ -174,7 +234,9 @@ def prepare_bw_svg(src: Path, mask_bits: list[int] | None) -> str:
 def flatten_one(args: tuple[Path, Path, list[int] | None, Path, int]) -> tuple[str, str | None]:
     src, dst, mask_bits, svgo_cfg, size = args
     try:
-        bw_svg = prepare_bw_svg(src, mask_bits)
+        source_text = src.read_text(encoding="utf-8", errors="replace")
+        # the site's own one-colour files go through as drawn; a hand-made mask always wins
+        bw_svg = source_text if mask_bits is None and is_mono_source(source_text) else prepare_bw_svg(src, mask_bits)
         dst.parent.mkdir(parents=True, exist_ok=True)
 
         with tempfile.TemporaryDirectory() as tmp:

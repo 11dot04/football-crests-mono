@@ -109,7 +109,8 @@ def load_sitemap_catalog(sitemap_url: str = "https://football-logos.cc/sitemap-i
         parts = [p for p in parsed.path.strip("/").split("/") if p]
         by_depth[str(len(parts))] = by_depth.get(str(len(parts)), 0) + 1
         if len(parts) != 2:
-            dropped[f"depth {len(parts)}: /{'/'.join(parts[:2])}"] = dropped.get(f"depth {len(parts)}: /{'/'.join(parts[:2])}", 0) + 1
+            label = f"depth {len(parts)}: country and index pages" if len(parts) <= 1 else f"depth {len(parts)}: /{'/'.join(parts[:2])}"
+            dropped[label] = dropped.get(label, 0) + 1
             continue
         country, slug = parts
         if country in EXCLUDED_FIRST_SEGMENTS:
@@ -201,27 +202,34 @@ def fetch_espn_teams(leagues: list[str]) -> tuple[dict[str, dict], dict[str, dic
     return teams, stats
 
 
-def extract_svg_url(page_html: str, key: str) -> str | None:
+def extract_svg(page_html: str, key: str) -> tuple[str, str] | None:
+    """(url, kind) of the best SVG on a crest page: the site's own one-colour file when it has one, else the colour one."""
     country, slug = key.split("/", 1)
     unescaped = html_lib.unescape(page_html).replace('\\"', '"')
     found = {}
     import re
     for m in re.finditer(r'"id"\s*:\s*"([^"]+)"[^{}]*?"h"\s*:\s*"([0-9a-f]{72})"', unescaped):
         found.setdefault(m.group(1), m.group(2))
-    for preferred in (f"{slug}--black-monochrome", slug):
+    for kind, preferred in (("mono", f"{slug}--black-monochrome"), ("colour", slug)):
         if preferred in found:
-            return f"https://images.football-logos.cc/{country}/{preferred}.{found[preferred][64:72]}.svg"
+            return f"https://images.football-logos.cc/{country}/{preferred}.{found[preferred][64:72]}.svg", kind
     return None
 
 
-def download_svg(key: str) -> bytes | None:
+def extract_svg_url(page_html: str, key: str) -> str | None:
+    got = extract_svg(page_html, key)
+    return got[0] if got else None
+
+
+def download_svg(key: str) -> tuple[bytes, str] | None:
     page_url = f"https://football-logos.cc/{key}/"
     page_html = http_get(page_url).decode("utf-8", errors="replace")
-    svg_url = extract_svg_url(page_html, key)
-    if not svg_url:
+    got = extract_svg(page_html, key)
+    if not got:
         return None
+    svg_url, kind = got
     data = http_get(svg_url, referer=page_url)
-    return data if b"<svg" in data[:1024].lower() else None
+    return (data, kind) if b"<svg" in data[:1024].lower() else None
 
 def read_json(path: Path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
@@ -247,6 +255,8 @@ def main() -> None:
     ap.add_argument("--shared", type=Path, default=Path("mappings/shared.json"))
     ap.add_argument("--strict", action="store_true", help="Fail the run when the audit finds a blocking problem")
     ap.add_argument("--no-probe", action="store_true", help="Do not ask the site for pages the sitemap does not list")
+    ap.add_argument("--redo", default="", help="Comma-separated crest keys (country/slug) to download and flatten again")
+    ap.add_argument("--keep-sources", type=Path, help="Also save every downloaded source SVG here (for debugging a bad crest)")
     ap.add_argument("--probe-limit", type=int, default=80, help="Max pages to ask for directly")
     args = ap.parse_args()
     maps = args.mapping.parent
@@ -316,7 +326,10 @@ def main() -> None:
         masks = json.loads(args.masks.read_text(encoding="utf-8"))
 
     # Skip any crest already flattened in svg/
-    pending = [k for k in targets if not (args.out_dir / f"{k}.svg").exists()]
+    redo = [k.strip() for k in args.redo.split(",") if k.strip()]
+    targets = sorted(set(targets) | set(redo))
+    pending = [k for k in targets if k in redo or not (args.out_dir / f"{k}.svg").exists()]
+    kinds: dict[str, str] = read_json(maps / "sources.json", {})
     batch = pending[: args.limit]
     print(f"{len(pending)} pending; processing {len(batch)} this run...")
 
@@ -326,22 +339,28 @@ def main() -> None:
         tmp_dir = Path(tmp)
         for idx, key in enumerate(batch, 1):
             try:
-                svg_bytes = download_svg(key)
-                if not svg_bytes:
+                got = download_svg(key)
+                if not got:
                     print(f"[{idx}/{len(batch)}] SKIP {key}: no SVG link found")
                     failed += 1
                     time.sleep(args.delay)
                     continue
+                svg_bytes, kind = got
 
                 raw_path = tmp_dir / f"{key.replace('/', '__')}.svg"
                 raw_path.write_bytes(svg_bytes)
+                if args.keep_sources:
+                    keep = args.keep_sources / f"{key}.svg"
+                    keep.parent.mkdir(parents=True, exist_ok=True)
+                    keep.write_bytes(svg_bytes)
                 dst_path = args.out_dir / f"{key}.svg"
                 _, err = flatten.flatten_one((raw_path, dst_path, masks.get(key), args.svgo_config.resolve(), 1024))
                 if err:
                     print(f"[{idx}/{len(batch)}] FAIL flatten {key}: {err}")
                     failed += 1
                 else:
-                    print(f"[{idx}/{len(batch)}] OK {key}")
+                    print(f"[{idx}/{len(batch)}] OK {key} ({kind})")
+                    kinds[key] = kind
                     ok += 1
             except urllib.error.HTTPError as e:
                 print(f"[{idx}/{len(batch)}] HTTP {e.code} on {key}")
@@ -355,6 +374,8 @@ def main() -> None:
 
             time.sleep(args.delay)
 
+    if kinds:
+        write_json(maps / "sources.json", kinds)  # which crests came from the site's one-colour file and which from the colour one
     print(f"Batch complete: {ok} flattened, {failed} failed, {max(0, len(pending) - len(batch))} remaining.")
 
 

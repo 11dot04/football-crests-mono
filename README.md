@@ -38,6 +38,17 @@ blocking problem (two teams on one crest, a bad alias, a league that returned no
 The crest artwork comes from [football-logos.cc](https://football-logos.cc), which asks anyone using its logos to
 credit and link to it. Please keep that credit wherever these files are shown. Club crests are trademarks of their owners.
 
+## Flattening
+
+The site's own one-colour file is used when a crest page has one (`mappings/sources.json` says which crests came from
+it and which from the colour file). A one-colour file is rendered as drawn and thresholded, so outlines, strokes and
+opacity survive. A colour file is judged path by path: white, or a colour that differs from what it sits on, is knocked
+out; a path painted by its outline alone is judged by the colour of that outline. `masks.json` still wins for a crest
+that needs a hand.
+
+To redo crests that came out wrong, run the workflow with `redo` set (for example `england/chelsea,brazil/santos`).
+The source SVGs of every run are kept as the `sources` artifact for two weeks.
+
 ## When the site has a page the sitemap does not list
 
 The sitemap can lag behind the site. For a team without a crest, the script asks the site for the obvious page

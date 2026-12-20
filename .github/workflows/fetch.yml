@@ -19,6 +19,10 @@ on:
         description: "Delay in seconds between requests"
         type: string
         default: "0.75"
+      redo:
+        description: "Crests to download and flatten again, comma-separated (e.g. england/chelsea,brazil/santos)"
+        type: string
+        default: ""
       strict:
         description: "Stop before downloading anything if the audit finds a blocking problem (two teams on one crest, a bad alias, an empty league)"
         type: boolean
@@ -48,7 +52,19 @@ jobs:
             --mode "${{ inputs.mode }}" \
             --limit "${{ inputs.limit }}" \
             --delay "${{ inputs.delay }}" \
+            --redo "${{ inputs.redo }}" \
+            --keep-sources sources \
             ${{ inputs.strict && '--strict' || '' }}
+
+      # the source SVGs of this run, to look at when a crest comes out wrong
+      - name: Keep the source SVGs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sources
+          path: sources/
+          retention-days: 14
+          if-no-files-found: ignore
 
       # mappings/audit.json says what to look at; keep it even when the run stopped early
       - name: Keep the audit
