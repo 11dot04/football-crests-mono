@@ -3559,6 +3559,7 @@ portugal/penafiel
 portugal/pescadores
 portugal/pevidem-sc
 portugal/portimonense
+portugal/portugal-national-team
 portugal/portuguese-football-federation
 portugal/primeira-liga
 portugal/real-clube-nogueirense

@@ -5799,7 +5799,7 @@
   "482": {
     "country_hint": null,
     "crest": "portugal/portugal-national-team",
-    "how": "probe",
+    "how": "exact",
     "leagues": [
       "fifa.world"
     ],
